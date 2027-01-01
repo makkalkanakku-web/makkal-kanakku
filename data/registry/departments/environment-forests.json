@@ -1,0 +1,128 @@
+{
+ "id": "environment-forests",
+ "nodes": [
+  {
+   "id": "environment-forests",
+   "name": "Environment, Climate Change and Forests Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-15",
+    "tn-demand-book-2025-26-54",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    15,
+    54
+   ]
+  },
+  {
+   "id": "environment-forests-015-01",
+   "name": "Environment, Climate Change and Forests Department - Secretariat",
+   "kind": "office",
+   "parent": "environment-forests",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-15",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    15
+   ],
+   "hodCode": "015-01"
+  },
+  {
+   "id": "environment-forests-015-02",
+   "name": "Directorate of Environment and Climate Change",
+   "kind": "hod",
+   "parent": "environment-forests",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-15",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    15
+   ],
+   "hodCode": "015-02"
+  },
+  {
+   "id": "environment-forests-054-01",
+   "name": "Forests Department",
+   "kind": "hod",
+   "parent": "environment-forests",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-54",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    54
+   ],
+   "hodCode": "054-01"
+  },
+  {
+   "id": "environment-forests-tafcorn",
+   "name": "Tamil Nadu Forest Plantation Corporation",
+   "kind": "psu",
+   "parent": "environment-forests",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "environment-forests-tantea",
+   "name": "Tamil Nadu Tea Plantation Corporation",
+   "kind": "psu",
+   "parent": "environment-forests",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "environment-forests-arasu-rubber",
+   "name": "Arasu Rubber Corporation",
+   "kind": "psu",
+   "parent": "environment-forests",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Arasu Rubber under Environment & Forests (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "environment-forests-wilderness-experiences-corporation",
+   "name": "Tamil Nadu Wilderness Experiences Corporation Limited",
+   "kind": "psu",
+   "parent": "environment-forests",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only (forest eco-tourism); not in R1/R2 department lists"
+  },
+  {
+   "id": "environment-forests-green-climate-company",
+   "name": "Tamil Nadu Green Climate Company",
+   "kind": "psu",
+   "parent": "environment-forests",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only (climate change); not in R1/R2 department lists"
+  },
+  {
+   "id": "environment-forests-tnpcb",
+   "name": "Tamil Nadu Pollution Control Board",
+   "kind": "board",
+   "parent": "environment-forests",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "planning-special-initiatives",
+ "nodes": [
+  {
+   "id": "planning-special-initiatives",
+   "name": "Planning, Development and Special Initiatives Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-36",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    36
+   ]
+  },
+  {
+   "id": "planning-special-initiatives-036-01",
+   "name": "Planning, Development and Special Initiatives Department - Secretariat",
+   "kind": "office",
+   "parent": "planning-special-initiatives",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-36",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    36
+   ],
+   "hodCode": "036-01"
+  },
+  {
+   "id": "planning-special-initiatives-036-02",
+   "name": "Commissionerate of Economics and Statistics",
+   "kind": "hod",
+   "parent": "planning-special-initiatives",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-36",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    36
+   ],
+   "hodCode": "036-02"
+  },
+  {
+   "id": "planning-special-initiatives-036-03",
+   "name": "Directorate of Evaluation and Applied Research",
+   "kind": "hod",
+   "parent": "planning-special-initiatives",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-36",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    36
+   ],
+   "hodCode": "036-03"
+  },
+  {
+   "id": "planning-special-initiatives-036-04",
+   "name": "State Planning Commission",
+   "kind": "hod",
+   "parent": "planning-special-initiatives",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-36",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    36
+   ],
+   "hodCode": "036-04"
+  },
+  {
+   "id": "planning-special-initiatives-036-05",
+   "name": "Hill Areas Development Programme",
+   "kind": "hod",
+   "parent": "planning-special-initiatives",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-36",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    36
+   ],
+   "hodCode": "036-05"
+  }
+ ]
+}

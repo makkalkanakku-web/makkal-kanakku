@@ -1,0 +1,64 @@
+{
+ "id": "governor-council-of-ministers",
+ "nodes": [
+  {
+   "id": "governor-council-of-ministers",
+   "name": "Governor and Council of Ministers (budget demand)",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-02",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    2
+   ]
+  },
+  {
+   "id": "governor-council-of-ministers-002-01",
+   "name": "Governor's Secretariat",
+   "kind": "office",
+   "parent": "governor-council-of-ministers",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-02",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    2
+   ],
+   "hodCode": "002-01"
+  },
+  {
+   "id": "governor-council-of-ministers-002-02",
+   "name": "Governor's Household",
+   "kind": "office",
+   "parent": "governor-council-of-ministers",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-02",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    2
+   ],
+   "hodCode": "002-02",
+   "note": "budget head"
+  },
+  {
+   "id": "governor-council-of-ministers-002-03",
+   "name": "Council of Ministers",
+   "kind": "office",
+   "parent": "governor-council-of-ministers",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-02"
+   ],
+   "demand": [
+    2
+   ],
+   "hodCode": "002-03",
+   "note": "budget head"
+  }
+ ]
+}

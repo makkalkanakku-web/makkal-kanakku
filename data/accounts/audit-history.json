@@ -1,0 +1,1110 @@
+{
+ "unit": "Rs crore unless a table says lakh",
+ "editions": [
+  {
+   "fy": "2019-20",
+   "source": "cag-tn-sfar-2019-20",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2021/SFAR%20-%202019-20-061dbff08d26f09.85133312.pdf",
+   "report": "No. 4 of 2021",
+   "sha256": "1515b9d490b401b93a24a3b1fb66fa3cec75d37e5b9fd0df58b7dc34a0208b29"
+  },
+  {
+   "fy": "2020-21",
+   "source": "cag-tn-sfar-2020-21",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2021/State-Finances-English-Report_webhosting-0635289b1e818a4.30600857.pdf",
+   "report": "No. 1 of 2022",
+   "sha256": "cf70ee1189c6ce35623cf94215ee286b1db79322f5fdb34c27025f450932b486"
+  },
+  {
+   "fy": "2021-22",
+   "source": "cag-tn-sfar-2021-22",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2022/Report-No-1-of-2023-SFAR-2021-22-English-064427b15354d25.22521160.pdf",
+   "report": "No. 1 of 2023",
+   "sha256": "f5af9c01f33db47dab02ef50fafca754676fd8e6d8324ae3ccabbcde5fee7cbc"
+  },
+  {
+   "fy": "2022-23",
+   "source": "cag-tn-sfar-2022-23",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2023/Report-No-2-of-2024-SFAR-English-0675955f21ba460.87039330.pdf",
+   "report": "No. 2 of 2024",
+   "sha256": "f26cec717fe468f16c23194051fa4a2b9fb951de69a673442eba65cc8996580c"
+  },
+  {
+   "fy": "2023-24",
+   "source": "cag-tn-sfar-2023-24",
+   "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/English-SFAR-2023-24-068f705991fcd54.32361460.pdf",
+   "report": "No. 2 of 2025",
+   "sha256": "ce18ded6da6a77680d44a886773ad12d6d50b0410e9aae5bc85a50ff3d02fb81"
+  }
+ ],
+ "years": {
+  "2019-20": {
+   "utilisation": {
+    "page": 119,
+    "rows": [
+     {
+      "n": 4,
+      "amount": 40.91
+     },
+     {
+      "n": 13,
+      "amount": 102.3
+     },
+     {
+      "n": 34,
+      "amount": 326.43
+     },
+     {
+      "n": 51,
+      "amount": 469.64
+     }
+    ],
+    "sameYear": {
+     "n": 34,
+     "amount": 326.43
+    }
+   },
+   "advances": {
+    "page": 120,
+    "rows": [
+     {
+      "n": 14,
+      "amount": 0.95
+     },
+     {
+      "n": 10,
+      "amount": 44.51
+     },
+     {
+      "n": 319,
+      "amount": 179.7
+     },
+     {
+      "n": 1409,
+      "amount": 142.25
+     },
+     {
+      "n": 1752,
+      "amount": 367.41
+     }
+    ]
+   },
+   "bodies": {
+    "page": 123,
+    "rows": [
+     {
+      "n": 36
+     },
+     {
+      "n": 82
+     },
+     {
+      "n": 28
+     },
+     {
+      "n": 38
+     },
+     {
+      "n": 184
+     }
+    ],
+    "said": 184,
+    "when": "August 2020"
+   },
+   "losses": {
+    "page": 124,
+    "reasonsPage": 124,
+    "printedUnit": "lakh",
+    "rows": [
+     {
+      "n": 2,
+      "amount": 198.16
+     },
+     {
+      "n": 10,
+      "amount": 110.47
+     },
+     {
+      "n": 34,
+      "amount": 358.96
+     },
+     {
+      "n": 29,
+      "amount": 359.92
+     },
+     {
+      "n": 258,
+      "amount": 434.87
+     },
+     {
+      "n": 333,
+      "amount": 1462.38
+     }
+    ],
+    "reasons": [
+     {
+      "n": 162,
+      "amount": 7.88
+     },
+     {
+      "n": 110,
+      "amount": 2.37
+     },
+     {
+      "n": 16,
+      "amount": 1.64
+     },
+     {
+      "n": 24,
+      "amount": 0.72
+     },
+     {
+      "n": 21,
+      "amount": 2.01
+     },
+     {
+      "n": 333,
+      "amount": 14.62
+     }
+    ]
+   },
+   "arrears": {
+    "page": 44,
+    "rows": [
+     {
+      "label": "Prohibition and Excise",
+      "amount": 32.75
+     },
+     {
+      "label": "Registration",
+      "amount": 386.46
+     },
+     {
+      "label": "Commercial Tax (SGST)",
+      "amount": 100.74
+     },
+     {
+      "label": "Commercial Tax (other than GST)",
+      "amount": 29583.92
+     },
+     {
+      "label": "Total",
+      "amount": 30103.87
+     }
+    ]
+   },
+   "pac": {
+    "page": 126,
+    "when": "December 2020",
+    "selected": 157,
+    "discussed": 16,
+    "pending": 141
+   }
+  },
+  "2020-21": {
+   "utilisation": {
+    "page": 124,
+    "rows": [
+     {
+      "n": 5,
+      "amount": 38.34
+     },
+     {
+      "n": 10,
+      "amount": 97.11
+     },
+     {
+      "n": 17,
+      "amount": 38.44
+     },
+     {
+      "n": 32,
+      "amount": 173.89
+     }
+    ],
+    "sameYear": {
+     "n": 17,
+     "amount": 38.44
+    }
+   },
+   "advances": {
+    "page": 127,
+    "rows": [
+     {
+      "n": 4,
+      "amount": 0.99
+     },
+     {
+      "n": 12,
+      "amount": 52.67
+     },
+     {
+      "n": 563,
+      "amount": 239.86
+     },
+     {
+      "n": 1497,
+      "amount": 318.74
+     },
+     {
+      "n": 2076,
+      "amount": 612.26
+     }
+    ]
+   },
+   "bodies": {
+    "page": 133,
+    "rows": [
+     {
+      "n": 13
+     },
+     {
+      "n": 68
+     },
+     {
+      "n": 55
+     },
+     {
+      "n": 62
+     },
+     {
+      "n": 198
+     }
+    ],
+    "said": 198,
+    "when": "August 2021"
+   },
+   "losses": {
+    "page": 134,
+    "reasonsPage": 135,
+    "printedUnit": "lakh",
+    "rows": [
+     {
+      "n": 5,
+      "amount": 201.36
+     },
+     {
+      "n": 6,
+      "amount": 46.37
+     },
+     {
+      "n": 29,
+      "amount": 389.05
+     },
+     {
+      "n": 33,
+      "amount": 269.36
+     },
+     {
+      "n": 261,
+      "amount": 559.23
+     },
+     {
+      "n": 334,
+      "amount": 1465.37
+     }
+    ],
+    "reasons": [
+     {
+      "n": 156,
+      "amount": 6.63
+     },
+     {
+      "n": 113,
+      "amount": 4.67
+     },
+     {
+      "n": 12,
+      "amount": 0.82
+     },
+     {
+      "n": 36,
+      "amount": 0.69
+     },
+     {
+      "n": 17,
+      "amount": 1.83
+     },
+     {
+      "n": 334,
+      "amount": 14.65
+     }
+    ]
+   },
+   "arrears": {
+    "page": 47,
+    "rows": [
+     {
+      "label": "Prohibition and Excise",
+      "amount": 32.49
+     },
+     {
+      "label": "Registration",
+      "amount": 432.84
+     },
+     {
+      "label": "Commercial Tax (SGST)",
+      "amount": 866.23
+     },
+     {
+      "label": "Commercial Tax (other than GST)",
+      "amount": 27588.54
+     },
+     {
+      "label": "Total",
+      "amount": 28920.1
+     }
+    ]
+   },
+   "pac": {
+    "page": 135,
+    "when": "August 2021",
+    "selected": 168,
+    "discussed": 17,
+    "pending": 151
+   }
+  },
+  "2021-22": {
+   "utilisation": {
+    "page": 121,
+    "rows": [
+     {
+      "n": 9,
+      "amount": 72.62
+     },
+     {
+      "n": 8,
+      "amount": 82.26
+     },
+     {
+      "n": 17,
+      "amount": 648.41
+     },
+     {
+      "n": 34,
+      "amount": 803.29
+     }
+    ],
+    "sameYear": {
+     "n": 17,
+     "amount": 648.41
+    }
+   },
+   "advances": {
+    "page": 124,
+    "rows": [
+     {
+      "n": 5,
+      "amount": 0.99
+     },
+     {
+      "n": 9,
+      "amount": 14.36
+     },
+     {
+      "n": 264,
+      "amount": 147.58
+     },
+     {
+      "n": 1371,
+      "amount": 154.88
+     },
+     {
+      "n": 1649,
+      "amount": 317.81
+     }
+    ]
+   },
+   "bodies": {
+    "page": 132,
+    "rows": [
+     {
+      "n": 68
+     },
+     {
+      "n": 75
+     },
+     {
+      "n": 18
+     },
+     {
+      "n": 56
+     },
+     {
+      "n": 217
+     }
+    ],
+    "said": 217,
+    "when": "August 2022"
+   },
+   "losses": {
+    "page": 134,
+    "reasonsPage": 134,
+    "printedUnit": "lakh",
+    "rows": [
+     {
+      "n": 36,
+      "amount": 219.17
+     },
+     {
+      "n": 6,
+      "amount": 46.38
+     },
+     {
+      "n": 30,
+      "amount": 359.95
+     },
+     {
+      "n": 31,
+      "amount": 268.62
+     },
+     {
+      "n": 258,
+      "amount": 558.58
+     },
+     {
+      "n": 361,
+      "amount": 1452.7
+     }
+    ],
+    "reasons": [
+     {
+      "n": 152,
+      "amount": 6.33
+     },
+     {
+      "n": 115,
+      "amount": 4.71
+     },
+     {
+      "n": 11,
+      "amount": 0.78
+     },
+     {
+      "n": 68,
+      "amount": 0.88
+     },
+     {
+      "n": 15,
+      "amount": 1.83
+     },
+     {
+      "n": 361,
+      "amount": 14.53
+     }
+    ]
+   },
+   "pac": {
+    "page": 134,
+    "when": "September 2022",
+    "selected": 180,
+    "discussed": 19,
+    "pending": 161
+   }
+  },
+  "2022-23": {
+   "utilisation": {
+    "page": 135,
+    "rows": [
+     {
+      "n": 2,
+      "amount": 16.76
+     },
+     {
+      "n": 2,
+      "amount": 7.95
+     },
+     {
+      "n": 1,
+      "amount": 3.04
+     },
+     {
+      "n": 3,
+      "amount": 18.04
+     },
+     {
+      "n": 18,
+      "amount": 572.31
+     },
+     {
+      "n": 22,
+      "amount": 817.33
+     },
+     {
+      "n": 48,
+      "amount": 1435.43
+     }
+    ],
+    "sameYear": {
+     "n": 22,
+     "amount": 817.33
+    }
+   },
+   "advances": {
+    "page": 138,
+    "rows": [
+     {
+      "n": 5,
+      "amount": 0.99
+     },
+     {
+      "n": 7,
+      "amount": 13.74
+     },
+     {
+      "n": 100,
+      "amount": 96.0
+     },
+     {
+      "n": 581,
+      "amount": 186.24
+     },
+     {
+      "n": 693,
+      "amount": 296.97
+     }
+    ]
+   },
+   "bodies": {
+    "page": 148,
+    "rows": [
+     {
+      "n": 86
+     },
+     {
+      "n": 88
+     },
+     {
+      "n": 20
+     },
+     {
+      "n": 25
+     },
+     {
+      "n": 219
+     }
+    ],
+    "said": 219,
+    "when": "August 2023"
+   },
+   "losses": {
+    "page": 149,
+    "reasonsPage": 149,
+    "printedUnit": "crore",
+    "rows": [
+     {
+      "n": 43,
+      "amount": 2.95
+     },
+     {
+      "n": 15,
+      "amount": 9.44
+     },
+     {
+      "n": 32,
+      "amount": 4.87
+     },
+     {
+      "n": 31,
+      "amount": 3.42
+     },
+     {
+      "n": 272,
+      "amount": 10.13
+     },
+     {
+      "n": 393,
+      "amount": 30.81
+     }
+    ],
+    "reasons": [
+     {
+      "n": 161,
+      "amount": 13.54
+     },
+     {
+      "n": 112,
+      "amount": 4.97
+     },
+     {
+      "n": 12,
+      "amount": 0.76
+     },
+     {
+      "n": 76,
+      "amount": 3.74
+     },
+     {
+      "n": 32,
+      "amount": 7.8
+     },
+     {
+      "n": 393,
+      "amount": 30.81
+     }
+    ]
+   },
+   "projects": {
+    "page": 70,
+    "rows": [
+     {
+      "n": 7,
+      "amount": 62.71
+     },
+     {
+      "n": 27,
+      "amount": 1620.01
+     },
+     {
+      "n": 132,
+      "amount": 1144.82
+     },
+     {
+      "n": 1,
+      "amount": 200.0
+     },
+     {
+      "n": 167,
+      "amount": 3027.54
+     }
+    ],
+    "ages": [
+     {
+      "n": 92,
+      "amount": 680.81
+     },
+     {
+      "n": 45,
+      "amount": 1666.21
+     },
+     {
+      "n": 17,
+      "amount": 514.86
+     },
+     {
+      "n": 8,
+      "amount": 35.47
+     },
+     {
+      "n": 0,
+      "amount": 0.0
+     },
+     {
+      "n": 1,
+      "amount": 1.6
+     },
+     {
+      "n": 0,
+      "amount": 0.0
+     },
+     {
+      "n": 4,
+      "amount": 128.59
+     }
+    ]
+   },
+   "pac": {
+    "page": 150,
+    "when": "September 2023",
+    "selected": 207,
+    "discussed": 22,
+    "pending": 185
+   }
+  },
+  "2023-24": {
+   "utilisation": {
+    "page": 141,
+    "rows": [
+     {
+      "n": 2,
+      "amount": 9.78
+     },
+     {
+      "n": 2,
+      "amount": 6.05
+     },
+     {
+      "n": 2,
+      "amount": 5.81
+     },
+     {
+      "n": 11,
+      "amount": 168.65
+     },
+     {
+      "n": 26,
+      "amount": 197.7
+     },
+     {
+      "n": 68,
+      "amount": 2417.95
+     },
+     {
+      "n": 111,
+      "amount": 2805.94
+     }
+    ],
+    "sameYear": {
+     "n": 68,
+     "amount": 2417.95
+    }
+   },
+   "advances": {
+    "page": 145,
+    "rows": [
+     {
+      "n": 4,
+      "amount": 0.93
+     },
+     {
+      "n": 16,
+      "amount": 57.51
+     },
+     {
+      "n": 79,
+      "amount": 123.14
+     },
+     {
+      "n": 284,
+      "amount": 34.88
+     },
+     {
+      "n": 383,
+      "amount": 216.46
+     }
+    ]
+   },
+   "bodies": {
+    "page": 156,
+    "rows": [
+     {
+      "n": 132
+     },
+     {
+      "n": 67
+     },
+     {
+      "n": 13
+     },
+     {
+      "n": 26
+     },
+     {
+      "n": 238
+     }
+    ],
+    "said": 238,
+    "when": "August 2024"
+   },
+   "losses": {
+    "page": 157,
+    "reasonsPage": 157,
+    "printedUnit": "crore",
+    "rows": [
+     {
+      "n": 49,
+      "amount": 3.08
+     },
+     {
+      "n": 15,
+      "amount": 9.44
+     },
+     {
+      "n": 32,
+      "amount": 4.87
+     },
+     {
+      "n": 31,
+      "amount": 3.42
+     },
+     {
+      "n": 270,
+      "amount": 10.12
+     },
+     {
+      "n": 397,
+      "amount": 30.93
+     }
+    ],
+    "reasons": [
+     {
+      "n": 168,
+      "amount": 13.66
+     },
+     {
+      "n": 109,
+      "amount": 4.97
+     },
+     {
+      "n": 12,
+      "amount": 0.76
+     },
+     {
+      "n": 76,
+      "amount": 3.74
+     },
+     {
+      "n": 32,
+      "amount": 7.8
+     },
+     {
+      "n": 397,
+      "amount": 30.93
+     }
+    ]
+   },
+   "projects": {
+    "page": 69,
+    "rows": [
+     {
+      "n": 53,
+      "amount": 452.44
+     },
+     {
+      "n": 130,
+      "amount": 3662.49
+     },
+     {
+      "n": 500,
+      "amount": 11071.25
+     },
+     {
+      "n": 49,
+      "amount": 969.38
+     },
+     {
+      "n": 732,
+      "amount": 16155.56
+     }
+    ],
+    "ages": [
+     {
+      "n": 594,
+      "amount": 8691.06
+     },
+     {
+      "n": 105,
+      "amount": 6621.68
+     },
+     {
+      "n": 17,
+      "amount": 557.34
+     },
+     {
+      "n": 2,
+      "amount": 3.61
+     },
+     {
+      "n": 3,
+      "amount": 61.36
+     },
+     {
+      "n": 6,
+      "amount": 90.34
+     },
+     {
+      "n": 0,
+      "amount": 0.0
+     },
+     {
+      "n": 5,
+      "amount": 130.17
+     }
+    ]
+   },
+   "pac": {
+    "page": 157,
+    "pending": 183,
+    "selected": 162,
+    "discussed": 24,
+    "when": "August 2024"
+   }
+  }
+ },
+ "breaks": {
+  "utilisation": [
+   {
+    "from": "2020-21",
+    "why": "The time allowed changed from 18 months to the end of June in the next year.",
+    "said": [
+     {
+      "fy": "2019-20",
+      "page": 118,
+      "text": "within 18 months from the date of release of the grants, unless specified otherwise"
+     },
+     {
+      "fy": "2020-21",
+      "page": 124,
+      "text": "by the end of June for the grant received upto March of the previous financial year"
+     }
+    ]
+   },
+   {
+    "from": "2023-24",
+    "why": "The time allowed was fixed at 12 months.",
+    "said": [
+     {
+      "fy": "2023-24",
+      "page": 141,
+      "text": "12 months has been fixed as timeline for submission of Utilisation Certificate"
+     }
+    ]
+   },
+   {
+    "from": "2024-25",
+    "why": "The table is headed “UC due year” and stops at 2023–24. Earlier tables run up to the report’s own year.",
+    "said": [
+     {
+      "fy": "2024-25",
+      "page": 116,
+      "text": "As of March 2025, 310 outstanding UCs amounting to ₹6,632.30 crore became due for submission"
+     }
+    ]
+   }
+  ],
+  "losses": [
+   {
+    "from": "2022-23",
+    "why": "The auditor reworked the cases of past years.",
+    "said": [
+     {
+      "fy": "2022-23",
+      "page": 149,
+      "text": "Based on information made available during 2022-23, the number and amount involved during past years have been reworked"
+     }
+    ]
+   }
+  ],
+  "projects": [
+   {
+    "from": "2024-25",
+    "why": "The note on which projects are listed is worded differently. The report does not explain the lower count.",
+    "said": [
+     {
+      "fy": "2023-24",
+      "page": 69,
+      "text": "Only those projects scheduled to be completed before 31 March 2024 were included"
+     },
+     {
+      "fy": "2024-25",
+      "page": 77,
+      "text": "Only those projects whose target year of completion is mentioned as 2024 are included as per Appendix IX of Finance Accounts 2024-25"
+     }
+    ]
+   }
+  ],
+  "bodies": [
+   {
+    "from": "2024-25",
+    "why": "The list stops at five years. The row for older delays, 26 bodies a year earlier, is not printed.",
+    "said": [
+     {
+      "fy": "2024-25",
+      "page": 124,
+      "text": "there are 86 Institutions/Bodies whose Accounts were pending for the period ranging from 1 year to 5 years"
+     }
+    ]
+   }
+  ],
+  "pac": [
+   {
+    "from": "2023-24",
+    "why": "The report prints 183 pending and 162 selected; earlier ones print only those selected.",
+    "said": [
+     {
+      "fy": "2023-24",
+      "page": 157,
+      "text": "Out of 183 paragraphs/reviews pending for discussion, 162 paragraphs/reviews were selected for discussion"
+     }
+    ]
+   },
+   {
+    "from": "2024-25",
+    "why": "The report prints 273 pending and 31 discussed, and does not say whether the 31 are part of the 273.",
+    "said": [
+     {
+      "fy": "2024-25",
+      "page": 128,
+      "text": "Out of 273 pending paragraphs included in the SFARs from 2008-09 to 2023-24 pending for discussion, only 31 paragraphs have been discussed (as of November 2025)."
+     }
+    ]
+   }
+  ],
+  "arrears": [
+   {
+    "from": "2024-25",
+    "why": "The later table adds the Transport Department. The three reports in between print no such table that we found.",
+    "said": [
+     {
+      "fy": "2020-21",
+      "page": 47,
+      "text": "Arrears of revenue as on 31 March 2021 in some principal revenue heads are as given in Table 2.7"
+     }
+    ]
+   }
+  ],
+  "advances": []
+ },
+ "restated": [
+  {
+   "fy": "2020-21",
+   "page": 126,
+   "before": [
+    1752.0,
+    367.41
+   ],
+   "now": [
+    2076.0,
+    612.26
+   ]
+  },
+  {
+   "fy": "2021-22",
+   "page": 124,
+   "before": [
+    2076.0,
+    612.26
+   ],
+   "now": [
+    1649.0,
+    317.81
+   ]
+  },
+  {
+   "fy": "2022-23",
+   "page": 138,
+   "before": [
+    1649.0,
+    317.81
+   ],
+   "now": [
+    693.0,
+    296.97
+   ]
+  },
+  {
+   "fy": "2023-24",
+   "page": 145,
+   "before": [
+    693.0,
+    296.97
+   ],
+   "now": [
+    383.0,
+    216.46
+   ]
+  }
+ ],
+ "auditorSays": {
+  "advances": {
+   "fy": "2023-24",
+   "page": 145,
+   "text": "The unadjusted amount decreased from ₹317.81 crore in 2021-22 to ₹296.97 crore in 2022-23 and further to ₹216.46 crore in 2023-24."
+  },
+  "projects": {
+   "fy": "2023-24",
+   "page": 70,
+   "text": "The number of incomplete projects has significantly increased to 732 this year, compared to 167 in the previous year."
+  }
+ }
+}

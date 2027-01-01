@@ -1,0 +1,117 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "One figure about a department or office",
+ "description": "One line in data/registry/observations/<department>.jsonl. scripts/registry.py validate has the last word: it also checks that the office and the source exist, and that dates are real.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "node",
+  "metric",
+  "value",
+  "unit",
+  "period",
+  "source",
+  "method",
+  "status",
+  "by",
+  "at"
+ ],
+ "properties": {
+  "node": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+   "description": "Id of the office, from data/registry/departments/"
+  },
+  "metric": {
+   "type": "string",
+   "pattern": "^(posts|cost_per_post|sanctioned_posts|working_posts|vacant_posts|headcount|pay_level|salary_spend|employee_cost|units|budget_estimate|actual_spend|object_head:[a-z0-9_]+)$",
+   "description": "What is counted"
+  },
+  "value": {
+   "type": [
+    "number",
+    "string"
+   ],
+   "description": "As printed. A string only for pay_level"
+  },
+  "unit": {
+   "type": "string",
+   "minLength": 1
+  },
+  "period": {
+   "type": "string",
+   "pattern": "^([0-9]{4}-[0-9]{2}-[0-9]{2}|[0-9]{4}-[0-9]{2}(-(BE|RE|AC))?)$",
+   "description": "A date, or a financial year such as 2025-26, with BE, RE or AC if the book says which"
+  },
+  "source": {
+   "type": "string",
+   "description": "Id of the paper, from data/registry/sources.json"
+  },
+  "page": {
+   "type": [
+    "integer",
+    "string"
+   ],
+   "description": "Needed for every new printed figure"
+  },
+  "table": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "enum": [
+    "government",
+    "psu_board",
+    null
+   ]
+  },
+  "method": {
+   "enum": [
+    "reported",
+    "computed",
+    "estimated"
+   ],
+   "description": "reported means printed. computed means simple arithmetic. estimated needs low and high"
+  },
+  "low": {
+   "type": "number"
+  },
+  "high": {
+   "type": "number"
+  },
+  "status": {
+   "enum": [
+    "verified",
+    "needs_review",
+    "unverified"
+   ],
+   "description": "Only a person who opened the source may write verified"
+  },
+  "by": {
+   "type": "string",
+   "minLength": 1,
+   "description": "Who added it. An AI agent writes agent:<tool>-<date>"
+  },
+  "at": {
+   "type": "string",
+   "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+   "description": "The date it was added"
+  },
+  "note": {
+   "type": "string"
+  }
+ },
+ "if": {
+  "properties": {
+   "method": {
+    "const": "estimated"
+   }
+  }
+ },
+ "then": {
+  "required": [
+   "low",
+   "high"
+  ]
+ }
+}

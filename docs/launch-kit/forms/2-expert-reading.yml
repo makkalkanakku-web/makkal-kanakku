@@ -1,0 +1,20 @@
+name: I can read something as an expert
+description: Accountants, engineers, doctors, teachers, language readers, lawyers and others. You answer one question about one thing.
+title: "[Reading] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You are not approving the website. Your name is shown only if you say so.
+        **Lawyers: do not write a legal worry here.** This page is public. Use "Report a vulnerability" on the Security tab.
+        **Serving judges and government staff: please do not use this form.** Your service rules may not allow it. An office can use the "Reply from a government office" form.
+  - type: dropdown
+    id: layer
+    attributes: {label: "What are you reading as?", options: ["Figures: accounts, audit, statistics", "Language: Tamil or another language", "Subject: water, health, schools, farming, transport", "Law: wording and rights", "Security: code and privacy"]}
+    validations: {required: true}
+  - {type: input, id: thing, attributes: {label: "Which page and which line?"}, validations: {required: true}}
+  - {type: input, id: question, attributes: {label: "The one question you are answering", placeholder: "Does 24 districts match page 3 of the order?"}, validations: {required: true}}
+  - {type: dropdown, id: answer, attributes: {label: "Your answer", options: ["Yes", "No", "Unclear"]}, validations: {required: true}}
+  - {type: textarea, id: why, attributes: {label: "What did you open, and what did you see?"}, validations: {required: true}}
+  - {type: input, id: interest, attributes: {label: "Any job, party, client or money link to this?", description: "Write \"none\" if there is none. A link does not shut you out. It has to be known."}, validations: {required: true}}
+  - {type: dropdown, id: name, attributes: {label: "May we show your account name on the site?", options: ["No", "Yes"]}, validations: {required: true}}

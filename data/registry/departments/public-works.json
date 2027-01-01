@@ -1,0 +1,70 @@
+{
+ "id": "public-works",
+ "nodes": [
+  {
+   "id": "public-works",
+   "name": "Public Works Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-39",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    39
+   ]
+  },
+  {
+   "id": "public-works-039-01",
+   "name": "Public Works Department - Secretariat",
+   "kind": "office",
+   "parent": "public-works",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-39",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    39
+   ],
+   "hodCode": "039-01"
+  },
+  {
+   "id": "public-works-039-02",
+   "name": "Public Works - Buildings",
+   "kind": "hod",
+   "parent": "public-works",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-39",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    39
+   ],
+   "hodCode": "039-02"
+  },
+  {
+   "id": "public-works-chief-inspector-of-boilers",
+   "name": "Boilers (Chief Inspector)",
+   "kind": "office",
+   "parent": "public-works",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Listed in Public Works sub-section; no 2025-26 node; boilers inspectorate may now sit under labour-skill, verify"
+  },
+  {
+   "id": "public-works-state-construction-corporation",
+   "name": "Tamil Nadu State Construction Corportaion Ltd",
+   "kind": "psu",
+   "parent": "public-works",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN State Construction Corp under Public Works (R2 §1.2a pointer (unverified)); inactive per CAG"
+  }
+ ]
+}

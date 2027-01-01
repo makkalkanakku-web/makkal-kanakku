@@ -1,0 +1,176 @@
+{
+ "id": "agriculture",
+ "nodes": [
+  {
+   "id": "agriculture",
+   "name": "Agriculture and Farmers Welfare Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    5
+   ]
+  },
+  {
+   "id": "agriculture-005-01",
+   "name": "Agriculture and Farmer's Welfare Department - Secretariat",
+   "kind": "office",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-01"
+  },
+  {
+   "id": "agriculture-005-02",
+   "name": "Directorate of Agriculture",
+   "kind": "hod",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-02"
+  },
+  {
+   "id": "agriculture-005-03",
+   "name": "Directorate of Agricultural Marketing and Agri Business",
+   "kind": "hod",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-03"
+  },
+  {
+   "id": "agriculture-005-04",
+   "name": "Directorate of Seed Certification",
+   "kind": "hod",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-04"
+  },
+  {
+   "id": "agriculture-005-05",
+   "name": "Directorate of Horticulture and Plantation Crops",
+   "kind": "hod",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-05"
+  },
+  {
+   "id": "agriculture-005-06",
+   "name": "Agricultural Engineering Department",
+   "kind": "hod",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-06"
+  },
+  {
+   "id": "agriculture-005-07",
+   "name": "Agro Engineering Services",
+   "kind": "hod",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-07"
+  },
+  {
+   "id": "agriculture-005-08",
+   "name": "Tamil Nadu Agricultural University, Coimbatore",
+   "kind": "hod",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-08"
+  },
+  {
+   "id": "agriculture-005-09",
+   "name": "Directorate of Organic Certification",
+   "kind": "hod",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-09"
+  },
+  {
+   "id": "agriculture-005-10",
+   "name": "Directorate of Sugar",
+   "kind": "hod",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-05",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    5
+   ],
+   "hodCode": "005-10"
+  },
+  {
+   "id": "agriculture-food-processing-agri-export-corporation",
+   "name": "Tamil Nadu Food Processing and Agri export Promotion Corporation",
+   "kind": "psu",
+   "parent": "agriculture",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only (agri export); not in R1/R2 department lists"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "higher-education",
+ "nodes": [
+  {
+   "id": "higher-education",
+   "name": "Higher Education Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    20
+   ]
+  },
+  {
+   "id": "higher-education-020-01",
+   "name": "Higher Education Department - Secretariat",
+   "kind": "office",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-01"
+  },
+  {
+   "id": "higher-education-020-02",
+   "name": "Directorate of Collegiate Education",
+   "kind": "hod",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-02"
+  },
+  {
+   "id": "higher-education-020-03",
+   "name": "Directorate of Technical Education",
+   "kind": "hod",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-03"
+  },
+  {
+   "id": "higher-education-020-04",
+   "name": "Universities",
+   "kind": "office",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-04",
+   "note": "budget head for grants to universities, not one office"
+  },
+  {
+   "id": "higher-education-020-05",
+   "name": "Commissionerate of Archives and Historical Research",
+   "kind": "hod",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-05"
+  },
+  {
+   "id": "higher-education-020-06",
+   "name": "Tamil Nadu State Council for Science and Technology",
+   "kind": "hod",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-06"
+  },
+  {
+   "id": "higher-education-020-07",
+   "name": "Tamil Nadu Science and Technology Centre",
+   "kind": "hod",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-07"
+  },
+  {
+   "id": "higher-education-020-08",
+   "name": "Science City, Chennai",
+   "kind": "hod",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-08"
+  },
+  {
+   "id": "higher-education-020-09",
+   "name": "Tamil Nadu State Council for Higher Education",
+   "kind": "hod",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-09"
+  },
+  {
+   "id": "higher-education-020-10",
+   "name": "Tamil Nadu State Council for Technical Education",
+   "kind": "hod",
+   "parent": "higher-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-20"
+   ],
+   "demand": [
+    20
+   ],
+   "hodCode": "020-10"
+  }
+ ]
+}

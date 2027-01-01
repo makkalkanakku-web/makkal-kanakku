@@ -1,0 +1,812 @@
+{
+ "unit": "Rs crore",
+ "publisher": "Comptroller and Auditor General of India; Principal Accountant General (A&E), Tamil Nadu",
+ "statement": "Finance Accounts Volume I: Statement 6 (i), Statement 9, Statements 1 and 2, Notes to Accounts",
+ "notLoaded": {
+  "2023-24": "the book is page images only"
+ },
+ "books": [
+  {
+   "fy": "2017-18",
+   "source": "cag-tn-finance-accounts-2017-18",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/FINANCE_ACCOUNTS_2017_18.pdf",
+   "sha256": "795b8aef1b3986e136060263ff633e62c8405a337fc3f3391a9572e18028116b",
+   "liabilities": {
+    "total": {
+     "opening": 283393.83,
+     "receipts": 162087.93,
+     "repayments": 118963.87,
+     "closing": 326517.89,
+     "page": 51
+    },
+    "publicDebt": {
+     "opening": 252038.62,
+     "receipts": 45721.56,
+     "repayments": 8990.85,
+     "closing": 288769.33,
+     "page": 50
+    },
+    "internalDebt": {
+     "opening": 237700.68,
+     "receipts": 42968.86,
+     "repayments": 8035.14,
+     "closing": 272634.4,
+     "page": 49
+    },
+    "centralLoans": {
+     "opening": 14337.94,
+     "receipts": 2752.7,
+     "repayments": 955.71,
+     "closing": 16134.93,
+     "page": 50
+    },
+    "otherLiabilities": {
+     "opening": 31355.21,
+     "receipts": 116366.37,
+     "repayments": 109973.02,
+     "closing": 37748.56,
+     "page": 51
+    },
+    "marketLoans": {
+     "opening": 182942.19,
+     "receipts": 40965.37,
+     "repayments": 4942.49,
+     "closing": 218965.07,
+     "page": 49
+    },
+    "smallSavings": {
+     "opening": 19325.47,
+     "receipts": 8389.96,
+     "repayments": 6055.56,
+     "closing": 21659.87,
+     "page": 51
+    },
+    "reserveFundsNoInterest": {
+     "opening": 1341.57,
+     "receipts": 5842.93,
+     "repayments": 5307.46,
+     "closing": 1877.04,
+     "page": 51
+    },
+    "reserveFundsInterest": {
+     "opening": 0.0,
+     "receipts": 748.0,
+     "repayments": 748.0,
+     "closing": 0.0,
+     "page": 51
+    },
+    "depositsNoInterest": {
+     "opening": 8106.84,
+     "receipts": 33013.32,
+     "repayments": 31036.93,
+     "closing": 10083.23,
+     "page": 51
+    },
+    "depositsInterest": {
+     "opening": 2581.33,
+     "receipts": 68372.16,
+     "repayments": 66825.07,
+     "closing": 4128.42,
+     "page": 51
+    }
+   },
+   "guarantees": {
+    "maximumGuaranteed": 15517.27,
+    "opening": 29540.0,
+    "additions": 9526.68,
+    "deletions": 2935.63,
+    "closing": 36131.04,
+    "page": 62
+   },
+   "financialPosition": {
+    "internalDebt": {
+     "cur": 272634.4,
+     "prev": 237700.68,
+     "page": 19
+    }
+   }
+  },
+  {
+   "fy": "2018-19",
+   "source": "cag-tn-finance-accounts-vol1-2018-19",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FINANCE-ACCOUNTS-VOLUME-I-2018-19-060016ca877bd05-47666616.pdf",
+   "sha256": "a119529d083fb1ee0ab60f5d9af139c8bfce068cda60a496ab6afade4b238a91",
+   "liabilities": {
+    "total": {
+     "opening": 326517.87,
+     "receipts": 163334.83,
+     "repayments": 121116.56,
+     "closing": 368736.14,
+     "page": 52
+    },
+    "publicDebt": {
+     "opening": 288769.31,
+     "receipts": 47936.22,
+     "repayments": 15063.62,
+     "closing": 321641.91,
+     "page": 51
+    },
+    "internalDebt": {
+     "opening": 272634.38,
+     "receipts": 45596.47,
+     "repayments": 13880.79,
+     "closing": 304350.06,
+     "page": 50
+    },
+    "centralLoans": {
+     "opening": 16134.93,
+     "receipts": 2339.75,
+     "repayments": 1182.83,
+     "closing": 17291.85,
+     "page": 51
+    },
+    "otherLiabilities": {
+     "opening": 37748.56,
+     "receipts": 115398.61,
+     "repayments": 106052.94,
+     "closing": 47094.23,
+     "page": 52
+    },
+    "marketLoans": {
+     "opening": 218965.07,
+     "receipts": 43125.45,
+     "repayments": 10847.74,
+     "closing": 251242.78,
+     "page": 50
+    },
+    "smallSavings": {
+     "opening": 21659.87,
+     "receipts": 8928.21,
+     "repayments": 6478.32,
+     "closing": 24109.76,
+     "page": 52
+    },
+    "reserveFundsNoInterest": {
+     "opening": 1877.04,
+     "receipts": 5364.27,
+     "repayments": 5911.3,
+     "closing": 1330.01,
+     "page": 52
+    },
+    "reserveFundsInterest": {
+     "opening": 0.0,
+     "receipts": 786.0,
+     "repayments": 786.0,
+     "closing": 0.0,
+     "page": 52
+    },
+    "depositsNoInterest": {
+     "opening": 10083.23,
+     "receipts": 39820.62,
+     "repayments": 36257.7,
+     "closing": 13646.15,
+     "page": 52
+    },
+    "depositsInterest": {
+     "opening": 4128.42,
+     "receipts": 60499.51,
+     "repayments": 56619.62,
+     "closing": 8008.31,
+     "page": 52
+    }
+   },
+   "guarantees": {
+    "maximumGuaranteed": 83140.47,
+    "opening": 36131.04,
+    "additions": 14590.74,
+    "deletions": 7060.7,
+    "closing": 43661.08,
+    "page": 62
+   },
+   "financialPosition": {
+    "internalDebt": {
+     "cur": 304350.06,
+     "prev": 272634.4,
+     "page": 21
+    }
+   }
+  },
+  {
+   "fy": "2019-20",
+   "source": "cag-tn-finance-accounts-vol1-2019-20",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FA-Vol-I-2019-20-0619bc6f73691d3-04782687.pdf",
+   "sha256": "748485369335c656db8133792bd63b39c82632518b8164b4b8cc726111df0134",
+   "liabilities": {
+    "total": {
+     "opening": 368736.14,
+     "receipts": 187208.17,
+     "repayments": 132201.56,
+     "closing": 423742.75,
+     "page": 53
+    },
+    "publicDebt": {
+     "opening": 321641.91,
+     "receipts": 66774.3,
+     "repayments": 17866.45,
+     "closing": 370549.76,
+     "page": 52
+    },
+    "internalDebt": {
+     "opening": 304350.06,
+     "receipts": 64784.61,
+     "repayments": 16509.91,
+     "closing": 352624.76,
+     "page": 51
+    },
+    "centralLoans": {
+     "opening": 17291.85,
+     "receipts": 1989.69,
+     "repayments": 1356.54,
+     "closing": 17925.0,
+     "page": 52
+    },
+    "otherLiabilities": {
+     "opening": 47094.23,
+     "receipts": 120433.87,
+     "repayments": 114335.11,
+     "closing": 53192.99,
+     "page": 53
+    },
+    "marketLoans": {
+     "opening": 251242.78,
+     "receipts": 62425.0,
+     "repayments": 12599.08,
+     "closing": 301068.7,
+     "page": 51
+    },
+    "smallSavings": {
+     "opening": 24109.76,
+     "receipts": 9027.68,
+     "repayments": 6662.22,
+     "closing": 26475.22,
+     "page": 53
+    },
+    "reserveFundsNoInterest": {
+     "opening": 1330.01,
+     "receipts": 4337.77,
+     "repayments": 3622.83,
+     "closing": 2044.95,
+     "page": 53
+    },
+    "reserveFundsInterest": {
+     "opening": 0.0,
+     "receipts": 820.52,
+     "repayments": 707.1,
+     "closing": 113.42,
+     "page": 53
+    },
+    "depositsNoInterest": {
+     "opening": 13646.15,
+     "receipts": 35823.98,
+     "repayments": 34234.71,
+     "closing": 15235.42,
+     "page": 53
+    },
+    "depositsInterest": {
+     "opening": 8008.31,
+     "receipts": 70423.92,
+     "repayments": 69108.25,
+     "closing": 9323.98,
+     "page": 53
+    }
+   },
+   "guarantees": {
+    "maximumGuaranteed": 4667.43,
+    "opening": 44163.39,
+    "additions": 9843.75,
+    "deletions": 6688.27,
+    "closing": 47318.87,
+    "page": 62
+   },
+   "financialPosition": {
+    "internalDebt": {
+     "cur": 352624.76,
+     "prev": 304350.06,
+     "page": 22
+    }
+   }
+  },
+  {
+   "fy": "2020-21",
+   "source": "cag-tn-finance-accounts-vol1-2020-21",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FA-Volume-I-2020-21-0628b315c4e63d5-60320536.pdf",
+   "sha256": "a7168d302655edbe1cdd4d2cdd231d215e29520ca7f332a1ec98546f08d69c94",
+   "liabilities": {
+    "total": {
+     "opening": 423742.75,
+     "receipts": 244196.45,
+     "repayments": 149143.32,
+     "closing": 518795.88,
+     "page": 51
+    },
+    "publicDebt": {
+     "opening": 370549.76,
+     "receipts": 102866.97,
+     "repayments": 16228.57,
+     "closing": 457188.16,
+     "page": 50
+    },
+    "internalDebt": {
+     "opening": 352624.76,
+     "receipts": 91997.03,
+     "repayments": 14873.84,
+     "closing": 429747.96,
+     "page": 49
+    },
+    "centralLoans": {
+     "opening": 17925.0,
+     "receipts": 10869.94,
+     "repayments": 1354.73,
+     "closing": 27440.21,
+     "page": 50
+    },
+    "otherLiabilities": {
+     "opening": 53192.99,
+     "receipts": 141329.48,
+     "repayments": 132914.75,
+     "closing": 61607.72,
+     "page": 51
+    },
+    "marketLoans": {
+     "opening": 301068.7,
+     "receipts": 87977.0,
+     "repayments": 11181.16,
+     "closing": 377864.54,
+     "page": 49
+    },
+    "smallSavings": {
+     "opening": 26475.22,
+     "receipts": 8996.98,
+     "repayments": 6119.79,
+     "closing": 29352.41,
+     "page": 51
+    },
+    "reserveFundsNoInterest": {
+     "opening": 2044.95,
+     "receipts": 3538.0,
+     "repayments": 3552.06,
+     "closing": 2030.89,
+     "page": 51
+    },
+    "reserveFundsInterest": {
+     "opening": 113.42,
+     "receipts": 1360.0,
+     "repayments": 1360.0,
+     "closing": 113.42,
+     "page": 51
+    },
+    "depositsNoInterest": {
+     "opening": 15235.42,
+     "receipts": 66281.03,
+     "repayments": 59419.94,
+     "closing": 22096.51,
+     "page": 51
+    },
+    "depositsInterest": {
+     "opening": 9323.98,
+     "receipts": 61153.47,
+     "repayments": 62462.96,
+     "closing": 8014.49,
+     "page": 51
+    }
+   },
+   "guarantees": {
+    "maximumGuaranteed": 44656.11,
+    "opening": 47420.34,
+    "additions": 26697.07,
+    "deletions": 8457.96,
+    "closing": 65659.45,
+    "page": 60
+   },
+   "financialPosition": {
+    "internalDebt": {
+     "cur": 429747.95,
+     "prev": 352624.76,
+     "page": 20
+    }
+   }
+  },
+  {
+   "fy": "2021-22",
+   "source": "cag-tn-finance-accounts-vol1-2021-22",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FINANCE-ACCOUNTS-2021-22-VOLUME-I-063ce7b62c6faf6-89675658.pdf",
+   "sha256": "319866f457f774fc9ba54f998c575d8dcc8cba99d6dad57fc29e90651356b30a",
+   "liabilities": {
+    "total": {
+     "opening": 518795.89,
+     "receipts": 248996.45,
+     "repayments": 157125.43,
+     "closing": 610666.91,
+     "page": 55
+    },
+    "publicDebt": {
+     "opening": 457188.16,
+     "receipts": 104484.99,
+     "repayments": 19737.25,
+     "closing": 541935.9,
+     "page": 54
+    },
+    "internalDebt": {
+     "opening": 429747.96,
+     "receipts": 90842.61,
+     "repayments": 18385.23,
+     "closing": 502205.34,
+     "page": 53
+    },
+    "centralLoans": {
+     "opening": 27440.2,
+     "receipts": 13642.38,
+     "repayments": 1352.02,
+     "closing": 39730.56,
+     "page": 54
+    },
+    "otherLiabilities": {
+     "opening": 61607.73,
+     "receipts": 144511.46,
+     "repayments": 137388.18,
+     "closing": 68731.02,
+     "page": 55
+    },
+    "marketLoans": {
+     "opening": 377864.53,
+     "receipts": 87000.0,
+     "repayments": 14500.08,
+     "closing": 450364.45,
+     "page": 53
+    },
+    "smallSavings": {
+     "opening": 29352.41,
+     "receipts": 9054.37,
+     "repayments": 6373.99,
+     "closing": 32032.79,
+     "page": 55
+    },
+    "reserveFundsNoInterest": {
+     "opening": 2030.89,
+     "receipts": 5285.15,
+     "repayments": 5043.0,
+     "closing": 2273.04,
+     "page": 55
+    },
+    "reserveFundsInterest": {
+     "opening": 113.42,
+     "receipts": 1088.0,
+     "repayments": 1088.0,
+     "closing": 113.42,
+     "page": 55
+    },
+    "depositsNoInterest": {
+     "opening": 22096.51,
+     "receipts": 63894.09,
+     "repayments": 59322.79,
+     "closing": 26667.81,
+     "page": 55
+    },
+    "depositsInterest": {
+     "opening": 8014.5,
+     "receipts": 65189.85,
+     "repayments": 65560.4,
+     "closing": 7643.95,
+     "page": 55
+    }
+   },
+   "guarantees": {
+    "maximumGuaranteed": 64175.63,
+    "opening": 68148.55,
+    "additions": 35917.04,
+    "deletions": 12090.2,
+    "closing": 91975.39,
+    "page": 65
+   },
+   "financialPosition": {
+    "internalDebt": {
+     "cur": 502205.34,
+     "prev": 429747.95,
+     "page": 23
+    },
+    "centralLoans": {
+     "cur": 39730.57,
+     "prev": 27440.21,
+     "page": 23
+    }
+   }
+  },
+  {
+   "fy": "2022-23",
+   "source": "cag-tn-finance-accounts-vol1-2022-23",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-Finance-Accts-Vol-I-22-23-065d88622d755a9-42282986.pdf",
+   "sha256": "7f23bc418ed84cc6330dfa96542be1fd0f1798caf7507407337bb5dfbab9ac61",
+   "liabilities": {
+    "total": {
+     "opening": 610666.91,
+     "receipts": 228906.27,
+     "repayments": 147982.46,
+     "closing": 691590.72,
+     "page": 54
+    },
+    "publicDebt": {
+     "opening": 541935.9,
+     "receipts": 101061.71,
+     "repayments": 27104.4,
+     "closing": 615893.21,
+     "page": 53
+    },
+    "internalDebt": {
+     "opening": 502205.34,
+     "receipts": 90806.43,
+     "repayments": 25376.79,
+     "closing": 567634.98,
+     "page": 52
+    },
+    "centralLoans": {
+     "opening": 39730.56,
+     "receipts": 10255.28,
+     "repayments": 1727.61,
+     "closing": 48258.23,
+     "page": 53
+    },
+    "otherLiabilities": {
+     "opening": 68731.02,
+     "receipts": 127844.56,
+     "repayments": 120878.06,
+     "closing": 75697.51,
+     "page": 54
+    },
+    "marketLoans": {
+     "opening": 450364.45,
+     "receipts": 87000.0,
+     "repayments": 18996.82,
+     "closing": 518367.63,
+     "page": 52
+    },
+    "smallSavings": {
+     "opening": 32032.79,
+     "receipts": 9176.82,
+     "repayments": 7325.58,
+     "closing": 33884.03,
+     "page": 54
+    },
+    "reserveFundsNoInterest": {
+     "opening": 2273.04,
+     "receipts": 6768.17,
+     "repayments": 6829.08,
+     "closing": 2212.13,
+     "page": 54
+    },
+    "reserveFundsInterest": {
+     "opening": 113.42,
+     "receipts": 1585.17,
+     "repayments": 500.02,
+     "closing": 1198.57,
+     "page": 54
+    },
+    "depositsNoInterest": {
+     "opening": 26667.81,
+     "receipts": 80289.75,
+     "repayments": 78546.8,
+     "closing": 28410.76,
+     "page": 54
+    },
+    "depositsInterest": {
+     "opening": 7643.95,
+     "receipts": 30024.65,
+     "repayments": 27676.58,
+     "closing": 9992.02,
+     "page": 54
+    }
+   },
+   "guarantees": {
+    "maximumGuaranteed": 40564.74,
+    "opening": 91975.39,
+    "additions": 33194.18,
+    "deletions": 34460.35,
+    "closing": 90709.22,
+    "page": 63
+   },
+   "financialPosition": {
+    "internalDebt": {
+     "cur": 567634.98,
+     "prev": 502205.34,
+     "page": 23
+    },
+    "centralLoans": {
+     "cur": 48258.24,
+     "prev": 39730.57,
+     "page": 23
+    }
+   }
+  },
+  {
+   "fy": "2024-25",
+   "source": "cag-tn-finance-accounts-vol1-2024-25",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-Finance-Accounts-VOL-I-2024-25-069985766ce7b13-16162327.pdf",
+   "sha256": "58828bcd7172dd20fc7dfdd15d4faa634f859ecc88c564b522a303516bcac4a6",
+   "liabilities": {
+    "total": {
+     "opening": 761522.94,
+     "receipts": 292179.33,
+     "repayments": 196500.07,
+     "closing": 857202.19,
+     "page": 54
+    },
+    "publicDebt": {
+     "opening": 693026.0,
+     "receipts": 145202.72,
+     "repayments": 40684.4,
+     "closing": 797544.33,
+     "page": 53
+    },
+    "internalDebt": {
+     "opening": 642594.0,
+     "receipts": 128163.22,
+     "repayments": 38469.59,
+     "closing": 732287.63,
+     "page": 52
+    },
+    "centralLoans": {
+     "opening": 50432.0,
+     "receipts": 17039.5,
+     "repayments": 2214.81,
+     "closing": 65256.69,
+     "page": 53
+    },
+    "otherLiabilities": {
+     "opening": 68496.94,
+     "receipts": 146976.6,
+     "repayments": 155815.67,
+     "closing": 59657.86,
+     "page": 54
+    },
+    "marketLoans": {
+     "opening": 596619.3,
+     "receipts": 123625.21,
+     "repayments": 31450.0,
+     "closing": 688794.51,
+     "page": 52
+    },
+    "smallSavings": {
+     "opening": 35199.41,
+     "receipts": 9184.26,
+     "repayments": 8170.86,
+     "closing": 36212.81,
+     "page": 54
+    },
+    "reserveFundsNoInterest": {
+     "opening": 2932.33,
+     "receipts": 10158.06,
+     "repayments": 9305.73,
+     "closing": 3784.66,
+     "page": 54
+    },
+    "reserveFundsInterest": {
+     "opening": 134.23,
+     "receipts": 1931.12,
+     "repayments": 1614.43,
+     "closing": 450.91,
+     "page": 54
+    },
+    "depositsNoInterest": {
+     "opening": 20355.71,
+     "receipts": 102613.64,
+     "repayments": 105992.86,
+     "closing": 16976.49,
+     "page": 54
+    },
+    "depositsInterest": {
+     "opening": 9875.26,
+     "receipts": 23089.52,
+     "repayments": 30731.79,
+     "closing": 2232.99,
+     "page": 54
+    }
+   },
+   "guarantees": {
+    "maximumGuaranteed": 72057.4,
+    "opening": 122269.9,
+    "additions": 78642.07,
+    "deletions": 55901.04,
+    "closing": 145010.94,
+    "page": 62
+   },
+   "financialPosition": {
+    "internalDebt": {
+     "cur": 732287.63,
+     "prev": 642594.0,
+     "page": 23
+    },
+    "centralLoans": {
+     "cur": 65256.7,
+     "prev": 61331.57,
+     "page": 23
+    },
+    "publicDebt": {
+     "cur": 797544.33,
+     "prev": 703925.57,
+     "page": 23
+    }
+   },
+   "stated": {
+    "sdrf": {
+     "page": 96,
+     "unionShare": 944.8,
+     "stateShare": 315.2,
+     "paidIn": 1260.0,
+     "paidOut": 1260.0,
+     "closingText": "nil"
+    },
+    "ndrf": {
+     "page": 96,
+     "unionShare": 360.09,
+     "paidIn": 388.09,
+     "paidOut": 281.52,
+     "closing": 106.56
+    },
+    "sdmfIn": {
+     "page": 96,
+     "unionShare": 461.2,
+     "stateShare": 153.8,
+     "paidIn": 615.0
+    },
+    "sdmfOut": {
+     "page": 97,
+     "paidOut": 334.72,
+     "ndmfPaidOut": 128.82,
+     "closing": 280.28,
+     "ndmfClosingText": "nil"
+    },
+    "sinkingFund": {
+     "page": 97,
+     "contributed": 256.95,
+     "guidelineContribution": 3555.45,
+     "closing": 3930.68,
+     "previousClosing": 4383.6
+    },
+    "guaranteeRedemptionFund": {
+     "page": 98,
+     "contributed": 903.93,
+     "closing": 4197.57,
+     "previousClosing": 3293.63
+    },
+    "guaranteeRule": {
+     "page": 90,
+     "outstanding": 122269.9,
+     "pctOfGsdp": 4.49,
+     "gsdp2023_24": 2721570.51,
+     "pctOfRevenueReceipts": 46.21,
+     "revenueReceipts2023_24": 264596.66,
+     "cagConclusion": "within the limit"
+    },
+    "contingencyFund": {
+     "page": 94,
+     "previousCorpus": 150.0,
+     "corpus": 500.0
+    },
+    "fiscalDeficit": {
+     "page": 26,
+     "cur": 101344.06,
+     "prev": 90430.07
+    },
+    "revenueDeficit": {
+     "page": 24,
+     "cur": 45840.12,
+     "prev": 45121.11
+    },
+    "generalCashBalance": {
+     "page": 28,
+     "cur": 5584.34,
+     "prev": 10009.81
+    },
+    "interestPaid": {
+     "page": 57,
+     "cur": 59909.29,
+     "prev": 53565.69
+    },
+    "interestPctOfRevenueReceipts": {
+     "page": 57,
+     "cur": 21.17,
+     "prev": 20.24
+    }
+   }
+  }
+ ]
+}

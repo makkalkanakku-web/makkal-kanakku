@@ -1,0 +1,286 @@
+{
+ "id": "home-prohibition-excise",
+ "nodes": [
+  {
+   "id": "home-prohibition-excise",
+   "name": "Home, Prohibition and Excise Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-demand-book-2025-26-23",
+    "tn-demand-book-2025-26-24",
+    "tn-demand-book-2025-26-25",
+    "tn-demand-book-2025-26-37",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    22,
+    23,
+    24,
+    25,
+    37
+   ]
+  },
+  {
+   "id": "home-prohibition-excise-022-01",
+   "name": "Home, Prohibition and Excise Department - Secretariat",
+   "kind": "office",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-01"
+  },
+  {
+   "id": "home-prohibition-excise-022-02",
+   "name": "Director General of Police",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-02"
+  },
+  {
+   "id": "home-prohibition-excise-022-03",
+   "name": "Commissioner of Police, Chennai",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-03"
+  },
+  {
+   "id": "home-prohibition-excise-022-04",
+   "name": "Protection of Civil Rights, (IGP)",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-04"
+  },
+  {
+   "id": "home-prohibition-excise-022-05",
+   "name": "Directorate of Prosecution",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-05"
+  },
+  {
+   "id": "home-prohibition-excise-022-06",
+   "name": "Directorate of Civil Defence",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-06"
+  },
+  {
+   "id": "home-prohibition-excise-022-07",
+   "name": "Police Training College (DGP)",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-07"
+  },
+  {
+   "id": "home-prohibition-excise-022-08",
+   "name": "Directorate of Litigation",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-08"
+  },
+  {
+   "id": "home-prohibition-excise-022-09",
+   "name": "Directorate of Forensic Science Department",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-09"
+  },
+  {
+   "id": "home-prohibition-excise-022-10",
+   "name": "Tamilnadu Uniformed Service Recruitment Board",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-10"
+  },
+  {
+   "id": "home-prohibition-excise-022-11",
+   "name": "Tamil Nadu Online Gaming Authority",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-22",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    22
+   ],
+   "hodCode": "022-11"
+  },
+  {
+   "id": "home-prohibition-excise-023-01",
+   "name": "Directorate of Fire and Rescue Services",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-23",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    23
+   ],
+   "hodCode": "023-01"
+  },
+  {
+   "id": "home-prohibition-excise-024-01",
+   "name": "Prisons (IGP)",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-24",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    24
+   ],
+   "hodCode": "024-01"
+  },
+  {
+   "id": "home-prohibition-excise-025-01",
+   "name": "Commissionerate of Transport",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-25",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    25
+   ],
+   "hodCode": "025-01"
+  },
+  {
+   "id": "home-prohibition-excise-037-01",
+   "name": "Commissionerate of Prohibition and Excise",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-37",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    37
+   ],
+   "hodCode": "037-01"
+  },
+  {
+   "id": "home-prohibition-excise-037-02",
+   "name": "Advisory Board Constituted under Bootlegger Act 1982",
+   "kind": "hod",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-37"
+   ],
+   "demand": [
+    37
+   ],
+   "hodCode": "037-02"
+  },
+  {
+   "id": "home-prohibition-excise-police-housing-corporation",
+   "name": "Tamil Nadu Police Housing Corporation",
+   "kind": "psu",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Police Housing Corp under Home (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "home-prohibition-excise-tasmac",
+   "name": "Tamil Nadu State Marketing Corporation",
+   "kind": "psu",
+   "parent": "home-prohibition-excise",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  }
+ ]
+}

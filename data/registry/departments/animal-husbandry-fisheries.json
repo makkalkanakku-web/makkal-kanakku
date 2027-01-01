@@ -1,0 +1,107 @@
+{
+ "id": "animal-husbandry-fisheries",
+ "nodes": [
+  {
+   "id": "animal-husbandry-fisheries",
+   "name": "Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-06",
+    "tn-demand-book-2025-26-07",
+    "tn-demand-book-2025-26-08",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "animal-husbandry-fisheries-006-01",
+   "name": "Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department - Secretariat",
+   "kind": "office",
+   "parent": "animal-husbandry-fisheries",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-06",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    6
+   ],
+   "hodCode": "006-01"
+  },
+  {
+   "id": "animal-husbandry-fisheries-006-02",
+   "name": "Directorate of Animal Husbandry",
+   "kind": "hod",
+   "parent": "animal-husbandry-fisheries",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-06",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    6
+   ],
+   "hodCode": "006-02"
+  },
+  {
+   "id": "animal-husbandry-fisheries-006-03",
+   "name": "Tamil Nadu Veterinary and Animal Sciences University",
+   "kind": "hod",
+   "parent": "animal-husbandry-fisheries",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-06"
+   ],
+   "demand": [
+    6
+   ],
+   "hodCode": "006-03"
+  },
+  {
+   "id": "animal-husbandry-fisheries-007-01",
+   "name": "Directorate of Fisheries",
+   "kind": "hod",
+   "parent": "animal-husbandry-fisheries",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-07",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    7
+   ],
+   "hodCode": "007-01"
+  },
+  {
+   "id": "animal-husbandry-fisheries-008-01",
+   "name": "Commissionerate of Milk Production and Dairy Development",
+   "kind": "hod",
+   "parent": "animal-husbandry-fisheries",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-08",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    8
+   ],
+   "hodCode": "008-01"
+  },
+  {
+   "id": "animal-husbandry-fisheries-fisheries-development-corporation",
+   "name": "Tamil Nadu Fisheries Development Corporation",
+   "kind": "psu",
+   "parent": "animal-husbandry-fisheries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Fisheries Dev Corp under AH, Dairying & Fisheries (R2 §1.2a pointer (unverified))"
+  }
+ ]
+}

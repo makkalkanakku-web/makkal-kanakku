@@ -1,0 +1,180 @@
+{
+ "id": "revenue-disaster-management",
+ "nodes": [
+  {
+   "id": "revenue-disaster-management",
+   "name": "Revenue and Disaster Management Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-41",
+    "tn-demand-book-2025-26-51",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    41,
+    51
+   ]
+  },
+  {
+   "id": "revenue-disaster-management-041-01",
+   "name": "Revenue and Disaster Management Department - Secretariat",
+   "kind": "office",
+   "parent": "revenue-disaster-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-41",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    41
+   ],
+   "hodCode": "041-01"
+  },
+  {
+   "id": "revenue-disaster-management-041-02",
+   "name": "Commissionerate of Revenue Administration",
+   "kind": "hod",
+   "parent": "revenue-disaster-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-41",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    41
+   ],
+   "hodCode": "041-02"
+  },
+  {
+   "id": "revenue-disaster-management-041-03",
+   "name": "Commissionerate of Land Reforms",
+   "kind": "hod",
+   "parent": "revenue-disaster-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-41",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    41
+   ],
+   "hodCode": "041-03"
+  },
+  {
+   "id": "revenue-disaster-management-041-05",
+   "name": "Commissionerate of Survey and Settlement",
+   "kind": "hod",
+   "parent": "revenue-disaster-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-41",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    41
+   ],
+   "hodCode": "041-05"
+  },
+  {
+   "id": "revenue-disaster-management-041-06",
+   "name": "Commissionerate of Land Administration",
+   "kind": "hod",
+   "parent": "revenue-disaster-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-41",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    41
+   ],
+   "hodCode": "041-06"
+  },
+  {
+   "id": "revenue-disaster-management-041-07",
+   "name": "Directorate of Urban Land Ceiling & Urban Land Tax",
+   "kind": "hod",
+   "parent": "revenue-disaster-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-41",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    41
+   ],
+   "hodCode": "041-07"
+  },
+  {
+   "id": "revenue-disaster-management-051-01",
+   "name": "Commissionerate of Revenue Administration",
+   "kind": "hod",
+   "parent": "revenue-disaster-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-51"
+   ],
+   "demand": [
+    51
+   ],
+   "hodCode": "051-01",
+   "note": "same office as 041-02 (separate demand for calamity relief)"
+  },
+  {
+   "id": "revenue-disaster-management-district-collectorate",
+   "name": "District Collectorate (District Collector)",
+   "kind": "field_level",
+   "parent": "revenue-disaster-management-041-02",
+   "status": "needs_review",
+   "sources": [
+    "wikipedia-tn-revenue-dept"
+   ],
+   "note": "Field level; counts are from a non-official page until the Revenue Policy Note is opened."
+  },
+  {
+   "id": "revenue-disaster-management-revenue-division",
+   "name": "Revenue Division (Revenue Divisional Officer / Sub-Collector)",
+   "kind": "field_level",
+   "parent": "revenue-disaster-management-district-collectorate",
+   "status": "needs_review",
+   "sources": [
+    "wikipedia-tn-revenue-dept"
+   ],
+   "note": "Field level; counts are from a non-official page until the Revenue Policy Note is opened."
+  },
+  {
+   "id": "revenue-disaster-management-taluk",
+   "name": "Taluk office (Tahsildar)",
+   "kind": "field_level",
+   "parent": "revenue-disaster-management-revenue-division",
+   "status": "needs_review",
+   "sources": [
+    "wikipedia-tn-revenue-dept"
+   ],
+   "note": "Field level; counts are from a non-official page until the Revenue Policy Note is opened."
+  },
+  {
+   "id": "revenue-disaster-management-firka",
+   "name": "Firka / revenue circle (Revenue Inspector)",
+   "kind": "field_level",
+   "parent": "revenue-disaster-management-taluk",
+   "status": "needs_review",
+   "sources": [
+    "wikipedia-tn-revenue-dept"
+   ],
+   "note": "Field level; counts are from a non-official page until the Revenue Policy Note is opened."
+  },
+  {
+   "id": "revenue-disaster-management-revenue-village",
+   "name": "Revenue village (Village Administrative Officer, VAO)",
+   "kind": "field_level",
+   "parent": "revenue-disaster-management-firka",
+   "status": "needs_review",
+   "sources": [
+    "wikipedia-tn-revenue-dept"
+   ],
+   "note": "Field level; counts are from a non-official page until the Revenue Policy Note is opened."
+  }
+ ]
+}

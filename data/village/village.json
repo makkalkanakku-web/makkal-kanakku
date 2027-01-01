@@ -1,0 +1,1848 @@
+{
+ "asOf": "2026-12-27",
+ "note": "Village figures are in places/DISTRICT-CODE.json, read from the public Jal Jeevan Mission table, Format J5. Each decision says in `basis` what it rests on: official, copy (a government paper read in a newspaper’s copy), mixed, or news (the government’s own paper was not seen). Names without a Tamil spelling stay in English until checked.",
+ "record": {
+  "url": "https://ejalshakti.gov.in/JJM/JJMReports/Physical/JJMRep_FHTCCoverage.aspx"
+ },
+ "decisions": [
+  {
+   "id": "opening",
+   "scene": [
+    "debt",
+    22
+   ],
+   "figure": "",
+   "head": {
+    "en": "Chief Minister, here are twelve questions we think need a decision.",
+    "ta": "முதலமைச்சர் அவர்களே, முடிவு தேவை என்று நாங்கள் நினைக்கும் பன்னிரண்டு கேள்விகள் இங்கே."
+   },
+   "intro": {
+    "en": "We chose these twelve and their order. This is not an official list. Each one shows what is being done, what has no answer yet, and our own ideas: the choices, a draft order, and how people could know it is done.",
+    "ta": "இந்தப் பன்னிரண்டையும் அவற்றின் வரிசையையும் நாங்களே தேர்ந்தெடுத்தோம். இது அதிகாரப்பூர்வப் பட்டியல் அல்ல. எது நடந்து வருகிறது, எதற்கு இன்னும் பதில் இல்லை என்பதை ஒவ்வொன்றும் காட்டுகிறது. என்னென்ன வழிகள் உள்ளன, உத்தரவின் வரைவு, வேலை முடிந்ததை மக்கள் எப்படி அறியலாம் ஆகியவை எங்கள் யோசனைகள்."
+   },
+   "source": {
+    "en": "Every number shows its source. Where we found nothing, we say so.",
+    "ta": "ஒவ்வொரு எண்ணுக்கும் ஆதாரம் உண்டு. கிடைக்காததைக் கிடைக்கவில்லை என்றே சொல்கிறோம்."
+   },
+   "links": [
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=108",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=94",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=105",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=6",
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-FA-Volume-I-2020-21-0628b315c4e63d5-60320536.pdf#page=51",
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-Finance-Accounts-VOL-I-2024-25-069985766ce7b13-16162327.pdf#page=54"
+   ]
+  },
+  {
+   "id": "drought",
+   "scene": [
+    "drought",
+    24
+   ],
+   "figure": "24",
+   "head": {
+    "en": "of 38 districts are on the government’s drought list of 22 December 2026.",
+    "ta": "மாவட்டங்கள் அரசின் 22 டிசம்பர் 2026 வறட்சிப் பட்டியலில் உள்ளன. மொத்தம் 38 மாவட்டங்கள்."
+   },
+   "stuck": {
+    "en": "The order gives no amount per acre and no payment date. It says separate orders will follow.",
+    "ta": "ஏக்கருக்கு எவ்வளவு, எந்தத் தேதியில் வழங்கப்படும் என்று அந்த ஆணையில் இல்லை. தனி ஆணைகள் வரும் என்று அது கூறுகிறது."
+   },
+   "order": {
+    "en": "Announce the amount per acre and the date it reaches farmers.",
+    "ta": "ஏக்கருக்கு எவ்வளவு, எந்தத் தேதியில் விவசாயிகளுக்குக் கிடைக்கும் என்று அறிவியுங்கள்."
+   },
+   "office": {
+    "en": "Commissioner of Revenue Administration. Departments have 15 days from 22 December to send proposals: until 6 January.",
+    "ta": "வருவாய் நிர்வாக ஆணையர். துறைகள் டிசம்பர் 22 முதல் 15 நாட்களுக்குள், அதாவது ஜனவரி 6-க்குள், முன்மொழிவுகளை அனுப்ப வேண்டும்."
+   },
+   "officeIsOurReading": false,
+   "source": {
+    "en": "Government Order 891, state gazette 538, 22 December 2026. We read the order itself, with AI help. Later orders searched up to 28 December.",
+    "ta": "அரசாணை 891, அரசிதழ் 538, 22 டிசம்பர் 2026. ஆணையையே படித்தோம். பிந்தைய ஆணைகளை 28 டிசம்பர் வரை தேடினோம்."
+   },
+   "links": [
+    "https://www.stationeryprinting.tn.gov.in/extraordinary/2026/538_Ex_II_1_2026.pdf"
+   ],
+   "tag": {
+    "en": "Drought",
+    "ta": "வறட்சி"
+   },
+   "due": {
+    "en": "Proposals due 6 January",
+    "ta": "துறை முன்மொழிவுகள் ஜனவரி 6-க்குள்"
+   },
+   "basis": "official",
+   "doing": {
+    "en": "You ordered a first ₹1,000 crore on 22 December.",
+    "ta": "டிசம்பர் 22 அன்று முதற்கட்டமாக ₹1,000 கோடிக்கு உத்தரவிட்டீர்கள்."
+   },
+   "ways": [
+    {
+     "en": "Set one amount for all 24 districts now. Farmers know at once, but places with heavier loss get no more.",
+     "ta": "24 மாவட்டங்களுக்கும் ஒரே தொகையை இப்போதே அறிவிக்கலாம். விவசாயிகளுக்கு உடனே தெரியும். ஆனால் அதிக இழப்பு உள்ள இடங்களுக்குக் கூடுதலாகக் கிடைக்காது."
+    },
+    {
+     "en": "Wait for each district’s loss report. The amount fits the loss better, but farmers wait longer.",
+     "ta": "ஒவ்வொரு மாவட்டத்தின் இழப்பு அறிக்கைக்கும் காத்திருக்கலாம். தொகை இழப்புக்குப் பொருத்தமாக இருக்கும். ஆனால் விவசாயிகள் அதிக நாள் காத்திருக்க வேண்டும்."
+    }
+   ],
+   "proof": {
+    "en": "The money is in farmers’ bank accounts, and each district’s total is published.",
+    "ta": "பணம் விவசாயிகளின் வங்கிக் கணக்கில் சேர்ந்திருக்கும். ஒவ்வொரு மாவட்டத்தின் மொத்தத் தொகையும் வெளியாகியிருக்கும்."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "₹1,000 crore is ordered. The order gives no payment date.",
+     "ta": "₹1,000 கோடிக்கு உத்தரவு உள்ளது. எந்தத் தேதியில் வழங்கப்படும் என்று அதில் இல்லை."
+    },
+    "part": [
+     24,
+     38
+    ]
+   }
+  },
+  {
+   "id": "gas",
+   "from": "gas",
+   "due": {
+    "en": "Starts at Pongal",
+    "ta": "பொங்கல் முதல்"
+   },
+   "order": {
+    "en": "Publish the written order: how to apply, which papers are needed, and when the money reaches the bank.",
+    "ta": "அரசாணையை வெளியிடுங்கள்: எப்படி விண்ணப்பிக்க வேண்டும், எந்த ஆவணங்கள் தேவை, பணம் எப்போது வங்கிக்கு வரும்."
+   },
+   "office": {
+    "en": "Food and Consumer Protection Department.",
+    "ta": "உணவு மற்றும் நுகர்வோர் பாதுகாப்புத் துறை."
+   },
+   "officeIsOurReading": true,
+   "basis": "news",
+   "doing": {
+    "en": "News reports say about 1.30 crore families, with a yearly income limit of ₹2.5 lakh, will get the cost of 3 cylinders in their bank accounts. The cost is about ₹4,000 crore a year.",
+    "ta": "சுமார் 1.30 கோடிக் குடும்பங்களுக்கு 3 சிலிண்டர்களின் விலை வங்கிக் கணக்கில் வரும் என்று செய்திகள் கூறுகின்றன. ஆண்டு வருமான வரம்பு ₹2.5 லட்சம். ஆண்டுச் செலவு சுமார் ₹4,000 கோடி."
+   },
+   "stuck": {
+    "en": "We found no written order, and no way to apply yet.",
+    "ta": "எழுத்துப்பூர்வ அரசாணையோ விண்ணப்பிக்கும் வழியோ எங்களுக்கு இன்னும் கிடைக்கவில்லை."
+   },
+   "ways": [
+    {
+     "en": "Open applications before Pongal. Families know early, but papers must be checked quickly.",
+     "ta": "பொங்கலுக்கு முன்பே விண்ணப்பங்களைப் பெறலாம். குடும்பங்களுக்கு முன்கூட்டியே தெரியும். ஆனால் ஆவணங்களை வேகமாகச் சரிபார்க்க வேண்டும்."
+    },
+    {
+     "en": "Start with families already on a government list. It is quicker, but families not on the list may be missed.",
+     "ta": "அரசுப் பட்டியலில் ஏற்கெனவே உள்ள குடும்பங்களுடன் தொடங்கலாம். வேலை வேகமாக நடக்கும். ஆனால் பட்டியலில் இல்லாத குடும்பங்கள் விடுபடலாம்."
+    }
+   ],
+   "proof": {
+    "en": "The order is public, and the first families have the money in the bank.",
+    "ta": "அரசாணை வெளியாகியிருக்கும். முதல் குடும்பங்களுக்கு வங்கியில் பணம் வந்திருக்கும்."
+   },
+   "state": {
+    "is": "unknown",
+    "why": {
+     "en": "This rests on news reports. We found no written order.",
+     "ta": "இது செய்திகளை வைத்துச் சொல்வது. எழுத்து வடிவ உத்தரவு எங்களுக்குக் கிடைக்கவில்லை."
+    },
+    "part": [
+     3,
+     6
+    ]
+   }
+  },
+  {
+   "id": "debt",
+   "from": "why",
+   "stuck": {
+    "en": "The state auditor says the law aims to end this by 2026–27. The plan for this year shows ₹55,775 crore.",
+    "ta": "இதை 2026–27-க்குள் நிறுத்துவது சட்டத்தின் இலக்கு என்று மாநிலத் தணிக்கையாளர் சொல்கிறார். இந்த ஆண்டுத் திட்டத்தில் ₹55,775 கோடி உள்ளது."
+   },
+   "order": {
+    "en": "Announce the new year when loans will be used only for building.",
+    "ta": "எந்த ஆண்டிலிருந்து கடன் கட்டுமானப் பணிகளுக்கு மட்டும் பயன்படும் என்று புதிய இலக்கு ஆண்டை அறிவியுங்கள்."
+   },
+   "office": {
+    "en": "Finance Department.",
+    "ta": "நிதித் துறை."
+   },
+   "officeIsOurReading": true,
+   "basis": "copy",
+   "group": "money",
+   "doing": {
+    "en": "Your three-year plan makes this gap smaller each year: ₹53,933 crore in 2027–28, then ₹51,058 crore in 2028–29.",
+    "ta": "உங்கள் மூன்றாண்டுத் திட்டத்தில் இந்தப் பற்றாக்குறை ஆண்டுதோறும் குறைகிறது: 2027–28-இல் ₹53,933 கோடி, பிறகு 2028–29-இல் ₹51,058 கோடி."
+   },
+   "ways": [
+    {
+     "en": "Set one firm year. It is easy to check, but it needs more income or less spending.",
+     "ta": "ஒரே இலக்கு ஆண்டை உறுதியாக அறிவிக்கலாம். சரிபார்ப்பது எளிது. ஆனால் வருவாய் கூட வேண்டும், அல்லது செலவு குறைய வேண்டும்."
+    },
+    {
+     "en": "Set a smaller target for each year. It is easier to reach, but the end takes longer.",
+     "ta": "ஒவ்வோர் ஆண்டுக்கும் சிறிய இலக்கு வைக்கலாம். எட்டுவது எளிது. ஆனால் முழுமையாக நிறுத்த அதிகக் காலம் ஆகும்."
+    }
+   ],
+   "proof": {
+    "en": "The target year is published, and the gap in each year’s accounts gets smaller.",
+    "ta": "இலக்கு ஆண்டு வெளியாகியிருக்கும். ஒவ்வோர் ஆண்டுக் கணக்கிலும் பற்றாக்குறை குறைந்திருக்கும்."
+   },
+   "state": {
+    "is": "unknown",
+    "why": {
+     "en": "We found no new target year for ending this gap.",
+     "ta": "இந்தப் பற்றாக்குறை முடியும் புதிய இலக்கு ஆண்டு எங்களுக்குக் கிடைக்கவில்லை."
+    },
+    "part": [
+     32,
+     100
+    ]
+   }
+  },
+  {
+   "id": "roads",
+   "from": "roads",
+   "order": {
+    "en": "Publish where the 494 safety works are, and the date each one finishes.",
+    "ta": "494 பாதுகாப்புப் பணிகளும் எங்கே நடக்கின்றன, ஒவ்வொன்றும் எந்தத் தேதியில் முடியும் என்று வெளியிடுங்கள்."
+   },
+   "office": {
+    "en": "Highways and Minor Ports Department, which issued the order.",
+    "ta": "உத்தரவை வெளியிட்ட நெடுஞ்சாலை மற்றும் சிறு துறைமுகங்கள் துறை."
+   },
+   "officeIsOurReading": false,
+   "to": {
+    "en": "Highways and Minor Ports Department",
+    "ta": "நெடுஞ்சாலை மற்றும் சிறு துறைமுகங்கள் துறை"
+   },
+   "basis": "mixed",
+   "group": "people",
+   "doing": {
+    "en": "In November you ordered 494 road safety works.",
+    "ta": "நவம்பரில் 494 சாலைப் பாதுகாப்புப் பணிகளுக்கு உத்தரவிட்டீர்கள்."
+   },
+   "stuck": {
+    "en": "We found no public list of the places, and no finishing dates.",
+    "ta": "எந்தெந்த இடங்கள் என்ற பட்டியலோ, பணி முடியும் தேதிகளோ எங்களுக்குக் கிடைக்கவில்லை."
+   },
+   "ways": [
+    {
+     "en": "Start where most people die. The worst places come first, but some districts wait.",
+     "ta": "அதிகம் பேர் இறக்கும் இடங்களில் முதலில் தொடங்கலாம். மிக மோசமான இடங்கள் முதலில் சரியாகும். ஆனால் சில மாவட்டங்கள் காத்திருக்க வேண்டும்."
+    },
+    {
+     "en": "Start some works in every district. Every district sees work, but the worst places may wait.",
+     "ta": "எல்லா மாவட்டங்களிலும் சில பணிகளைத் தொடங்கலாம். எல்லா இடங்களிலும் பணி நடக்கும். ஆனால் மிக மோசமான இடங்கள் காத்திருக்க நேரலாம்."
+    }
+   ],
+   "proof": {
+    "en": "A public list shows each place, its finishing date, and the deaths there before and after.",
+    "ta": "ஒவ்வோர் இடம், பணி முடியும் தேதி, அங்கே முன்பும் பின்பும் நேர்ந்த மரணங்கள் ஆகியவை பொதுப் பட்டியலில் இருக்கும்."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "494 works are ordered, a news report says. We found no finishing dates.",
+     "ta": "494 பணிகளுக்கு உத்தரவு என்று ஒரு செய்தி சொல்கிறது. முடியும் தேதிகள் எங்களுக்குக் கிடைக்கவில்லை."
+    },
+    "life": true
+   }
+  },
+  {
+   "id": "water",
+   "from": "water",
+   "order": {
+    "en": "Repeat the home tap survey in Madurai and Ramanathapuram, and say which test failed.",
+    "ta": "மதுரையிலும் ராமநாதபுரத்திலும் வீட்டுக் குழாய்க் கணக்கெடுப்பை மீண்டும் நடத்துங்கள். எந்தச் சோதனையில் தேறவில்லை என்றும் சொல்லுங்கள்."
+   },
+   "office": {
+    "en": "Tamil Nadu Water Supply and Drainage Board.",
+    "ta": "தமிழ்நாடு குடிநீர் வடிகால் வாரியம்."
+   },
+   "officeIsOurReading": true,
+   "basis": "official",
+   "group": "people",
+   "stuck": {
+    "en": "In Madurai and Ramanathapuram no sample passed. The survey does not say why. We think it could also mean a fault in testing.",
+    "ta": "மதுரையிலும் ராமநாதபுரத்திலும் ஒரு மாதிரிகூடத் தேறவில்லை. காரணத்தைக் கணக்கெடுப்பு சொல்லவில்லை. சோதனையிலேயே தவறு இருந்திருக்கலாம் என்றும் நினைக்கிறோம்."
+   },
+   "ways": [
+    {
+     "en": "Test only these two districts again. It is quicker, but it says nothing about the others.",
+     "ta": "இந்த இரண்டு மாவட்டங்களில் மட்டும் மீண்டும் சோதிக்கலாம். வேலை வேகமாக முடியும். ஆனால் மற்ற மாவட்டங்களைப் பற்றித் தெரியாது."
+    },
+    {
+     "en": "Test every district again. It gives the whole picture, but takes more time and money.",
+     "ta": "எல்லா மாவட்டங்களிலும் மீண்டும் சோதிக்கலாம். முழு நிலவரமும் தெரியும். ஆனால் அதிக நேரமும் பணமும் தேவை."
+    }
+   ],
+   "proof": {
+    "en": "The new result for each district is published, with the name of each test.",
+    "ta": "ஒவ்வொரு மாவட்டத்தின் புதிய முடிவும், ஒவ்வொரு சோதனையின் பெயரும் வெளியாகியிருக்கும்."
+   },
+   "state": {
+    "is": "unknown",
+    "why": {
+     "en": "The survey does not say why the samples failed.",
+     "ta": "மாதிரிகள் ஏன் தேர்ச்சி பெறவில்லை என்று அந்த ஆய்வு சொல்லவில்லை."
+    },
+    "life": true,
+    "part": [
+     16,
+     100
+    ]
+   }
+  },
+  {
+   "id": "courts",
+   "scene": [
+    "courts",
+    22
+   ],
+   "figure": "26",
+   "head": {
+    "en": "more special courts for child sexual abuse (POCSO) cases were ordered.",
+    "ta": "புதிய சிறப்பு நீதிமன்றங்களுக்கு உத்தரவு: குழந்தைகளுக்கு எதிரான பாலியல் குற்ற வழக்குகளுக்காக."
+   },
+   "stuck": {
+    "en": "We found no opening dates. Another news report says 18,675 cases were waiting in July. We have not seen the court’s own report.",
+    "ta": "திறக்கும் தேதிகள் எங்களுக்குக் கிடைக்கவில்லை. ஜூலையில் 18,675 வழக்குகள் காத்திருந்ததாக மற்றொரு செய்தி கூறுகிறது. நீதிமன்றத்தின் அறிக்கையை நாங்கள் பார்க்கவில்லை."
+   },
+   "order": {
+    "en": "Publish the opening date of each of the 26 courts.",
+    "ta": "26 நீதிமன்றங்களும் திறக்கப்படும் தேதிகளை வெளியிடுங்கள்."
+   },
+   "office": {
+    "en": "Law Department, with the High Court Registry.",
+    "ta": "சட்டத் துறை, உயர் நீதிமன்றப் பதிவகத்துடன் சேர்ந்து."
+   },
+   "officeIsOurReading": true,
+   "source": {
+    "en": "Courts: ETV Bharat, 1 November 2026, from a government press release. Waiting cases: My Chengai, which names a High Court Registry report of July 2026.",
+    "ta": "நீதிமன்றங்கள்: அரசின் செய்திக்குறிப்பை வைத்து ETV Bharat, 1 நவம்பர் 2026. காத்திருக்கும் வழக்குகள்: உயர் நீதிமன்றப் பதிவகத்தின் ஜூலை 2026 அறிக்கையைக் குறிப்பிடும் My Chengai செய்தி."
+   },
+   "links": [
+    "https://www.etvbharat.com/en/state/tamil-nadu-to-get-26-new-special-courts-cases-to-handle-pocso-cases-enn26110104293",
+    "https://www.mychengai.com/tamil-nadu-government-approves-six-new-pocso-special-courts-to-expedite-pending-cases-2026/"
+   ],
+   "tag": {
+    "en": "Special courts",
+    "ta": "சிறப்பு நீதிமன்றங்கள்"
+   },
+   "basis": "news",
+   "group": "people",
+   "doing": {
+    "en": "You ordered these courts at a cost of ₹46.59 crore, a news report of 1 November says. 22 were working then, and 4 more were to open soon.",
+    "ta": "₹46.59 கோடியில் இவற்றுக்கு நீங்கள் உத்தரவிட்டதாக நவம்பர் 1 செய்தி கூறுகிறது. அப்போது 22 இயங்கின. மேலும் 4 விரைவில் திறக்கப்பட இருந்தன."
+   },
+   "ways": [
+    {
+     "en": "Open first where most cases are waiting. The longest lines get help first, but other districts wait.",
+     "ta": "அதிக வழக்குகள் காத்திருக்கும் இடங்களில் முதலில் திறக்கலாம். அங்கே உதவி முதலில் கிடைக்கும். ஆனால் மற்ற மாவட்டங்கள் காத்திருக்க வேண்டும்."
+    },
+    {
+     "en": "Open them all in one month. Every place is treated the same, but the first opening may come later.",
+     "ta": "எல்லாவற்றையும் ஒரே மாதத்தில் திறக்கலாம். எல்லா இடங்களும் சமமாக நடத்தப்படும். ஆனால் முதல் நீதிமன்றம் திறக்கத் தாமதமாகலாம்."
+    }
+   ],
+   "proof": {
+    "en": "Each court has an opening date, and the number of waiting cases is published every month.",
+    "ta": "ஒவ்வொரு நீதிமன்றத்துக்கும் திறப்புத் தேதி இருக்கும். காத்திருக்கும் வழக்குகளின் எண்ணிக்கை மாதந்தோறும் வெளியாகும்."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "₹46.59 crore is ordered, a news report says. We found no opening dates.",
+     "ta": "₹46.59 கோடிக்கு உத்தரவு என்று ஒரு செய்தி சொல்கிறது. திறக்கும் தேதிகள் எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   }
+  },
+  {
+   "id": "taps",
+   "scene": [
+    "village",
+    93
+   ],
+   "figure": "9,01,843",
+   "head": {
+    "en": "village homes have no tap on the government’s record of 27 December 2026.",
+    "ta": "கிராம வீடுகளுக்குக் குழாய் இல்லை என்கிறது அரசின் 27 டிசம்பர் 2026 பதிவு."
+   },
+   "stuck": {
+    "en": "We found no finishing date and no current cost for the rest.",
+    "ta": "மீதி எப்போது முடியும், எவ்வளவு செலவாகும் என்ற விவரம் எங்களுக்குக் கிடைக்கவில்லை."
+   },
+   "order": {
+    "en": "Publish a finishing date for every village that is still waiting.",
+    "ta": "காத்திருக்கும் ஒவ்வோர் ஊருக்கும் பணி முடியும் தேதியை வெளியிடுங்கள்."
+   },
+   "office": {
+    "en": "Tamil Nadu Water Supply and Drainage Board, with the Rural Development Department.",
+    "ta": "தமிழ்நாடு குடிநீர் வடிகால் வாரியம், ஊரக வளர்ச்சித் துறையுடன் சேர்ந்து."
+   },
+   "officeIsOurReading": true,
+   "source": {
+    "en": "Jal Jeevan Mission dashboard, 27 December 2026.",
+    "ta": "ஜல் ஜீவன் மிஷன் பக்கம், 27 டிசம்பர் 2026."
+   },
+   "links": [
+    "https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx"
+   ],
+   "tag": {
+    "en": "Village taps",
+    "ta": "கிராமக் குழாய்கள்"
+   },
+   "basis": "official",
+   "group": "people",
+   "doing": {
+    "en": "93 of every 100 village homes have a tap connection on record.",
+    "ta": "பதிவின்படி 100-இல் 93 கிராம வீடுகளில் குழாய் இணைப்பு உள்ளது."
+   },
+   "ways": [
+    {
+     "en": "Finish the villages with only a few homes left. Many villages are completed soon, but the largest gaps wait.",
+     "ta": "சில வீடுகள் மட்டுமே மீதியுள்ள ஊர்களை முதலில் முடிக்கலாம். பல ஊர்கள் விரைவில் நிறைவடையும். ஆனால் அதிக வீடுகள் மீதியுள்ள ஊர்கள் காத்திருக்க வேண்டும்."
+    },
+    {
+     "en": "Start where most homes are left. The largest gaps come first, but each village takes longer.",
+     "ta": "அதிக வீடுகள் மீதியுள்ள ஊர்களில் முதலில் தொடங்கலாம். பெரிய குறை முதலில் தீரும். ஆனால் ஒவ்வோர் ஊருக்கும் அதிகக் காலம் ஆகும்."
+    }
+   ],
+   "proof": {
+    "en": "Each village has a date, and the people there say that water comes.",
+    "ta": "ஒவ்வோர் ஊருக்கும் தேதி இருக்கும். தண்ணீர் வருகிறது என்று அங்கே வாழும் மக்களே சொல்வார்கள்."
+   },
+   "state": {
+    "is": "unknown",
+    "why": {
+     "en": "We found no current cost and no finishing date for the rest.",
+     "ta": "மீதி வீடுகளுக்கான இன்றைய செலவும் முடியும் தேதியும் எங்களுக்குக் கிடைக்கவில்லை."
+    },
+    "part": [
+     93,
+     100
+    ],
+    "say": {
+     "en": "93 of every 100 village homes have a tap on record.",
+     "ta": "பதிவின்படி ஒவ்வொரு 100 கிராம வீடுகளிலும் 93-இல் குழாய் உள்ளது."
+    }
+   }
+  },
+  {
+   "id": "works",
+   "group": "",
+   "basis": "official",
+   "scene": [
+    "coins",
+    "31,69"
+   ],
+   "figure": "₹31",
+   "tag": {
+    "en": "Building money",
+    "ta": "கட்டுமானப் பணம்"
+   },
+   "due": {
+    "en": "Year ends 31 March",
+    "ta": "ஆண்டு மார்ச் 31-இல் முடிகிறது"
+   },
+   "head": {
+    "en": "of every ₹100 planned for building this year was spent by November.",
+    "ta": "செலவானது: இந்த ஆண்டு கட்டுமானத்துக்குத் திட்டமிட்ட ஒவ்வொரு ₹100-இலும், நவம்பர் வரை."
+   },
+   "doing": {
+    "en": "₹17,542 crore was spent from April to November, out of ₹57,026 crore for the year. In the same months last year it was ₹19,706 crore.",
+    "ta": "ஏப்ரல் முதல் நவம்பர் வரை ₹17,542 கோடி செலவானது. ஆண்டு முழுவதற்கும் ₹57,026 கோடி. கடந்த ஆண்டு இதே மாதங்களில் ₹19,706 கோடி."
+   },
+   "stuck": {
+    "en": "The accounts do not show which works can still finish by March. A low share is not proof of delay, because some money always moves late.",
+    "ta": "எந்தப் பணிகள் மார்ச் மாதத்துக்குள் முடியும் என்று கணக்கில் இல்லை. குறைவாக இருப்பதே தாமதத்துக்குச் சான்று அல்ல. சில பணம் எப்போதும் ஆண்டின் கடைசியில்தான் செலவாகும்."
+   },
+   "ways": [
+    {
+     "en": "Speed up works that can finish by 31 March. The money is used this year, but quality must still be checked.",
+     "ta": "மார்ச் 31-க்குள் முடியக்கூடிய பணிகளை விரைவுபடுத்தலாம். பணம் இந்த ஆண்டே பயன்படும். ஆனால் தரத்தையும் சரிபார்க்க வேண்டும்."
+    },
+    {
+     "en": "Move money from works that cannot start to works that are ready. The money is used, but the waiting work needs a new date.",
+     "ta": "தொடங்க முடியாத பணிகளின் பணத்தைத் தயாராக உள்ள பணிகளுக்கு மாற்றலாம். பணம் பயன்படும். ஆனால் காத்திருக்கும் பணிக்குப் புதிய தேதி தேவை."
+    }
+   ],
+   "order": {
+    "en": "Ask every department for one list: works that will finish by 31 March, and works that will not, with a new date for each.",
+    "ta": "மார்ச் 31-க்குள் முடியும் பணிகள், முடியாத பணிகள், அவற்றின் புதிய தேதிகள் என்று ஒவ்வொரு துறையிடமும் ஒரே பட்டியல் கேளுங்கள்."
+   },
+   "office": {
+    "en": "Finance Department.",
+    "ta": "நிதித் துறை."
+   },
+   "officeIsOurReading": true,
+   "proof": {
+    "en": "The list is public, and the year’s accounts show what was spent on each work.",
+    "ta": "பட்டியல் பொதுவெளியில் இருக்கும். ஒவ்வொரு பணிக்கும் எவ்வளவு செலவானது என்று ஆண்டுக் கணக்கு காட்டும்."
+   },
+   "source": {
+    "en": "Monthly accounts, November 2026, from the state’s Accountant General. Not audited. They include April, before the change of government.",
+    "ta": "மாநிலக் கணக்காயரின் மாதக் கணக்கு, நவம்பர் 2026. தணிக்கை செய்யப்படாதது. ஆட்சி மாறுவதற்கு முந்தைய ஏப்ரல் மாதமும் இதில் உண்டு."
+   },
+   "links": [
+    "https://d1jmc0u14z2tmp.cloudfront.net/uploads/state_accounts_report/account-report-MKI-Nov-2026-06b2516ac8f98c1-55365590.pdf#page=1",
+    "https://d1jmc0u14z2tmp.cloudfront.net/uploads/state_accounts_report/account-report-MKI-Nov-2026-06b2516ac8f98c1-55365590.pdf#page=26"
+   ],
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "₹57,026 crore is planned for the year. ₹17,542 crore was spent by November. A low share is not proof of delay.",
+     "ta": "இந்த ஆண்டுக்கு ₹57,026 கோடி திட்டம். நவம்பர் வரை ₹17,542 கோடி செலவானது. குறைவான பங்கு தாமதத்துக்குச் சான்று அல்ல."
+    },
+    "part": [
+     31,
+     100
+    ]
+   }
+  },
+  {
+   "id": "grants",
+   "group": "",
+   "basis": "official",
+   "scene": [
+    "coins",
+    "20,80"
+   ],
+   "figure": "₹20",
+   "tag": {
+    "en": "Union grants",
+    "ta": "ஒன்றிய அரசின் மானியம்"
+   },
+   "due": {
+    "en": "Year ends 31 March",
+    "ta": "ஆண்டு மார்ச் 31-இல் முடிகிறது"
+   },
+   "head": {
+    "en": "of every ₹100 expected in Union grants this year had come by November.",
+    "ta": "வந்தது: ஒன்றிய அரசிடமிருந்து இந்த ஆண்டு எதிர்பார்த்த ஒவ்வொரு ₹100 மானியத்திலும், நவம்பர் வரை."
+   },
+   "doing": {
+    "en": "₹6,613 crore came from April to November, out of ₹32,922 crore expected for the year. In the same months last year it was ₹11,206 crore.",
+    "ta": "ஏப்ரல் முதல் நவம்பர் வரை ₹6,613 கோடி வந்தது. ஆண்டு முழுவதற்கும் எதிர்பார்த்தது ₹32,922 கோடி. கடந்த ஆண்டு இதே மாதங்களில் ₹11,206 கோடி."
+   },
+   "stuck": {
+    "en": "The accounts do not say why. We do not know which claims were sent, or what each one is waiting for.",
+    "ta": "காரணம் கணக்கில் இல்லை. எந்தக் கோரிக்கைகள் அனுப்பப்பட்டன, ஒவ்வொன்றும் எதற்காகக் காத்திருக்கிறது என்று எங்களுக்குத் தெரியாது."
+   },
+   "ways": [
+    {
+     "en": "First send any papers the state still owes. That is in your hands, but we do not know how many there are.",
+     "ta": "மாநிலம் அனுப்ப வேண்டிய ஆவணங்கள் இருந்தால் முதலில் அனுப்பலாம். அது உங்கள் கையில் உள்ளது. ஆனால் எத்தனை என்று எங்களுக்குத் தெரியாது."
+    },
+    {
+     "en": "First take up the largest claims with the Union government. The sums are bigger, but the answer is not in your hands.",
+     "ta": "பெரிய தொகைகளை ஒன்றிய அரசிடம் முதலில் கேட்கலாம். தொகை பெரியது. ஆனால் பதில் உங்கள் கையில் இல்லை."
+    }
+   ],
+   "order": {
+    "en": "Publish one list: each grant claimed, how much has come, and what the rest is waiting for.",
+    "ta": "கேட்ட ஒவ்வொரு மானியம், இதுவரை வந்த தொகை, மீதி எதற்காகக் காத்திருக்கிறது என்று ஒரே பட்டியலை வெளியிடுங்கள்."
+   },
+   "office": {
+    "en": "Finance Department.",
+    "ta": "நிதித் துறை."
+   },
+   "officeIsOurReading": true,
+   "proof": {
+    "en": "The list is updated every month, and the amount still waiting gets smaller.",
+    "ta": "பட்டியல் மாதந்தோறும் புதுப்பிக்கப்படும். வர வேண்டிய தொகை குறைந்துகொண்டே வரும்."
+   },
+   "source": {
+    "en": "Monthly accounts, November 2026, from the state’s Accountant General. Not audited. They include April, before the change of government.",
+    "ta": "மாநிலக் கணக்காயரின் மாதக் கணக்கு, நவம்பர் 2026. தணிக்கை செய்யப்படாதது. ஆட்சி மாறுவதற்கு முந்தைய ஏப்ரல் மாதமும் இதில் உண்டு."
+   },
+   "links": [
+    "https://d1jmc0u14z2tmp.cloudfront.net/uploads/state_accounts_report/account-report-MKI-Nov-2026-06b2516ac8f98c1-55365590.pdf#page=1",
+    "https://d1jmc0u14z2tmp.cloudfront.net/uploads/state_accounts_report/account-report-MKI-Nov-2026-06b2516ac8f98c1-55365590.pdf#page=14"
+   ],
+   "state": {
+    "is": "part",
+    "why": {
+     "en": "₹6,613 crore of the ₹32,922 crore expected had come by November.",
+     "ta": "நவம்பர் வரை ₹6,613 கோடி வந்தது. எதிர்பார்த்தது ₹32,922 கோடி."
+    },
+    "part": [
+     20,
+     100
+    ]
+   }
+  },
+  {
+   "id": "schools",
+   "group": "people",
+   "basis": "copy",
+   "scene": [
+    "coins",
+    "14,86"
+   ],
+   "figure": "3,734",
+   "tag": {
+    "en": "Government schools",
+    "ta": "அரசுப் பள்ளிகள்"
+   },
+   "head": {
+    "en": "government schools are to get the facilities they need.",
+    "ta": "அரசுப் பள்ளிகளுக்குத் தேவையான வசதிகள் கிடைக்கும் என்பது திட்டம்."
+   },
+   "doing": {
+    "en": "Your budget gives ₹300 crore this year. The whole plan costs ₹2,132 crore. The gold coins show this year’s share.",
+    "ta": "உங்கள் பட்ஜெட்டில் இந்த ஆண்டுக்கு ₹300 கோடி. முழுத் திட்டத்துக்கும் ₹2,132 கோடி. தங்க நாணயங்கள் இந்த ஆண்டின் பங்கு."
+   },
+   "stuck": {
+    "en": "We found no public list of the schools, and no report on whether work has started. That does not mean nothing was done.",
+    "ta": "பள்ளிகளின் பட்டியலோ, வேலை தொடங்கியதா என்ற அறிக்கையோ எங்களுக்குக் கிடைக்கவில்லை. அதனால் எதுவும் நடக்கவில்லை என்று பொருள் அல்ல."
+   },
+   "ways": [
+    {
+     "en": "Publish the full list now. Every parent can look, but some dates may change later.",
+     "ta": "முழுப் பட்டியலையும் இப்போதே வெளியிடலாம். எல்லாப் பெற்றோரும் பார்க்கலாம். ஆனால் சில தேதிகள் பின்னர் மாறலாம்."
+    },
+    {
+     "en": "Publish each school when its work starts. The dates are firmer, but other parents keep waiting.",
+     "ta": "வேலை தொடங்கும்போது ஒவ்வொரு பள்ளியாக வெளியிடலாம். தேதிகள் உறுதியாக இருக்கும். ஆனால் மற்ற பெற்றோர் காத்திருக்க வேண்டும்."
+    }
+   ],
+   "order": {
+    "en": "Publish the name of every school in the plan, what it will get, and the finishing date.",
+    "ta": "திட்டத்தில் உள்ள ஒவ்வொரு பள்ளியின் பெயர், அதற்கு என்ன கிடைக்கும், எப்போது முடியும் என்று வெளியிடுங்கள்."
+   },
+   "office": {
+    "en": "School Education Department.",
+    "ta": "பள்ளிக் கல்வித் துறை."
+   },
+   "officeIsOurReading": false,
+   "proof": {
+    "en": "Parents can find their school on the list and see the work with their own eyes.",
+    "ta": "பெற்றோர் தங்கள் பள்ளியைப் பட்டியலில் கண்டுபிடித்து, வேலையை நேரில் பார்க்க முடியும்."
+   },
+   "source": {
+    "en": "Budget speech, 5 August 2026, DT Next copy, PDF page 11–12. Searched up to 27 December.",
+    "ta": "பட்ஜெட் உரை, 5 ஆகஸ்ட் 2026, DT Next பிரதி, PDF பக்கம் 11–12. 27 டிசம்பர் வரை தேடினோம்."
+   },
+   "links": [
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=11",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=12"
+   ],
+   "state": {
+    "is": "part",
+    "why": {
+     "en": "₹300 crore is given this year. The whole plan costs ₹2,132 crore.",
+     "ta": "இந்த ஆண்டு ₹300 கோடி ஒதுக்கப்பட்டது. முழுத் திட்டத்தின் செலவு ₹2,132 கோடி."
+    },
+    "part": [
+     14,
+     100
+    ],
+    "say": {
+     "en": "₹14 of every ₹100 the whole plan costs is given this year.",
+     "ta": "முழுத் திட்டச் செலவின் ஒவ்வொரு ₹100-இலும் ₹14 இந்த ஆண்டு ஒதுக்கப்பட்டது."
+    }
+   }
+  },
+  {
+   "id": "homes",
+   "group": "people",
+   "basis": "copy",
+   "scene": [
+    "people",
+    0
+   ],
+   "figure": "24,131",
+   "tag": {
+    "en": "Homes for the urban poor",
+    "ta": "நகர்ப்புற ஏழைகளுக்கான வீடுகள்"
+   },
+   "head": {
+    "en": "homes in multi-storey blocks are to be finished this year.",
+    "ta": "அடுக்குமாடி வீடுகளை இந்த ஆண்டு கட்டி முடிப்பது திட்டம்."
+   },
+   "doing": {
+    "en": "Your budget gives ₹1,253 crore. Work is also to begin on 14,194 more homes.",
+    "ta": "உங்கள் பட்ஜெட்டில் இதற்கு ₹1,253 கோடி. மேலும் 14,194 வீடுகளின் பணியைத் தொடங்குவதும் திட்டம்."
+   },
+   "stuck": {
+    "en": "We found no published count of homes finished since August. That does not mean none were finished.",
+    "ta": "ஆகஸ்ட் முதல் எத்தனை வீடுகள் முடிந்தன என்ற கணக்கு எங்களுக்குக் கிடைக்கவில்லை. அதனால் எதுவும் முடியவில்லை என்று பொருள் அல்ல."
+   },
+   "ways": [
+    {
+     "en": "Finish the homes already being built first. Families move in sooner, but new homes start later.",
+     "ta": "ஏற்கெனவே கட்டப்படும் வீடுகளை முதலில் முடிக்கலாம். குடும்பங்கள் விரைவில் குடியேறலாம். ஆனால் புதிய வீடுகளின் பணி தாமதமாகத் தொடங்கும்."
+    },
+    {
+     "en": "Finish and start together. More homes are under way, but money and staff are shared.",
+     "ta": "முடிப்பதையும் தொடங்குவதையும் ஒன்றாகச் செய்யலாம். அதிக வீடுகளில் பணி நடக்கும். ஆனால் பணமும் பணியாளர்களும் பகிரப்படுவார்கள்."
+    }
+   ],
+   "order": {
+    "en": "Publish, for each place, how many homes are finished and the date the rest will be ready.",
+    "ta": "ஒவ்வோர் இடத்திலும் எத்தனை வீடுகள் முடிந்தன, மீதி எந்தத் தேதியில் தயாராகும் என்று வெளியிடுங்கள்."
+   },
+   "office": {
+    "en": "Housing and Urban Development Department.",
+    "ta": "வீட்டுவசதி மற்றும் நகர்ப்புற வளர்ச்சித் துறை."
+   },
+   "officeIsOurReading": true,
+   "proof": {
+    "en": "Families have their keys, and the count is published every month.",
+    "ta": "குடும்பங்களின் கையில் வீட்டுச் சாவி இருக்கும். எண்ணிக்கை மாதந்தோறும் வெளியாகும்."
+   },
+   "source": {
+    "en": "Budget speech, 5 August 2026, DT Next copy, PDF page 53. Searched up to 27 December.",
+    "ta": "பட்ஜெட் உரை, 5 ஆகஸ்ட் 2026, DT Next பிரதி, PDF பக்கம் 53. 27 டிசம்பர் வரை தேடினோம்."
+   },
+   "links": [
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=53"
+   ],
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "₹1,253 crore is in the budget. We found no count of homes finished since August.",
+     "ta": "நிதிநிலை அறிக்கையில் ₹1,253 கோடி உள்ளது. ஆகஸ்ட் முதல் முடிந்த வீடுகளின் எண்ணிக்கை எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   }
+  },
+  {
+   "id": "proofs",
+   "group": "money",
+   "basis": "official",
+   "scene": [
+    "money",
+    0
+   ],
+   "figure": "112",
+   "tag": {
+    "en": "Proof of how grants were used",
+    "ta": "மானியத்தைப் பயன்படுத்தியதற்கான சான்று"
+   },
+   "head": {
+    "en": "certificates showing how grants were used had not reached the auditor by 31 March 2025.",
+    "ta": "மானியப் பயன்பாட்டுச் சான்றிதழ்கள் 31 மார்ச் 2025 வரை தணிக்கையாளருக்கு வரவில்லை."
+   },
+   "doing": {
+    "en": "They cover ₹2,189 crore. One for ₹800 crore came in October 2025, after the due date.",
+    "ta": "இவை ₹2,189 கோடி தொடர்பானவை. ₹800 கோடிக்கான ஒரு சான்றிதழ் கெடு முடிந்த பிறகு அக்டோபர் 2025-இல் வந்தது."
+   },
+   "stuck": {
+    "en": "This count is from before your government. We do not know how many are still missing today. A missing paper is not proof of misuse.",
+    "ta": "இது உங்கள் ஆட்சிக்கு முந்தைய கணக்கு. இன்று எத்தனை மீதி என்று எங்களுக்குத் தெரியாது. சான்றிதழ் வரவில்லை என்பதே முறைகேட்டுக்குச் சான்று அல்ல."
+   },
+   "ways": [
+    {
+     "en": "Give every office one last date. It is simple and fair, but large sums get no special care.",
+     "ta": "எல்லா அலுவலகங்களுக்கும் ஒரே கடைசித் தேதி தரலாம். எளிது, சமமானது. ஆனால் பெரிய தொகைகளுக்குத் தனிக் கவனம் கிடைக்காது."
+    },
+    {
+     "en": "Start with the largest sums. Most of the money is explained sooner, but small old files wait.",
+     "ta": "பெரிய தொகைகளில் தொடங்கலாம். பெரும்பாலான பணத்துக்கு விரைவில் விளக்கம் கிடைக்கும். ஆனால் சிறிய பழைய கோப்புகள் காத்திருக்கும்."
+    }
+   ],
+   "order": {
+    "en": "Publish how many certificates are still missing today, which office must send each, and by what date.",
+    "ta": "இன்று எத்தனை சான்றிதழ்கள் மீதி, எந்த அலுவலகம் அனுப்ப வேண்டும், எந்தத் தேதிக்குள் என்று வெளியிடுங்கள்."
+   },
+   "office": {
+    "en": "Finance Department, with each department that gave the grants.",
+    "ta": "நிதித் துறை, மானியம் வழங்கிய துறைகளுடன் சேர்ந்து."
+   },
+   "officeIsOurReading": true,
+   "proof": {
+    "en": "The next audit report counts fewer missing certificates.",
+    "ta": "அடுத்த தணிக்கை அறிக்கையில் வராத சான்றிதழ்களின் எண்ணிக்கை குறைந்திருக்கும்."
+   },
+   "source": {
+    "en": "State auditor’s report for 2024–25, PDF pages 116 and 117.",
+    "ta": "மாநிலத் தணிக்கை அறிக்கை 2024–25, PDF பக்கங்கள் 116, 117."
+   },
+   "links": [
+    "https://www.digitalreports.cag.gov.in/states/tamilnadu/Tamilnadu.pdf#page=116",
+    "https://www.digitalreports.cag.gov.in/states/tamilnadu/Tamilnadu.pdf#page=117"
+   ],
+   "state": {
+    "is": "unknown",
+    "why": {
+     "en": "The count is from before this government. We do not know how many are missing today.",
+     "ta": "இந்த எண்ணிக்கை இந்த அரசுக்கு முந்தையது. இன்று எத்தனை வரவில்லை என்று எங்களுக்குத் தெரியாது."
+    }
+   }
+  },
+  {
+   "id": "missing",
+   "scene": [
+    "money",
+    0
+   ],
+   "figure": "",
+   "head": {
+    "en": "Five facts we could not find.",
+    "ta": "ஐந்து தகவல்கள் எங்களுக்குக் கிடைக்கவில்லை."
+   },
+   "missing": {
+    "en": [
+     "Money each panchayat received and spent.",
+     "How many families live in huts.",
+     "What the remaining taps will cost.",
+     "How many doctors and nurses each government hospital needs, and how many it has.",
+     "Whether each ration shop has rice, dal and oil in stock."
+    ],
+    "ta": [
+     "ஒவ்வோர் ஊராட்சிக்கும் வந்த பணமும் செலவும்.",
+     "எத்தனை குடும்பங்கள் குடிசையில் வாழ்கின்றன.",
+     "மீதிக் குழாய்களுக்கு ஆகும் செலவு.",
+     "ஒவ்வோர் அரசு மருத்துவமனைக்கும் எத்தனை மருத்துவர்கள், செவிலியர்கள் தேவை, எத்தனை பேர் இருக்கிறார்கள்.",
+     "ஒவ்வொரு ரேஷன் கடையிலும் அரிசி, பருப்பு, எண்ணெய் இருப்பில் உள்ளதா."
+    ]
+   },
+   "order": {
+    "en": "Put these five facts in public, place by place.",
+    "ta": "இந்த ஐந்து தகவல்களையும் ஊர் வாரியாக வெளியிடுங்கள்."
+   },
+   "office": {
+    "en": "Rural Development, Water Supply, Health, and Food departments.",
+    "ta": "ஊரக வளர்ச்சி, குடிநீர் வழங்கல், மருத்துவம், உணவு ஆகிய துறைகள்."
+   },
+   "officeIsOurReading": true,
+   "source": {
+    "en": "Budget speech, 5 August 2026, DT Next copy, PDF page 66. Searched up to 27 December.",
+    "ta": "பட்ஜெட் உரை, 5 ஆகஸ்ட் 2026, DT Next பிரதி, PDF பக்கம் 66. 27 டிசம்பர் வரை தேடினோம்."
+   },
+   "links": [
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=66"
+   ],
+   "basis": "copy",
+   "doing": {
+    "en": "The budget speech promised a door-to-door count of families in huts.",
+    "ta": "குடிசையில் வாழும் குடும்பங்களை வீடு வீடாகக் கணக்கெடுப்பதாக பட்ஜெட் உரையில் தெரிவிக்கப்பட்டது."
+   },
+   "proof": {
+    "en": "Anyone can open these facts for their own place.",
+    "ta": "யார் வேண்டுமானாலும் தங்கள் ஊரின் தகவலைப் பார்க்க முடியும்."
+   }
+  }
+ ],
+ "alias": {
+  "karan": "karan-151032"
+ },
+ "drought": {
+  "count": 24,
+  "note": "G.O.Ms.No.891, Revenue and Disaster Management, 22 December 2026, Tamil Nadu Government Gazette Extraordinary 538. PDF read on 28 December 2026; sha256 b8c62396b6255afa4892ca9cfd23cbff59db091613375de21575a964a3438967. The 24 names are in paragraph 4, separate orders in 5, the 15 days in 6, the money in 7, the remaining districts in 3. Names use the spellings of the tap-water record.",
+  "districts": [
+   "ariyalur",
+   "cuddalore",
+   "dharmapuri",
+   "erode",
+   "chengalpattu",
+   "kancheepuram",
+   "kanniyakumari",
+   "karur",
+   "krishnagiri",
+   "madurai",
+   "mayiladuthurai",
+   "nagapattinam",
+   "namakkal",
+   "perambalur",
+   "pudukkottai",
+   "salem",
+   "thanjavur",
+   "thiruvallur",
+   "tiruvannamalai",
+   "thiruvarur",
+   "tiruppur",
+   "ranipet",
+   "kallakurichi",
+   "viluppuram"
+  ],
+  "links": [
+   "https://www.stationeryprinting.tn.gov.in/extraordinary/2026/538_Ex_II_1_2026.pdf"
+  ]
+ },
+ "rupee": {
+  "out": [
+   {
+    "n": 15,
+    "name": {
+     "en": "Interest and other debt charges",
+     "ta": "கடன் வட்டியும் கடன் செலவுகளும்"
+    },
+    "crore": 70849
+   },
+   {
+    "n": 10,
+    "name": {
+     "en": "Paying back loans",
+     "ta": "கடனைத் திருப்பிச் செலுத்துதல்"
+    },
+    "crore": 47040
+   },
+   {
+    "n": 9,
+    "name": {
+     "en": "Pensions",
+     "ta": "ஓய்வூதியம்"
+    },
+    "crore": 46214
+   },
+   {
+    "n": 11,
+    "name": {
+     "en": "Schools and colleges",
+     "ta": "பள்ளிகளும் கல்லூரிகளும்"
+    },
+    "crore": 55183
+   },
+   {
+    "n": 11,
+    "name": {
+     "en": "Villages and towns",
+     "ta": "கிராமங்களும் நகரங்களும்"
+    },
+    "crore": 55742
+   },
+   {
+    "n": 5,
+    "name": {
+     "en": "Health",
+     "ta": "மருத்துவம்"
+    },
+    "crore": 21904
+   },
+   {
+    "n": 7,
+    "name": {
+     "en": "Roads and transport",
+     "ta": "சாலையும் போக்குவரத்தும்"
+    },
+    "crore": 33002
+   },
+   {
+    "n": 4,
+    "name": {
+     "en": "Electricity",
+     "ta": "மின்சாரம்"
+    },
+    "crore": 21178
+   },
+   {
+    "n": 28,
+    "name": {
+     "en": "Everything else",
+     "ta": "மற்ற அனைத்தும்"
+    },
+    "crore": 135453
+   }
+  ],
+  "in": [
+   {
+    "n": 46,
+    "name": {
+     "en": "The state’s own taxes",
+     "ta": "மாநிலத்தின் சொந்த வரிகள்"
+    },
+    "crore": 220895
+   },
+   {
+    "n": 31,
+    "name": {
+     "en": "New loans",
+     "ta": "புதிய கடன்கள்"
+    },
+    "crore": 152040
+   },
+   {
+    "n": 12,
+    "name": {
+     "en": "Share of Union taxes",
+     "ta": "ஒன்றிய வரிகளில் பங்கு"
+    },
+    "crore": 58022
+   },
+   {
+    "n": 6,
+    "name": {
+     "en": "Fees and other income",
+     "ta": "கட்டணங்களும் பிற வருமானமும்"
+    },
+    "crore": 28819
+   },
+   {
+    "n": 5,
+    "name": {
+     "en": "Union grants",
+     "ta": "ஒன்றிய அரசின் மானியங்கள்"
+    },
+    "crore": 23834
+   }
+  ]
+ },
+ "works": [
+  {
+   "id": "village-schools",
+   "name": {
+    "en": "Village primary and middle school facilities",
+    "ta": "ஊராட்சித் தொடக்க, நடுநிலைப் பள்ளி வசதிகள்"
+   },
+   "given": 275,
+   "back": 275,
+   "spentOf100": 0,
+   "reason": "none",
+   "page": 335,
+   "note": {
+    "en": "In the same year ₹840 crore was spent on other school buildings. The present government has announced a new plan for 3,734 schools, with ₹300 crore for this year.",
+    "ta": "அதே ஆண்டில் மற்ற பள்ளிக் கட்டடங்களுக்கு ₹840 கோடி செலவானது. இப்போதைய அரசு 3,734 பள்ளிகளுக்குப் புதிய திட்டம் அறிவித்துள்ளது. இந்த ஆண்டுக்கு ₹300 கோடி."
+   },
+   "links": [
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-Appropriation-Accounts-2024-25-0699856fc64fc22-37231673.pdf#page=335",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf"
+   ]
+  },
+  {
+   "id": "village-roads",
+   "name": {
+    "en": "Village roads (PMGSY-III and NABARD works)",
+    "ta": "கிராமச் சாலைகள் (PMGSY-III, நபார்டு பணிகள்)"
+   },
+   "given": 3421,
+   "back": 2068,
+   "spentOf100": 40,
+   "reason": "late-centre",
+   "page": 313,
+   "note": {
+    "en": "Another village road scheme was given ₹300 crore more in the same year.",
+    "ta": "அதே ஆண்டில் மற்றொரு கிராமச் சாலைத் திட்டத்துக்கு ₹300 கோடி கூடுதலாகக் கிடைத்தது."
+   },
+   "links": [
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-Appropriation-Accounts-2024-25-0699856fc64fc22-37231673.pdf#page=313"
+   ]
+  },
+  {
+   "id": "polytechnics",
+   "name": {
+    "en": "Upgrading polytechnic colleges",
+    "ta": "பாலிடெக்னிக் கல்லூரிகளை மேம்படுத்துதல்"
+   },
+   "given": 157,
+   "back": 157,
+   "spentOf100": 0,
+   "reason": "less-needed",
+   "page": 168,
+   "links": [
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-Appropriation-Accounts-2024-25-0699856fc64fc22-37231673.pdf#page=168"
+   ]
+  },
+  {
+   "id": "ring-road",
+   "name": {
+    "en": "Chennai peripheral ring road, first section",
+    "ta": "சென்னை எல்லை வட்டச் சாலை, முதல் பகுதி"
+   },
+   "given": 900,
+   "back": 619,
+   "spentOf100": 31,
+   "reason": "tender-land",
+   "page": 170,
+   "links": [
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-Appropriation-Accounts-2024-25-0699856fc64fc22-37231673.pdf#page=170"
+   ]
+  },
+  {
+   "id": "maduravoyal",
+   "name": {
+    "en": "Chennai Port to Maduravoyal elevated road",
+    "ta": "சென்னைத் துறைமுகம் – மதுரவாயல் மேம்பாலச் சாலை"
+   },
+   "given": 36,
+   "back": 36,
+   "spentOf100": 0,
+   "reason": "none",
+   "page": 174,
+   "note": {
+    "en": "The Union government’s highways authority is building this road, as reported in September 2025. This is only the line in the state’s own budget.",
+    "ta": "ஒன்றிய அரசின் நெடுஞ்சாலை ஆணையம் இந்தச் சாலையைக் கட்டுகிறது (செப்டம்பர் 2025 செய்தி). இது மாநில பட்ஜெட்டில் உள்ள ஒரு தலைப்பு மட்டுமே."
+   },
+   "links": [
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-Appropriation-Accounts-2024-25-0699856fc64fc22-37231673.pdf#page=174",
+    "https://www.dtnext.in/news/chennai/nhai-aims-to-complete-rs-5570-crore-chennai-port-maduravoyal-elevated-expressway-by-2027-846983"
+   ]
+  },
+  {
+   "id": "coimbatore-airport",
+   "name": {
+    "en": "Land for Coimbatore airport",
+    "ta": "கோவை விமான நிலையத்துக்கான நிலம்"
+   },
+   "given": 100,
+   "back": 100,
+   "spentOf100": 0,
+   "reason": "less-needed",
+   "page": 214,
+   "links": [
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-Appropriation-Accounts-2024-25-0699856fc64fc22-37231673.pdf#page=214"
+   ]
+  }
+ ],
+ "sabha": {
+  "note": "Jal Jeevan Mission Format J8, as on 27 December 2026. 'Certified' means the grama sabha passed a resolution confirming that every home, school and anganwadi gets tap water (PIB 2182568). gs 1 = certified, gs 0 = reported complete but not certified. The state row says 9,516 panchayats reported and 9,170 certified; two panchayats are listed twice there, so 9,168 villages here.",
+  "waiting": 346,
+  "confirmed": 9168,
+  "links": [
+   "https://ejalshakti.gov.in/JJM/JJMReports/Physical/JJMRep_HarGharJalVillage.aspx",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=2182568"
+  ]
+ },
+ "now": [
+  {
+   "id": "debt",
+   "scene": [
+    "debt",
+    22
+   ],
+   "figure": "₹11",
+   "tag": {
+    "en": "Debt",
+    "ta": "கடன்"
+   },
+   "head": {
+    "en": "lakh crore is what the state plans to owe by March 2027.",
+    "ta": "லட்சம் கோடி: மார்ச் 2027-இல் அரசின் கடன் இவ்வளவு இருக்கும் என்பது திட்டம்."
+   },
+   "then": {
+    "party": "dmk",
+    "when": {
+     "en": "May 2021 to May 2026",
+     "ta": "மே 2021 முதல் மே 2026 வரை"
+    },
+    "big": "",
+    "text": {
+     "en": "It began with ₹5.19 lakh crore (March 2021). The last audited figure we have is ₹8.57 lakh crore (March 2025).",
+     "ta": "தொடக்கத்தில் ₹5.19 லட்சம் கோடி (மார்ச் 2021). எங்களிடம் உள்ள கடைசித் தணிக்கைக் கணக்கு ₹8.57 லட்சம் கோடி (மார்ச் 2025)."
+    }
+   },
+   "now": {
+    "party": "tvk",
+    "when": {
+     "en": "Since May 2026",
+     "ta": "மே 2026 முதல்"
+    },
+    "big": "",
+    "text": {
+     "en": "It says it took over about ₹10 lakh crore. Its own plan for March 2027 is ₹10.99 lakh crore.",
+     "ta": "சுமார் ₹10 லட்சம் கோடிக் கடனுடன் ஆட்சியை ஏற்றதாகக் கூறுகிறது. மார்ச் 2027-க்கு அதன் சொந்தத் திட்டம் ₹10.99 லட்சம் கோடி."
+    }
+   },
+   "ask": {
+    "en": "The state plans to owe about ₹11 lakh crore by March 2027. In which year will the debt stop growing, and how?",
+    "ta": "மார்ச் 2027-இல் அரசின் கடன் சுமார் ₹11 லட்சம் கோடியாக இருக்கும் என்பது திட்டம். கடன் எந்த ஆண்டில் ஏறாமல் நிற்கும், எப்படி?"
+   },
+   "note": {
+    "en": "Loans and other money the state must pay back. One coin is about ₹50,000 crore: March 2021, March 2025, and the plan for March 2027. Guarantees for state companies are not included. The government’s three-year plan lowers debt from 27.01% to 26.10% of the state’s economy by 2028–29, but the amount still grows.",
+    "ta": "கடன்களும் அரசு திருப்பித் தர வேண்டிய மற்றப் பணமும். ஒரு நாணயம் சுமார் ₹50,000 கோடி: மார்ச் 2021, மார்ச் 2025, மார்ச் 2027 திட்டம். அரசு நிறுவனங்களுக்கான உத்தரவாதங்கள் சேரவில்லை. அரசின் மூன்றாண்டுத் திட்டப்படி 2028–29-க்குள் கடன் மாநிலப் பொருளாதாரத்தில் 27.01%-இலிருந்து 26.10% ஆகக் குறையும். ஆனால் தொகை தொடர்ந்து ஏறும்."
+   },
+   "links": [
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=94",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=105",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=6",
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-FA-Volume-I-2020-21-0628b315c4e63d5-60320536.pdf#page=51",
+    "https://cag.gov.in/uploads/state_accounts_report/account-report-Finance-Accounts-VOL-I-2024-25-069985766ce7b13-16162327.pdf#page=54"
+   ],
+   "cap": [
+    {
+     "en": "March 2021",
+     "ta": "மார்ச் 2021"
+    },
+    {
+     "en": "March 2025",
+     "ta": "மார்ச் 2025"
+    },
+    {
+     "en": "March 2027, plan",
+     "ta": "மார்ச் 2027, திட்டம்"
+    }
+   ],
+   "amounts": [
+    "5.19",
+    "8.57",
+    "10.99"
+   ],
+   "story": [
+    {
+     "en": "Debt is money the state borrowed. It must be paid back. It is not income.",
+     "ta": "கடன் என்பது அரசு வாங்கிய பணம். அதைத் திருப்பித் தர வேண்டும். அது வருமானம் அல்ல."
+    },
+    {
+     "en": "In March 2021 the state owed ₹5.19 lakh crore.",
+     "ta": "மார்ச் 2021-இல் அரசின் கடன் ₹5.19 லட்சம் கோடி.",
+     "pick": 0
+    },
+    {
+     "en": "By March 2025 it owed ₹8.57 lakh crore.",
+     "ta": "மார்ச் 2025-இல் அது ₹8.57 லட்சம் கோடி ஆனது.",
+     "pick": 1
+    },
+    {
+     "en": "The plan for March 2027 is ₹10.99 lakh crore. That is more than twice the 2021 amount.",
+     "ta": "மார்ச் 2027-க்கான திட்டம் ₹10.99 லட்சம் கோடி. இது 2021-இல் இருந்ததைவிட இரண்டு மடங்குக்கும் அதிகம்.",
+     "pick": 2
+    }
+   ]
+  },
+  {
+   "id": "source",
+   "scene": [
+    "income",
+    33
+   ],
+   "figure": "₹33",
+   "tag": {
+    "en": "Where the money comes from",
+    "ta": "பணம் எங்கிருந்து வருகிறது"
+   },
+   "head": {
+    "en": "of every ₹100 the state plans to get this year is new loans.",
+    "ta": "புதிய கடன்: இந்த ஆண்டு வரும் என்று அரசு திட்டமிட்ட ஒவ்வொரு ₹100-இலும் இவ்வளவு."
+   },
+   "rows": [
+    {
+     "n": 49,
+     "name": {
+      "en": "The state’s own income",
+      "ta": "அரசின் சொந்த வருவாய்"
+     },
+     "crore": 254575,
+     "what": {
+      "en": "₹49 is the state’s own income, such as taxes and fees. This is not a loan.",
+      "ta": "₹49 அரசின் சொந்த வருவாய். வரி, கட்டணம் போன்றவை. இது கடன் அல்ல."
+     }
+    },
+    {
+     "n": 18,
+     "name": {
+      "en": "From the Union government",
+      "ta": "ஒன்றிய அரசிடமிருந்து"
+     },
+     "crore": 95453,
+     "what": {
+      "en": "₹18 comes from the Union government: a share of Union taxes, and grants. This is not a loan.",
+      "ta": "₹18 ஒன்றிய அரசிடமிருந்து வருகிறது. ஒன்றிய வரியில் ஒரு பங்கும், மானியங்களும். இது கடன் அல்ல."
+     }
+    },
+    {
+     "n": 33,
+     "name": {
+      "en": "New loans",
+      "ta": "புதிய கடன்"
+     },
+     "crore": 173445,
+     "what": {
+      "en": "₹33 is new loans. This must be paid back, with interest.",
+      "ta": "₹33 புதிய கடன். இதை வட்டியுடன் திருப்பித் தர வேண்டும்."
+     }
+    }
+   ],
+   "more": {
+    "en": "So far, April to November 2026: ₹1,96,285 crore came in, not counting loans. ₹2,45,936 crore was spent.",
+    "ta": "இதுவரை, ஏப்ரல் முதல் நவம்பர் 2026 வரை: கடன் தவிர ₹1,96,285 கோடி வந்தது. ₹2,45,936 கோடி செலவானது."
+   },
+   "ask": {
+    "en": "In this year’s plan, ₹33 of every ₹100 is new loans. How will the state raise its own income without a new burden on the poor?",
+    "ta": "இந்த ஆண்டுத் திட்டத்தில் ஒவ்வொரு ₹100-இலும் ₹33 புதிய கடன். ஏழைகளுக்குப் புதிய சுமை இல்லாமல் சொந்த வருவாயை அரசு எப்படி உயர்த்தும்?"
+   },
+   "note": {
+    "en": "The plan for 2026–27, made by this government. Coins are rounded. The figures so far are not audited, and include April, before the change of government. The ₹100 is all the money the state plans to get, loans included. New loans are counted before old loans are paid back.",
+    "ta": "இந்த அரசின் 2026–27 திட்டம். நாணயங்கள் முழு எண்ணாக்கப்பட்டவை. இதுவரையிலான கணக்கு தணிக்கை செய்யப்படாதது. ஆட்சி மாறுவதற்கு முந்தைய ஏப்ரல் மாதமும் அதில் உண்டு. ₹100 என்பது கடனையும் சேர்த்து அரசு எதிர்பார்க்கும் மொத்த வரவு. பழைய கடனைத் திருப்பிச் செலுத்தும் பணம் இதில் கழிக்கப்படவில்லை."
+   },
+   "links": [
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=108",
+    "https://d1jmc0u14z2tmp.cloudfront.net/uploads/state_accounts_report/account-report-MKI-Nov-2026-06b2516ac8f98c1-55365590.pdf"
+   ],
+   "story": [
+    {
+     "en": "Here are 100 coins. Together they are all the money the state plans to get this year.",
+     "ta": "இதோ 100 நாணயங்கள். இந்த ஆண்டு அரசுக்கு வரும் என்று திட்டமிட்ட மொத்தப் பணமும் இதுதான்."
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "scene": [
+    "loans",
+    32
+   ],
+   "figure": "₹32",
+   "tag": {
+    "en": "Why the state borrows",
+    "ta": "அரசு ஏன் கடன் வாங்குகிறது"
+   },
+   "head": {
+    "en": "of every ₹100 the state plans to borrow is for day-to-day costs.",
+    "ta": "அன்றாடச் செலவுக்கு: வாங்கத் திட்டமிட்ட ஒவ்வொரு ₹100 கடனிலும் இவ்வளவு."
+   },
+   "rows": [
+    {
+     "n": 38,
+     "name": {
+      "en": "Building roads, schools and other works, and lending",
+      "ta": "சாலை, பள்ளி போன்ற பணிகளும், அரசு தரும் கடன்களும்"
+     },
+     "crore": 66060,
+     "what": {
+      "en": "₹38 is for building things such as roads and schools, and for money the state lends to others. The state borrows this.",
+      "ta": "₹38 சாலை, பள்ளி போன்றவற்றைக் கட்டவும், அரசு மற்றவர்களுக்குக் கடன் தரவும். இதை அரசு கடனாக வாங்குகிறது."
+     }
+    },
+    {
+     "n": 32,
+     "name": {
+      "en": "Day-to-day costs the income does not cover",
+      "ta": "வருவாய் போதாமல் போகும் அன்றாடச் செலவு"
+     },
+     "crore": 55775,
+     "what": {
+      "en": "₹32 fills a gap. The state’s income does not cover its day-to-day costs, such as salaries, pensions and interest.",
+      "ta": "₹32 பற்றாக்குறையை நிரப்ப. சம்பளம், ஓய்வூதியம், வட்டி போன்ற அன்றாடச் செலவுக்கு அரசின் வருவாய் போதவில்லை."
+     }
+    },
+    {
+     "n": 30,
+     "name": {
+      "en": "Paying back old loans",
+      "ta": "பழைய கடனைத் திருப்பிச் செலுத்துதல்"
+     },
+     "crore": 51971,
+     "what": {
+      "en": "₹30 pays back old loans. New loans are taken to close old loans.",
+      "ta": "₹30 பழைய கடனை அடைக்க. பழைய கடனை அடைக்கப் புதிய கடன் வாங்கப்படுகிறது."
+     }
+    }
+   ],
+   "ask": {
+    "en": "In this year’s plan, ₹32 of every ₹100 borrowed covers day-to-day costs. In which year will loans be used only for building?",
+    "ta": "இந்த ஆண்டுத் திட்டத்தில் ஒவ்வொரு ₹100 கடனிலும் ₹32 அன்றாடச் செலவுக்குப் போகிறது. எந்த ஆண்டிலிருந்து கடன் கட்டுமானப் பணிகளுக்கு மட்டும் பயன்படும்?"
+   },
+   "note": {
+    "en": "Our own sum from the government’s plan for 2026–27. These three needs come to slightly more than the loans; a small part is met from elsewhere. The law aims to end borrowing for day-to-day costs by 2026–27, the state auditor says.",
+    "ta": "அரசின் 2026–27 திட்டத்திலிருந்து நாங்கள் போட்ட கணக்கு. இந்த மூன்று தேவைகளும் கடனைவிடச் சற்று அதிகம். மீதி வேறு வழியில் கிடைக்கிறது. அன்றாடச் செலவுக்குக் கடன் வாங்குவதை 2026–27-க்குள் நிறுத்துவதே சட்டத்தின் இலக்கு என்று மாநிலத் தணிக்கை அறிக்கை கூறுகிறது."
+   },
+   "links": [
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=108",
+    "https://www.digitalreports.cag.gov.in/states/tamilnadu/Tamilnadu.pdf#page=67"
+   ],
+   "story": [
+    {
+     "en": "Now 100 coins show what this year’s new loans are needed for.",
+     "ta": "இப்போது 100 நாணயங்கள், இந்த ஆண்டுப் புதிய கடன் எதற்குத் தேவை என்று காட்டுகின்றன."
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "scene": [
+    "coins",
+    15
+   ],
+   "figure": "₹15",
+   "tag": {
+    "en": "Where the money goes",
+    "ta": "பணம் எங்கே போகிறது"
+   },
+   "head": {
+    "en": "of every ₹100 the state plans to spend goes to interest alone.",
+    "ta": "வட்டிக்கு மட்டும்: செலவிடத் திட்டமிட்ட ஒவ்வொரு ₹100-இலும் இவ்வளவு."
+   },
+   "rows": [
+    {
+     "n": 33,
+     "name": {
+      "en": "Help and subsidies to people and local bodies",
+      "ta": "மக்களுக்கும் உள்ளாட்சிகளுக்கும் உதவியும் மானியமும்"
+     },
+     "crore": 174494,
+     "what": {
+      "en": "₹33 is help and subsidies: money for people, and for village and town bodies. People do not pay it back.",
+      "ta": "₹33 உதவியும் மானியமும். மக்களுக்கும், ஊராட்சிகளுக்கும் நகராட்சிகளுக்கும் தரும் பணம். மக்கள் இதைத் திருப்பித் தர வேண்டாம்."
+     }
+    },
+    {
+     "n": 17,
+     "name": {
+      "en": "Salaries",
+      "ta": "சம்பளம்"
+     },
+     "crore": 91032,
+     "what": {
+      "en": "₹17 is salaries for people who work for the government.",
+      "ta": "₹17 அரசுப் பணியில் இருப்பவர்களின் சம்பளம்."
+     }
+    },
+    {
+     "n": 15,
+     "name": {
+      "en": "Interest on loans",
+      "ta": "கடன் வட்டி"
+     },
+     "crore": 78683,
+     "what": {
+      "en": "₹15 is interest: the price of past loans. Paying it does not make the loans smaller.",
+      "ta": "₹15 வட்டி. பழைய கடனுக்குத் தரும் விலை. இதைக் கட்டினாலும் கடன் குறையாது."
+     }
+    },
+    {
+     "n": 11,
+     "name": {
+      "en": "Building works",
+      "ta": "கட்டுமானப் பணிகள்"
+     },
+     "crore": 56985,
+     "what": {
+      "en": "₹11 is for building works that last, such as roads and buildings.",
+      "ta": "₹11 சாலை, கட்டடம் போன்ற நிலைத்து நிற்கும் பணிகளுக்கு."
+     }
+    },
+    {
+     "n": 10,
+     "name": {
+      "en": "Paying back loans",
+      "ta": "கடனைத் திருப்பிச் செலுத்துதல்"
+     },
+     "crore": 51971,
+     "what": {
+      "en": "₹10 pays back part of the old loans.",
+      "ta": "₹10 பழைய கடனில் ஒரு பகுதியைத் திருப்பிச் செலுத்த."
+     }
+    },
+    {
+     "n": 8,
+     "name": {
+      "en": "Pensions",
+      "ta": "ஓய்வூதியம்"
+     },
+     "crore": 41846,
+     "what": {
+      "en": "₹8 is pensions for retired government workers and their families.",
+      "ta": "₹8 ஓய்வுபெற்ற அரசுப் பணியாளர்களுக்கும் அவர்கள் குடும்பங்களுக்கும் ஓய்வூதியம்."
+     }
+    },
+    {
+     "n": 4,
+     "name": {
+      "en": "Running costs",
+      "ta": "பராமரிப்புச் செலவு"
+     },
+     "crore": 19698,
+     "what": {
+      "en": "₹4 is for running and repairing what the government already has.",
+      "ta": "₹4 அரசிடம் ஏற்கெனவே உள்ளவற்றை நடத்தவும் பழுது பார்க்கவும்."
+     }
+    },
+    {
+     "n": 2,
+     "name": {
+      "en": "Lending",
+      "ta": "அரசு தரும் கடன்கள்"
+     },
+     "crore": 9075,
+     "what": {
+      "en": "₹2 is money the state lends to others. It should come back.",
+      "ta": "₹2 அரசு மற்றவர்களுக்குத் தரும் கடன். இது திரும்ப வர வேண்டும்."
+     }
+    }
+   ],
+   "ask": {
+    "en": "In this year’s plan, ₹15 of every ₹100 goes to interest, and ₹11 to building works. What will change this?",
+    "ta": "இந்த ஆண்டுத் திட்டத்தில் ஒவ்வொரு ₹100-இலும் ₹15 வட்டிக்குப் போகிறது, ₹11 கட்டுமானப் பணிகளுக்கு. இதை எது மாற்றும்?"
+   },
+   "note": {
+    "en": "The plan for 2026–27, made by this government. Rounded to whole rupees.",
+    "ta": "இந்த அரசின் 2026–27 திட்டம். முழு ரூபாயாக்கப்பட்டது."
+   },
+   "links": [
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=108"
+   ],
+   "story": [
+    {
+     "en": "Here are 100 coins again. This is all the money the state plans to spend this year.",
+     "ta": "மீண்டும் 100 நாணயங்கள். இந்த ஆண்டு அரசு செலவிடத் திட்டமிட்ட மொத்தப் பணம் இது."
+    }
+   ]
+  },
+  {
+   "id": "departments",
+   "scene": [
+    "money",
+    0
+   ],
+   "figure": "₹44,527",
+   "tag": {
+    "en": "This year’s department money",
+    "ta": "இந்த ஆண்டு துறைகளுக்கான பணம்"
+   },
+   "head": {
+    "en": "crore is for school education, the largest department amount in the speech.",
+    "ta": "கோடி பள்ளிக் கல்விக்கு. உரையில் உள்ள துறை ஒதுக்கீடுகளில் இதுவே அதிகம்."
+   },
+   "rows": [
+    {
+     "name": {
+      "en": "School Education",
+      "ta": "பள்ளிக் கல்வி"
+     },
+     "crore": 44527
+    },
+    {
+     "name": {
+      "en": "Rural Development and Panchayat Raj",
+      "ta": "ஊரக வளர்ச்சி, ஊராட்சி"
+     },
+     "crore": 39609
+    },
+    {
+     "name": {
+      "en": "Municipal Administration and Water Supply",
+      "ta": "நகராட்சி நிர்வாகம், குடிநீர்"
+     },
+     "crore": 29863
+    },
+    {
+     "name": {
+      "en": "Health and Family Welfare",
+      "ta": "மக்கள் நல்வாழ்வு"
+     },
+     "crore": 23357
+    },
+    {
+     "name": {
+      "en": "Highways and Minor Ports",
+      "ta": "நெடுஞ்சாலை, சிறு துறைமுகங்கள்"
+     },
+     "crore": 21524
+    },
+    {
+     "name": {
+      "en": "Home, Prohibition and Excise",
+      "ta": "உள்துறை, மதுவிலக்கு"
+     },
+     "crore": 17290
+    },
+    {
+     "name": {
+      "en": "Special Programme Implementation",
+      "ta": "சிறப்புத் திட்டச் செயலாக்கம்"
+     },
+     "crore": 17150
+    },
+    {
+     "name": {
+      "en": "Energy",
+      "ta": "எரிசக்தி"
+     },
+     "crore": 15828
+    }
+   ],
+   "ask": {
+    "en": "How much of this year’s department money has been spent so far, and on what?",
+    "ta": "இந்த ஆண்டு துறைகளுக்கு ஒதுக்கிய பணத்தில் இதுவரை எவ்வளவு செலவானது, எதற்கு?"
+   },
+   "note": {
+    "en": "The eight largest amounts named in the budget speech of 5 August 2026. Money set aside is not money spent.",
+    "ta": "5 ஆகஸ்ட் 2026 பட்ஜெட் உரையில் சொன்ன எட்டுப் பெரிய தொகைகள். ஒதுக்கிய பணம் என்பது செலவான பணம் அல்ல."
+   },
+   "links": [
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=14",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=69",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=58",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=34",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=59",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=72",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=20",
+    "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf#page=52"
+   ],
+   "story": [
+    {
+     "en": "Each department is given money for the year. This is money given, not a loan to the people.",
+     "ta": "ஒவ்வொரு துறைக்கும் ஆண்டுக்கான பணம் ஒதுக்கப்படுகிறது. இது ஒதுக்கிய பணம், மக்களுக்குத் தரும் கடன் அல்ல."
+    },
+    {
+     "en": "School education gets the largest amount in the speech: ₹44,527 crore.",
+     "ta": "உரையில் பள்ளிக் கல்விக்கே அதிகம்: ₹44,527 கோடி."
+    },
+    {
+     "en": "Money given is not yet money spent. You can ask what has been done with it.",
+     "ta": "ஒதுக்கிய பணம் செலவான பணம் அல்ல. அதில் என்ன நடந்தது என்று நீங்கள் கேட்கலாம்."
+    }
+   ]
+  },
+  {
+   "id": "roads",
+   "scene": [
+    "road",
+    51
+   ],
+   "figure": "51",
+   "tag": {
+    "en": "Road deaths",
+    "ta": "சாலை மரணங்கள்"
+   },
+   "head": {
+    "en": "people died on Tamil Nadu’s roads on an average day in 2025.",
+    "ta": "பேர் 2025-இல் தமிழ்நாட்டுச் சாலைகளில் ஒரு நாளுக்குச் சராசரியாக இறந்தனர்."
+   },
+   "then": {
+    "party": "dmk",
+    "when": {
+     "en": "The full year 2025",
+     "ta": "2025 முழு ஆண்டு"
+    },
+    "big": "18,503",
+    "text": {
+     "en": "people died. In 2022 it was 17,884.",
+     "ta": "பேர் இறந்தனர். 2022-இல் இது 17,884."
+    }
+   },
+   "now": {
+    "party": "tvk",
+    "when": {
+     "en": "Since May 2026",
+     "ta": "மே 2026 முதல்"
+    },
+    "big": "",
+    "text": {
+     "en": "No official yearly count yet. In November 2026 it ordered 494 road safety works for ₹209 crore.",
+     "ta": "அதிகாரப்பூர்வ ஆண்டுக் கணக்கு இன்னும் இல்லை. நவம்பர் 2026-இல் 494 சாலைப் பாதுகாப்புப் பணிகளுக்கு ₹209 கோடி ஒதுக்கி உத்தரவிட்டது."
+    }
+   },
+   "ask": {
+    "en": "Which roads have the most deaths? Where are the 494 road safety works, and when will each one finish?",
+    "ta": "எந்தச் சாலைகளில் அதிகம் பேர் இறக்கிறார்கள்? 494 சாலைப் பாதுகாப்புப் பணிகள் எங்கே நடக்கின்றன, ஒவ்வொன்றும் எப்போது முடியும்?"
+   },
+   "note": {
+    "en": "The daily figure is 18,503 divided by 365, rounded. The road works are from a news report of 19 November 2026.",
+    "ta": "தினசரி எண்: 18,503-ஐ 365 ஆல் வகுத்து முழு எண்ணாக்கியது. சாலைப் பணிகளுக்கு ஆதாரம் 19 நவம்பர் 2026 செய்தி."
+   },
+   "links": [
+    "https://morth.gov.in/backend/documents/uploaded/Road%20Accidents%20in%20India%202025.pdf#page=116",
+    "https://www.dtnext.in/news/tamilnadu/tn-sanctions-rs-6513-crore-for-2221-road-works-across-4126-km"
+   ],
+   "story": [
+    {
+     "en": "In 2025, 18,503 people died on Tamil Nadu’s roads.",
+     "ta": "2025-இல் தமிழ்நாட்டுச் சாலைகளில் 18,503 பேர் இறந்தனர்."
+    },
+    {
+     "en": "That is about 51 people on an average day. Each figure beside this road stands for one of them.",
+     "ta": "ஒரு நாளுக்குச் சராசரியாகச் சுமார் 51 பேர். இந்தச் சாலையோரம் நிற்கும் ஒவ்வோர் உருவமும் அவர்களில் ஒருவரைக் குறிக்கிறது."
+    },
+    {
+     "en": "In November 2026 the government ordered 494 road safety works.",
+     "ta": "நவம்பர் 2026-இல் அரசு 494 சாலைப் பாதுகாப்புப் பணிகளுக்கு உத்தரவிட்டது."
+    },
+    {
+     "en": "We do not yet have a list of where they are, or the date each one finishes. That is the question to ask.",
+     "ta": "அவை எங்கே நடக்கின்றன, ஒவ்வொன்றும் எப்போது முடியும் என்ற பட்டியல் எங்களிடம் இன்னும் இல்லை. அதுதான் கேட்க வேண்டிய கேள்வி."
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "scene": [
+    "glasses",
+    16
+   ],
+   "figure": "16",
+   "tag": {
+    "en": "Drinking water",
+    "ta": "குடிநீர்"
+   },
+   "head": {
+    "en": "of every 100 village tap samples did not pass a water test in a 2024 survey.",
+    "ta": "கிராமக் குழாய் மாதிரிகள் 2024 கணக்கெடுப்பில் சோதனையில் தேறவில்லை, ஒவ்வொரு 100-இலும்."
+   },
+   "then": {
+    "party": "dmk",
+    "when": {
+     "en": "Survey, August to October 2024",
+     "ta": "கணக்கெடுப்பு, ஆகஸ்ட் முதல் அக்டோபர் 2024 வரை"
+    },
+    "big": "16 / 100",
+    "text": {
+     "en": "samples failed, in a survey of village homes.",
+     "ta": "மாதிரிகள் தேறவில்லை. கிராம வீடுகளில் நடந்த கணக்கெடுப்பு இது."
+    }
+   },
+   "now": {
+    "party": "tvk",
+    "when": {
+     "en": "Since May 2026",
+     "ta": "மே 2026 முதல்"
+    },
+    "big": "",
+    "text": {
+     "en": "We found no new survey of homes. The labs’ own register is a different test, so we do not compare the two.",
+     "ta": "வீடுகளில் புதிய கணக்கெடுப்பு எதுவும் எங்களுக்குக் கிடைக்கவில்லை. ஆய்வகப் பதிவேடு வேறு வகைச் சோதனை என்பதால் இரண்டையும் ஒப்பிடவில்லை."
+    }
+   },
+   "ask": {
+    "en": "No sample from Madurai or Ramanathapuram passed in the 2024 survey. Has the water there been tested again, and what was the result?",
+    "ta": "2024 கணக்கெடுப்பில் மதுரையிலும் ராமநாதபுரத்திலும் ஒரு மாதிரிகூடத் தேறவில்லை. அங்கே தண்ணீரை மீண்டும் சோதித்தார்களா? முடிவு என்ன?"
+   },
+   "note": {
+    "en": "The survey does not say which test the samples failed. We think a result of zero could also mean a fault in testing.",
+    "ta": "மாதிரிகள் எந்தச் சோதனையில் தேறவில்லை என்று கணக்கெடுப்பு சொல்லவில்லை. ஒன்றுகூடத் தேறவில்லை என்றால் சோதனையிலேயே தவறு இருந்திருக்கலாம் என்றும் நினைக்கிறோம்."
+   },
+   "links": [
+    "https://jaljeevanmission.gov.in/sites/default/files/2025-12/FHTC_Tamil%20Nadu_State%20Report.pdf#page=6"
+   ],
+   "story": [
+    {
+     "en": "Here are 100 glasses. Each one stands for one water sample from a village home.",
+     "ta": "இதோ 100 டம்ளர்கள். ஒவ்வொன்றும் ஒரு கிராம வீட்டில் எடுத்த தண்ணீர் மாதிரியைக் குறிக்கிறது."
+    },
+    {
+     "en": "In the 2024 survey, 16 of every 100 failed a water test. Those are the brown glasses.",
+     "ta": "2024 கணக்கெடுப்பில் ஒவ்வொரு 100-இலும் 16 சோதனையில் தேறவில்லை. பழுப்பு நிற டம்ளர்கள் அவை."
+    },
+    {
+     "en": "The survey does not say which test they failed. So we cannot say what was wrong with the water.",
+     "ta": "எந்தச் சோதனையில் தேறவில்லை என்று கணக்கெடுப்பு சொல்லவில்லை. எனவே தண்ணீரில் என்ன குறை என்று எங்களால் சொல்ல முடியாது."
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "scene": [
+    "gas",
+    3
+   ],
+   "figure": "3",
+   "tag": {
+    "en": "Free gas",
+    "ta": "இலவச எரிவாயு"
+   },
+   "head": {
+    "en": "of the 6 promised free gas cylinders are announced.",
+    "ta": "இலவச சிலிண்டர்களுக்கு அறிவிப்பு. தேர்தல் வாக்குறுதி 6."
+   },
+   "then": {
+    "party": "tvk",
+    "own": {
+     "en": "TVK, before the election",
+     "ta": "தவெக, தேர்தலுக்கு முன்"
+    },
+    "when": {
+     "en": "A promise",
+     "ta": "வாக்குறுதி"
+    },
+    "big": "6",
+    "text": {
+     "en": "free cylinders a year.",
+     "ta": "இலவச சிலிண்டர்கள், ஆண்டுக்கு."
+    }
+   },
+   "now": {
+    "party": "tvk",
+    "when": {
+     "en": "Announced on 24 August 2026",
+     "ta": "24 ஆகஸ்ட் 2026 அன்று அறிவித்தது"
+    },
+    "big": "3",
+    "text": {
+     "en": "free cylinders a year, from Pongal 2027. We found no government order yet.",
+     "ta": "இலவச சிலிண்டர்கள், ஆண்டுக்கு. பொங்கல் 2027 முதல். அரசாணை இன்னும் எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "ask": {
+    "en": "When will the written order for free gas come, and how do families apply? Will three cylinders become six, and when?",
+    "ta": "இலவச எரிவாயுக்கான அரசாணை எப்போது வரும், எப்படி விண்ணப்பிக்க வேண்டும்? மூன்று சிலிண்டர்கள் ஆறாக உயருமா, எப்போது?"
+   },
+   "note": {
+    "en": "This rests on news reports of 24 and 25 August 2026. They say families buy the cylinders and the cost of 3 comes to their bank account. The yearly income limit is ₹2.5 lakh.",
+    "ta": "இதற்கு ஆதாரம் 24, 25 ஆகஸ்ட் 2026 செய்திகள். குடும்பங்கள் சிலிண்டரை வாங்கிய பிறகு 3 சிலிண்டர்களின் விலை வங்கிக் கணக்கில் வரும் என்று அவை கூறுகின்றன. ஆண்டு வருமான வரம்பு ₹2.5 லட்சம்."
+   },
+   "links": [
+    "https://www.indiablooms.com/news/vijays-big-freebie-push-3-lpg-cylinders-expanded-free-bus-travel-for-women/details",
+    "https://www.thehansindia.com/tamilnadu/tn-govt-announces-three-free-lpg-cylinders-annually-for-130-crore-families-1113381"
+   ],
+   "story": [
+    {
+     "en": "Before the election, 6 free gas cylinders a year were promised.",
+     "ta": "தேர்தலுக்கு முன், ஆண்டுக்கு 6 இலவச சிலிண்டர்கள் என்று வாக்குறுதி தரப்பட்டது."
+    },
+    {
+     "en": "In August 2026 the government announced 3 a year, from Pongal 2027. Those are the red ones.",
+     "ta": "ஆகஸ்ட் 2026-இல் அரசு ஆண்டுக்கு 3 என்று அறிவித்தது. பொங்கல் 2027 முதல். சிவப்பு நிற சிலிண்டர்கள் அவை."
+    },
+    {
+     "en": "We have not found the written order yet.",
+     "ta": "எழுத்துப்பூர்வ அரசாணை எங்களுக்கு இன்னும் கிடைக்கவில்லை."
+    }
+   ]
+  }
+ ],
+ "holder": {"file": "ac-12.webp", "author": "Prime Minister's Office", "taken": "27 May 2026", "license": "GODL-India", "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf", "page": "https://commons.wikimedia.org/wiki/File:JosephVijay.jpg", "seat": 12},
+ "path": {
+  "read": "2026-12-28",
+  "address": {
+   "en": "Special Officer, Mudhalvarin Mugavari Department, Secretariat, Chennai 600009",
+   "ta": "சிறப்பு அதிகாரி, முதல்வரின் முகவரி துறை, தலைமை செயலகம், சென்னை 600009"
+  },
+  "local": [
+   "https://ariyalur.nic.in/departments/twad-board/"
+  ],
+  "run": ["https://thesouthfirst.com/tamilnadu/tamil-nadu-extends-special-officers-tenure-in-rural-local-bodies-till-april-2027/"],
+  "pension": ["https://www.dtnext.in/news/tamilnadu/approach-helpdesk-to-address-difficulties-in-receiving-social-security-pensions-tamil-nadu-government"],
+  "ration": ["https://krishnagiri.nic.in/departments/civil-supplies-and-consumer-protection/"],
+  "collector": [
+   "https://tiruvallur.nic.in/pr-246_07052026/",
+   "https://dindigul.nic.in/collector-gdp-9/"
+  ],
+  "cm": [
+   "https://cmhelpline.tnega.org/portal/en/kb/articles/tamil-nadu-cm-helpline-faqs"
+  ],
+    "whatsapp": {"number": "917845252525", "name": {"en": "Namma Arasu", "ta": "நம்ம அரசு"}, "read": "2026-12-31", "src": ["https://southasia.iclei.org/news/trichy-launches-bilingual-whatsapp-chatbot/", "https://www.storyboard18.com/social-media/tamil-nadu-launches-namma-arasu-whatsapp-chatbot-in-partnership-with-meta-87299.htm"]},
+    "waTo": {"read": "2026-12-31", "water": {"number": "919499991916", "hi": 1, "name": {"en": "Punal, Drinking Water Grievance Redressal Centre", "ta": "புனல், குடிநீர் குறைதீர்ப்பு மையம்"}, "src": ["https://punal.tn.gov.in/"]}, "power": {"number": "919498794987", "hi": 1, "name": {"en": "Electricity board", "ta": "மின் வாரியம்"}, "src": ["https://www.tnpdcl.org/en/", "https://www.dtnext.in/news/tamilnadu/tneb-launches-24x7-whatsapp-chatbot-for-power-plaints"]}, "bribe": {"number": "919498180936", "hi": 1, "name": {"en": "Vigilance and Anti-Corruption", "ta": "லஞ்ச ஒழிப்புத் துறை"}, "src": ["https://www.dvac.tn.gov.in/contactus.html"]}, "district": {"theni": {"number": "919487771077", "name": {"en": "District Collector, Theni", "ta": "மாவட்ட ஆட்சியர், தேனி"}, "src": ["https://theni.nic.in/launch-of-whatsapp-94877-71077grievance-redressal-service-for-public-complaints-and-requests-25-05-2026/"]}, "dindigul": {"number": "917598866000", "name": {"en": "District Collector, Dindigul", "ta": "மாவட்ட ஆட்சியர், திண்டுக்கல்"}, "src": ["https://dindigul.nic.in/public-grievance-redressal-day-meeting-2/"]}}},
+  "rti": [
+   "https://cic.gov.in/sites/default/files/RTI_English.pdf"
+  ],
+  "court": [
+   "https://nalsa.gov.in/legal-aid/"
+  ],
+  "order": {
+   "court": "Madras High Court, Madurai Bench",
+   "case": "CRL MP(MD) No. 8288 of 2025",
+   "date": "2025-07-14",
+   "note": "Read in full on 28 December 2026. Not linked, because the order names private people in a criminal case."
+  }
+ },
+ "moving": [
+  {
+   "text": {
+    "en": "₹1,000 crore was ordered as first drought relief on 22 December.",
+    "ta": "முதற்கட்ட வறட்சி நிவாரணமாக டிசம்பர் 22 அன்று ₹1,000 கோடிக்கு உத்தரவு."
+   },
+   "basis": "official",
+   "link": "https://www.stationeryprinting.tn.gov.in/extraordinary/2026/538_Ex_II_1_2026.pdf"
+  },
+  {
+   "text": {
+    "en": "26 more special courts for child sexual abuse (POCSO) cases were ordered.",
+    "ta": "குழந்தைகளுக்கு எதிரான பாலியல் குற்ற வழக்குகளுக்கு மேலும் 26 சிறப்பு நீதிமன்றங்களுக்கு உத்தரவு."
+   },
+   "basis": "news",
+   "link": "https://www.etvbharat.com/en/state/tamil-nadu-to-get-26-new-special-courts-cases-to-handle-pocso-cases-enn26110104293"
+  },
+  {
+   "text": {
+    "en": "494 road safety works were ordered in November.",
+    "ta": "நவம்பரில் 494 சாலைப் பாதுகாப்புப் பணிகளுக்கு உத்தரவு."
+   },
+   "basis": "news",
+   "link": "https://www.dtnext.in/news/tamilnadu/tn-sanctions-rs-6513-crore-for-2221-road-works-across-4126-km"
+  }
+ ]
+}

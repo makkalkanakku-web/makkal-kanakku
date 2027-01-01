@@ -1,0 +1,136 @@
+{
+ "id": "housing-urban-development",
+ "nodes": [
+  {
+   "id": "housing-urban-development",
+   "name": "Housing and Urban Development Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-26",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    26
+   ]
+  },
+  {
+   "id": "housing-urban-development-026-01",
+   "name": "Housing and Urban Development Department - Secretariat",
+   "kind": "office",
+   "parent": "housing-urban-development",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-26",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    26
+   ],
+   "hodCode": "026-01"
+  },
+  {
+   "id": "housing-urban-development-026-02",
+   "name": "Directorate of Town and Country Planning",
+   "kind": "hod",
+   "parent": "housing-urban-development",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-26",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    26
+   ],
+   "hodCode": "026-02"
+  },
+  {
+   "id": "housing-urban-development-026-03",
+   "name": "Registrar of Co-operative Societies (Housing)",
+   "kind": "hod",
+   "parent": "housing-urban-development",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-26",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    26
+   ],
+   "hodCode": "026-03"
+  },
+  {
+   "id": "housing-urban-development-026-04",
+   "name": "Chennai Metropolitan Development Authority",
+   "kind": "hod",
+   "parent": "housing-urban-development",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-26",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    26
+   ],
+   "hodCode": "026-04"
+  },
+  {
+   "id": "housing-urban-development-026-05",
+   "name": "Tamilnadu Housing Board",
+   "kind": "hod",
+   "parent": "housing-urban-development",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-26",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    26
+   ],
+   "hodCode": "026-05"
+  },
+  {
+   "id": "housing-urban-development-026-06",
+   "name": "Tamil Nadu Urban Habitat Development Board",
+   "kind": "hod",
+   "parent": "housing-urban-development",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-26",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    26
+   ],
+   "hodCode": "026-06"
+  },
+  {
+   "id": "housing-urban-development-026-07",
+   "name": "Chennai Unified Metropolitan Transport Authority (CUMTA)",
+   "kind": "hod",
+   "parent": "housing-urban-development",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-26"
+   ],
+   "demand": [
+    26
+   ],
+   "hodCode": "026-07"
+  },
+  {
+   "id": "housing-urban-development-026-08",
+   "name": "Directorate of Housing",
+   "kind": "hod",
+   "parent": "housing-urban-development",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-26"
+   ],
+   "demand": [
+    26
+   ],
+   "hodCode": "026-08"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+[
+  {
+    "id": "magalir-2500",
+    "name": "Madhippirkuriya Magalir Thittam · ₹2,500 pledge",
+    "sector": "Women and families",
+    "stage": "Announced",
+    "period": "2026 election commitment",
+    "detail": "TVK’s April election manifesto promised a ₹2,500 monthly bank transfer to every woman head of household until she reaches age 60.",
+    "reason": "The manifesto sets out the pledge. The Directorate’s November release records ₹1,000 under the continuing Magalir Urimai Thogai scheme. No government order setting the ₹2,500 rate was located by 19 November.",
+    "next": "A notified higher rate, commencement date, and payment record.",
+    "sources": [
+      {
+        "title": "TVK April 2026 election manifesto (PDF mirror)",
+        "url": "https://www.truetamil.in/today-news/wp-content/uploads/2026/04/TVK-Manifesto-2026.pdf",
+        "locator": "Women’s welfare, section B.1, printed p. 35"
+      },
+      {
+        "title": "Tamilaga Vettri Kazhagam election guarantees",
+        "url": "https://tvkvijay.com/en/manifesto",
+        "locator": "Manifesto 2026"
+      },
+      {
+        "title": "Social Security Scheme Directorate press release (independent transcription of bilingual release)",
+        "url": "https://tntrack.org/activities/a1383/",
+        "locator": "No. 1088, 18 Nov 2026"
+      },
+      {
+        "title": "DIPR original PDF (publisher link; retrieval timed out)",
+        "url": "https://dipr.tn.gov.in/dipr_api/v1/uploads/tn_govt_press_release/DIPR-PR_No.-1088_-Social_Security_Scheme_Press_Release-Date_18.11.2026_.pdf",
+        "locator": "No. 1088, 18 Nov 2026"
+      }
+    ]
+  },
+  {
+    "id": "magalir-1000",
+    "name": "Magalir Urimai Thogai · November transfer",
+    "sector": "Women and families",
+    "stage": "Delivered",
+    "period": "14 November 2026",
+    "detail": "The Directorate reported a ₹1,000 November transfer to 1,29,97,568 enrolled beneficiaries.",
+    "reason": "The amount and recipient count come from the Directorate’s statement for that payment cycle.",
+    "next": "The next dated transfer release and any change to eligibility or the monthly rate.",
+    "sources": [
+      {
+        "title": "Social Security Scheme Directorate press release (independent transcription of bilingual release)",
+        "url": "https://tntrack.org/activities/a1383/",
+        "locator": "No. 1088, 18 Nov 2026"
+      },
+      {
+        "title": "DIPR original PDF (publisher link; retrieval timed out)",
+        "url": "https://dipr.tn.gov.in/dipr_api/v1/uploads/tn_govt_press_release/DIPR-PR_No.-1088_-Social_Security_Scheme_Press_Release-Date_18.11.2026_.pdf",
+        "locator": "No. 1088, 18 Nov 2026"
+      }
+    ]
+  },
+  {
+    "id": "domestic-power",
+    "name": "200 free units of domestic electricity",
+    "sector": "Energy",
+    "stage": "Operational",
+    "period": "Effective 10 May 2026",
+    "detail": "Up to 200 free units per two-month billing cycle for domestic consumers using up to 500 units in that cycle. Above 500 units, the existing 100-unit benefit continues.",
+    "reason": "The finance minister records the subsidy, and a TNPDCL circular records the change in billing software.",
+    "next": "Final regulator subsidy reconciliation and billing coverage.",
+    "sources": [
+      {
+        "title": "Tamil Nadu revised budget speech (PDF mirror)",
+        "url": "https://images.assettype.com/dt-next/2026-08-05/rxfmthp3/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf",
+        "locator": "Paragraph 101, p. 50"
+      },
+      {
+        "title": "TNPDCL billing circular (document mirror)",
+        "url": "https://www.scribd.com/document/1039735120/PDF-GO-200-Units-Subsidy",
+        "locator": "Circular D.469/2026, 15 May 2026, citing Energy G.O. Ms. No. 50"
+      }
+    ]
+  },
+  {
+    "id": "universal-pds",
+    "name": "Universal and Special Public Distribution System",
+    "sector": "Food security",
+    "stage": "Operational",
+    "period": "Continuing during 2026",
+    "detail": "Tamil Nadu provides free rice according to card category and household size. The Special PDS supplies tur dal and palmolein oil.",
+    "reason": "Tamil Nadu Civil Supplies Corporation publishes the current scales of supply, including allocations from January 2026.",
+    "next": "Monthly stock, allotment and distribution by fair-price shop.",
+    "sources": [
+      {
+        "title": "Tamil Nadu Civil Supplies Corporation",
+        "url": "https://www.tncsc.tn.gov.in/en/PDS.html",
+        "locator": "Public Distribution System and scale of supply"
+      },
+      {
+        "title": "National Food Security Act portal",
+        "url": "https://nfsa.gov.in/State/TN",
+        "locator": "Tamil Nadu reporting links"
+      }
+    ]
+  },
+  {
+    "id": "kamarajar-breakfast",
+    "name": "Perunthalaivar Kamarajar Breakfast Scheme",
+    "sector": "School education",
+    "stage": "Operational",
+    "period": "Expansion launched 22 September 2026",
+    "detail": "The continuing school breakfast scheme expanded to classes 6–8 in government and government-aided schools.",
+    "reason": "Tiruvarur confirms the launch and grades covered. Coimbatore documents students served at an expansion event.",
+    "next": "Regular meal counts, school coverage, and attendance monitoring after launch.",
+    "sources": [
+      {
+        "title": "Tiruvarur district press releases",
+        "url": "https://tiruvarur.nic.in/category/press-release/page/9/",
+        "locator": "Extension announcement, 22 Sep 2026"
+      },
+      {
+        "title": "Coimbatore district launch release",
+        "url": "https://coimbatore.nic.in/honble-minister-participates-in-kamarajar-breakfast-scheme-expansion-programme-in-coimbatore/",
+        "locator": "Rathinapuri school, 22 Sep 2026"
+      }
+    ]
+  },
+  {
+    "id": "vettri-payanam",
+    "name": "Vettri Payanam free bus travel",
+    "sector": "Transport",
+    "stage": "Operational",
+    "period": "Expansion launched 2 October 2026",
+    "detail": "The expansion adds eligible express, limited-stop and deluxe urban government services and ordinary-fare mofussil and hill bus services for women. Rollout reports also include transgender passengers.",
+    "reason": "District releases confirm launch events. Coverage depends on route and service class.",
+    "next": "Published ridership, corporation reimbursement and an up-to-date list of included services.",
+    "sources": [
+      {
+        "title": "Tamil Nadu Assembly Rule 110 statement (independent transcription and translation)",
+        "url": "https://tntrack.org/activities/a851/",
+        "locator": "TNLA release No. 14, 24 Aug 2026"
+      },
+      {
+        "title": "Kallakurichi district launch",
+        "url": "https://kallakurichi.nic.in/vettri-payanam-scheme-was-inaugurated-by-the-district-collector-in-kallakurichi-district/",
+        "locator": "PR No. 06, 2 Oct 2026"
+      },
+      {
+        "title": "DIPR original PDF (publisher link; retrieval timed out)",
+        "url": "https://dipr.tn.gov.in/dipr_api/v1/uploads/tn_govt_press_release/DIPR-TNLA_No.14-Hon_ble_CM_Assembly_110_statement_-_Vetri_Payanam_Scheme_-Date_24.08.2026.pdf",
+        "locator": "TNLA release No. 14, 24 Aug 2026"
+      }
+    ]
+  },
+  {
+    "id": "gold-ring",
+    "name": "Thaimaaman Thanga Mothiram",
+    "sector": "Women and families",
+    "stage": "Delivered",
+    "period": "Launch 28 September 2026",
+    "detail": "The scheme provides a one-gram gold ring to eligible babies born in government medical facilities from 22 June 2026.",
+    "reason": "Virudhunagar reported 3,098 children had received rings by 9 October. The count is for that district.",
+    "next": "Statewide distributions and outstanding claims by facility.",
+    "sources": [
+      {
+        "title": "NIC Tamil Nadu launch record",
+        "url": "https://tn.nic.in/event/launch-of-thaimaaman-thanga-mothiram-thittam-tmtmt-an-integrated-web-and-mobile-digital-solution-28-09-2026/",
+        "locator": "Eligibility and launch"
+      },
+      {
+        "title": "Virudhunagar district distribution release",
+        "url": "https://virudhunagar.nic.in/thaai-maaman-thanga-mothiram-scheme/",
+        "locator": "9 Oct 2026"
+      }
+    ]
+  },
+  {
+    "id": "annapoorani-lpg",
+    "name": "Annapoorani Super Six LPG support",
+    "sector": "Food security",
+    "stage": "Announced",
+    "period": "24 August 2026",
+    "detail": "The Chief Minister announced reimbursement for three LPG purchases per year for roughly 1.30 crore eligible families, with launch planned around Pongal 2027.",
+    "reason": "Assembly Release No. 12 describes the proposed rollout and annual support. Distribution evidence was unavailable by 19 November.",
+    "next": "Eligibility order, claim or transfer procedure, and the first completed delivery cycle.",
+    "sources": [
+      {
+        "title": "Tamil Nadu Assembly Rule 110 statement (independent transcription and translation)",
+        "url": "https://tntrack.org/activities/a849/?lang=ta",
+        "locator": "TNLA release No. 12, 24 Aug 2026"
+      },
+      {
+        "title": "DIPR original PDF (publisher link; retrieval timed out)",
+        "url": "https://dipr.tn.gov.in/dipr_api/v1/uploads/tn_govt_press_release/DIPR-TNLA_No.12-Hon_ble_CM_Assembly_110_statement_-_3_LPG_cylinders_-Date_24.08.2026.pdf",
+        "locator": "TNLA release No. 12, 24 Aug 2026"
+      }
+    ]
+  },
+  {
+    "id": "vetri-magalir",
+    "name": "Vetri Magalir goat-rearing scheme",
+    "sector": "Rural livelihoods",
+    "stage": "Ordered",
+    "period": "Gazette notification 17 November 2026",
+    "detail": "The budget proposes five goats or sheep at full subsidy for eligible rural widows, deserted women, transgender persons and persons with disabilities.",
+    "reason": "The Gazette records an Aadhaar beneficiary identification order. That notice establishes an administrative step; animal delivery remains unverified in these sources.",
+    "next": "District beneficiary selections and dated animal handover records.",
+    "sources": [
+      {
+        "title": "Tamil Nadu Extraordinary Gazette",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/493_Ex_II_1_2026.pdf",
+        "locator": "Issue 493, G.O. Ms. No. 149, 17 Nov 2026"
+      },
+      {
+        "title": "Tamil Nadu revised budget speech (PDF mirror)",
+        "url": "https://images.assettype.com/dt-next/2026-08-05/rxfmthp3/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf",
+        "locator": "Paragraph 67, pp. 35–36"
+      }
+    ]
+  },
+  {
+    "id": "pds-wheat-pilot",
+    "name": "Packaged wheat flour through ration shops",
+    "sector": "Food security",
+    "stage": "Budgeted",
+    "period": "FY 2026–27 revised estimates",
+    "detail": "The revised budget sets aside ₹18 crore for a pilot supplying packaged wheat flour through PDS outlets.",
+    "reason": "The budget speech allocates money for a pilot. The sites and dates of actual supply remain unverified in these sources.",
+    "next": "Pilot district or shop list and the first allocation or distribution record.",
+    "sources": [
+      {
+        "title": "Tamil Nadu revised budget speech (PDF mirror)",
+        "url": "https://images.assettype.com/dt-next/2026-08-05/rxfmthp3/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf",
+        "locator": "Paragraph 141, p. 69"
+      }
+    ]
+  },
+  {
+    "id": "vetri-laptops",
+    "name": "Vetri Laptop Scheme",
+    "sector": "Higher education",
+    "stage": "Ordered",
+    "period": "7 November 2026",
+    "detail": "Tamil Nadu authorized ₹2,000 crore for laptops for eligible college and diploma students, including some professional students missed in 2025–26.",
+    "reason": "The DIPR release records administrative approval and procurement through ELCOT. It gives no handover totals for the 2026–27 tranche.",
+    "next": "Procurement awards and dated college-level handovers for this tranche.",
+    "sources": [
+      {
+        "title": "Tamil Nadu DIPR press release (independent transcription and translation)",
+        "url": "https://tntrack.org/activities/a1306/",
+        "locator": "PR No. 1008, 7 Nov 2026"
+      },
+      {
+        "title": "DIPR original PDF (publisher link; retrieval timed out)",
+        "url": "https://dipr.tn.gov.in/dipr_api/v1/uploads/tn_govt_press_release/DIPR-PR_No.1008-Hon_ble_CM_Press_Release_-_Vetri_Laptop_Scheme-Date_07.11.2026_.pdf",
+        "locator": "PR No. 1008, 7 Nov 2026"
+      }
+    ]
+  },
+  {
+    "id": "annan-seer",
+    "name": "Annan Seer marriage assistance",
+    "sector": "Women and families",
+    "stage": "Operational",
+    "period": "Launch reported 19 November 2026",
+    "detail": "An eight-gram 22-carat gold coin and a silk saree for eligible brides.",
+    "reason": "Tenkasi district reported the launch. The Gazette establishes the benefit and the procurement notice gives a December bid opening. Statewide handovers remain unverified.",
+    "next": "Tender awards and district-level counts of brides receiving the benefit.",
+    "sources": [
+      {
+        "title": "Tenkasi district launch release",
+        "url": "https://tenkasi.nic.in/the-annan-seer-scheme-has-been-launched-by-the-honble-chief-minister-of-tamil-nadu-press-release/",
+        "locator": "19 Nov 2026"
+      },
+      {
+        "title": "Tamil Nadu Extraordinary Gazette",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/436_Ex_II_1_2026.pdf",
+        "locator": "Issue 436, G.O. Ms. No. 29, 6 Oct 2026"
+      },
+      {
+        "title": "Directorate of Social Welfare tender notice (mirror)",
+        "url": "https://tenders.reclaimchennai.city/doc/5551577",
+        "locator": "Tender No. 2682323/WW-1(1)/2026"
+      }
+    ]
+  }
+]

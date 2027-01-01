@@ -1,0 +1,32 @@
+[
+ {
+  "id": "tn-budget-2025-26-pub60-revenue",
+  "title": "Detailed Budget Estimates of Revenue 2025-26 (Budget Publication No.60)",
+  "publisher": "Finance Department, Government of Tamil Nadu",
+  "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/Publication_No_60.pdf",
+  "period": "2025-26",
+  "sha256": "5a62590c07f83b1b52d46cd356c173d0ca907090e20693759f389d0dc37dc2c6",
+  "confidence": "VERIFIED-OPENED",
+  "note": "Read from the PDF text layer by scripts/budget_books.py. Page numbers are PDF pages."
+ },
+ {
+  "id": "tn-budget-2025-26-pub63-memorandum-2",
+  "title": "Budget Memorandum 2025-26 Part II (Budget Publication No.63)",
+  "publisher": "Finance Department, Government of Tamil Nadu",
+  "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/Publication_No_63.pdf",
+  "period": "2025-26",
+  "sha256": "075c464d63c5e11054496c39cb9e065b6ccc7d72e75a8e9855ce87a61f0a63d2",
+  "confidence": "VERIFIED-OPENED",
+  "note": "Read from the PDF text layer by scripts/budget_books.py. Page numbers are PDF pages."
+ },
+ {
+  "id": "tn-budget-2025-26-pub62-memorandum-1",
+  "title": "Budget Memorandum 2025-26 Part I (Budget Publication No.62)",
+  "publisher": "Finance Department, Government of Tamil Nadu",
+  "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/Publication_No_62.pdf",
+  "period": "2025-26",
+  "sha256": "9687adb841eb2cdb30aaf4ea2f2351016811604366b74e338cbb76751c46a1f4",
+  "confidence": "VERIFIED-OPENED",
+  "note": "Read from the PDF text layer by scripts/budget_books.py. Page numbers are PDF pages."
+ }
+]

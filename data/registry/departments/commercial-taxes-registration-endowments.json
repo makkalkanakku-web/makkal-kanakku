@@ -1,0 +1,181 @@
+{
+ "id": "commercial-taxes-registration-endowments",
+ "nodes": [
+  {
+   "id": "commercial-taxes-registration-endowments",
+   "name": "Commercial Taxes, Registration and Religious Endowments Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-10",
+    "tn-demand-book-2025-26-11",
+    "tn-demand-book-2025-26-47",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    10,
+    11,
+    47
+   ],
+   "note": "Renamed 2026; HR&CE (Demand 47) moved here from Tourism, Culture and Religious Endowments. G.O. not found."
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-010-01",
+   "name": "Commercial Taxes and Registration Department - Secretariat",
+   "kind": "office",
+   "parent": "commercial-taxes-registration-endowments",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-10",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    10
+   ],
+   "hodCode": "010-01"
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-010-02",
+   "name": "Commissionerate of Commercial Taxes",
+   "kind": "hod",
+   "parent": "commercial-taxes-registration-endowments",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-10",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    10
+   ],
+   "hodCode": "010-02"
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-010-03",
+   "name": "Sales Tax Appellate Tribunal",
+   "kind": "hod",
+   "parent": "commercial-taxes-registration-endowments",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-10",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    10
+   ],
+   "hodCode": "010-03"
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-011-01",
+   "name": "Registration Department",
+   "kind": "hod",
+   "parent": "commercial-taxes-registration-endowments",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-11",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    11
+   ],
+   "hodCode": "011-01"
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-047-01",
+   "name": "Commissionerate of Hindu Religious and Charitable Endowments",
+   "kind": "hod",
+   "parent": "commercial-taxes-registration-endowments",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-47",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    47
+   ],
+   "hodCode": "047-01"
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-temples",
+   "name": "Temples and religious institutions under HR&CE",
+   "kind": "temple_group",
+   "parent": "commercial-taxes-registration-endowments-047-01",
+   "status": "needs_review",
+   "sources": [
+    "tn-hrce-policy-note-2023-24"
+   ],
+   "note": "Temple staff are largely paid from temple funds, not the state budget; total temple staff is not published in the Policy Note."
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-temples-46-iii",
+   "name": "Listed temples, Section 46(iii): annual income Rs 10 lakh and above",
+   "kind": "temple_group",
+   "parent": "commercial-taxes-registration-endowments-temples",
+   "status": "needs_review",
+   "sources": [
+    "tn-hrce-policy-note-2023-24"
+   ]
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-temples-46-ii",
+   "name": "Listed temples, Section 46(ii): Rs 2 lakh to under Rs 10 lakh",
+   "kind": "temple_group",
+   "parent": "commercial-taxes-registration-endowments-temples",
+   "status": "needs_review",
+   "sources": [
+    "tn-hrce-policy-note-2023-24"
+   ]
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-temples-46-i",
+   "name": "Listed temples, Section 46(i): Rs 10,000 to under Rs 2 lakh",
+   "kind": "temple_group",
+   "parent": "commercial-taxes-registration-endowments-temples",
+   "status": "needs_review",
+   "sources": [
+    "tn-hrce-policy-note-2023-24"
+   ]
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-temples-49-1",
+   "name": "Non-listed temples, Section 49(1): under Rs 10,000",
+   "kind": "temple_group",
+   "parent": "commercial-taxes-registration-endowments-temples",
+   "status": "needs_review",
+   "sources": [
+    "tn-hrce-policy-note-2023-24"
+   ]
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-hrce-executive-officers",
+   "name": "HR&CE Executive Officers (appointed under section 45(1))",
+   "kind": "field_level",
+   "parent": "commercial-taxes-registration-endowments-047-01",
+   "status": "needs_review",
+   "sources": [
+    "tn-hrce-policy-note-2023-24"
+   ]
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-agricultural-income-tax",
+   "name": "Agricultural Income Tax",
+   "kind": "office",
+   "parent": "commercial-taxes-registration-endowments",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Name only: agricultural income tax is administered with Commercial Taxes; no 2025-26 node"
+  },
+  {
+   "id": "commercial-taxes-registration-endowments-taxation-special-tribunal",
+   "name": "Taxation Special Tribunal",
+   "kind": "office",
+   "parent": "commercial-taxes-registration-endowments",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Name only: TN Taxation Special Tribunal hears state tax matters; no 2025-26 node"
+  }
+ ]
+}

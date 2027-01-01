@@ -1,0 +1,253 @@
+{
+  "note": "The map of public money in Tamil Nadu and how much of it this ledger holds. No amounts are typed here: every rupee figure on the site is computed from loaded, cited records. A channel without loaded records shows no amount.",
+  "statuses": {
+    "loaded": "Loaded: every line is cited to a page and adds up to the printed total.",
+    "partly": "Partly loaded: totals only, or one period only.",
+    "public": "Public but not loaded yet: the document exists; the work is to read it in.",
+    "not-public": "Not published: no public document gives this. It needs a Right to Information request or a government data release."
+  },
+  "perimeters": {
+    "state-accounts": "Government of Tamil Nadu accounts: the Consolidated Fund, the Public Account and the Contingency Fund. This is the only perimeter where figures can be reconciled to audited accounts.",
+    "wider-public-sector": "State-owned companies, statutory boards and local bodies. They keep their own accounts. Their money must never be added to the state's, because grants and loans between them would be counted twice.",
+    "union-direct": "Union government money spent in Tamil Nadu that never enters the state budget."
+  },
+  "channels": [
+    {
+      "id": "own-tax",
+      "side": "income",
+      "perimeter": "state-accounts",
+      "label": "State's own taxes",
+      "status": "loaded",
+      "level": "Major head, three years",
+      "compute": "stateTaxes",
+      "note": "GST (state share), sales tax on fuel and liquor, stamps and registration, excise, vehicle tax, electricity duty, land revenue."
+    },
+    {
+      "id": "union-tax-share",
+      "side": "income",
+      "perimeter": "state-accounts",
+      "label": "Share of Union taxes",
+      "status": "loaded",
+      "level": "By tax, three years",
+      "compute": "unionTaxes",
+      "note": "Monthly devolution is an advance that is adjusted later, so in-year figures are provisional."
+    },
+    {
+      "id": "non-tax",
+      "side": "income",
+      "perimeter": "state-accounts",
+      "label": "Non-tax revenue",
+      "status": "loaded",
+      "level": "Major head, three years",
+      "compute": "nonTax",
+      "note": "Interest, dividends, mining royalty, fees and user charges."
+    },
+    {
+      "id": "union-grants",
+      "side": "income",
+      "perimeter": "state-accounts",
+      "label": "Grants from the Union government",
+      "status": "partly",
+      "level": "One total; scheme-by-scheme split is in the same book but not loaded",
+      "compute": "grants",
+      "next": "Publication No.60 detailed pages for head 1601: centrally sponsored schemes, Finance Commission grants and others."
+    },
+    {
+      "id": "borrowing",
+      "side": "financing",
+      "perimeter": "state-accounts",
+      "label": "Borrowing during the year",
+      "status": "loaded",
+      "level": "By lender, three years",
+      "compute": "borrowing",
+      "note": "Borrowing is financing, not income: it has to be repaid. It is shown apart from revenue."
+    },
+    {
+      "id": "loan-recoveries",
+      "side": "financing",
+      "perimeter": "state-accounts",
+      "label": "Loans repaid to the state and other capital receipts",
+      "status": "public",
+      "level": "",
+      "next": "Budget Memorandum Part I, capital receipts table."
+    },
+    {
+      "id": "public-account",
+      "side": "financing",
+      "perimeter": "state-accounts",
+      "label": "Public Account: provident funds, deposits, reserve funds",
+      "status": "public",
+      "level": "",
+      "next": "CAG Finance Accounts Volume II, the Public Account statement. Receipts and payments must be shown separately; a net figure hides the turnover."
+    },
+    {
+      "id": "contingency-fund",
+      "side": "financing",
+      "perimeter": "state-accounts",
+      "label": "Contingency Fund",
+      "status": "loaded",
+      "level": "Year-end balance, from the audited Finance Accounts"
+    },
+    {
+      "id": "debt-stock",
+      "side": "financing",
+      "perimeter": "state-accounts",
+      "label": "Outstanding debt, loan by loan",
+      "status": "public",
+      "level": "",
+      "next": "Appendices to the Budget Memorandum (Publication No.64), Appendix II and III. The PDF is already held."
+    },
+    {
+      "id": "guarantees",
+      "side": "financing",
+      "perimeter": "state-accounts",
+      "label": "Guarantees given for others' loans",
+      "status": "partly",
+      "level": "Year-end totals, from the audited Finance Accounts",
+      "next": "Publication No.64, Appendix IV. A guarantee is not spending until it is called in."
+    },
+    {
+      "id": "spend-demand",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "Spending by department (demand) and major head",
+      "status": "loaded",
+      "level": "55 demands plus debt charges and debt repayment, three years",
+      "compute": "demands"
+    },
+    {
+      "id": "spend-scheme",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "Spending by scheme and object (salaries, subsidies, works)",
+      "status": "public",
+      "level": "",
+      "next": "The 55 Demand for Grants books (already registered as sources) and Publication No.64 Appendix VI."
+    },
+    {
+      "id": "spend-actuals",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "Audited actual spending against each grant",
+      "status": "loaded",
+      "level": "By major head, 2016-17 to 2024-25; grant by grant for 2024-25",
+      "note": "Earlier Appropriation Accounts are published and can be added grant by grant."
+    },
+    {
+      "id": "spend-monthly",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "Month-by-month state totals",
+      "status": "loaded",
+      "level": "Every month from April 2010, provisional"
+    },
+    {
+      "id": "latest-budget",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "The 2026-27 budget books at this level of detail",
+      "status": "public",
+      "level": "State totals for 2026-27 are loaded; department and head detail is from the 2025-26 books",
+      "next": "The 2026-27 editions of Publications No.60, 62 and 63."
+    },
+    {
+      "id": "transfers-local",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "Money passed to panchayats and municipalities",
+      "status": "public",
+      "level": "",
+      "next": "Publication No.64 Appendix VIII (already held)."
+    },
+    {
+      "id": "support-psu",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "Budget support to boards and state companies",
+      "status": "public",
+      "level": "",
+      "next": "Publication No.64 Appendix X (already held)."
+    },
+    {
+      "id": "district-spend",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "Spending by district",
+      "status": "not-public",
+      "level": "",
+      "next": "Held in the treasury system (IFHRMS) and not published."
+    },
+    {
+      "id": "office-spend",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "Spending by office",
+      "status": "not-public",
+      "level": "",
+      "next": "Held in IFHRMS and not published."
+    },
+    {
+      "id": "payee",
+      "side": "spending",
+      "perimeter": "state-accounts",
+      "label": "Who was finally paid (supplier or beneficiary)",
+      "status": "not-public",
+      "level": "",
+      "next": "Not published. Person-level payments will never be shown here."
+    },
+    {
+      "id": "psu-accounts",
+      "side": "outside",
+      "perimeter": "wider-public-sector",
+      "label": "State companies' own borrowing, losses and spending (power, transport, water, housing)",
+      "status": "public",
+      "level": "",
+      "next": "Each company's annual report and the CAG reports on state public sector undertakings. Accounts are often years late."
+    },
+    {
+      "id": "local-own",
+      "side": "outside",
+      "perimeter": "wider-public-sector",
+      "label": "Local bodies' own revenue and spending",
+      "status": "public",
+      "level": "",
+      "next": "City Finance (urban local bodies) and eGramSwaraj (panchayats). Coverage is uneven."
+    },
+    {
+      "id": "funds-boards",
+      "side": "outside",
+      "perimeter": "wider-public-sector",
+      "label": "Welfare-board cess funds, district mineral funds, temple funds",
+      "status": "public",
+      "level": "",
+      "next": "Board annual reports, Parliament answers, HR&CE policy notes. Small next to the budget."
+    },
+    {
+      "id": "union-agencies",
+      "side": "outside",
+      "perimeter": "union-direct",
+      "label": "Union money sent straight to implementing agencies in the state",
+      "status": "public",
+      "level": "",
+      "next": "CAG Finance Accounts appendix on direct transfers, and the CAG State Finances Audit Report. The state's own accounts do not record this money."
+    },
+    {
+      "id": "union-dbt",
+      "side": "outside",
+      "perimeter": "union-direct",
+      "label": "Union payments straight to residents (for example farmer income support)",
+      "status": "public",
+      "level": "",
+      "next": "Parliament answers and Union scheme dashboards. This is never state money."
+    },
+    {
+      "id": "sna",
+      "side": "outside",
+      "perimeter": "union-direct",
+      "label": "Scheme bank accounts (single nodal agencies): released, spent, left unspent",
+      "status": "partly",
+      "level": "A few schemes in the money trail",
+      "next": "PFMS reports and the CAG State Finances Audit Report."
+    }
+  ]
+}

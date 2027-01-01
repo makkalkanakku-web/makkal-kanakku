@@ -1,0 +1,34 @@
+{
+ "id": "special-programme-implementation",
+ "nodes": [
+  {
+   "id": "special-programme-implementation",
+   "name": "Special Programme Implementation Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-53",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    53
+   ]
+  },
+  {
+   "id": "special-programme-implementation-053-01",
+   "name": "Department of Special Programme Implementation",
+   "kind": "hod",
+   "parent": "special-programme-implementation",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-53",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    53
+   ],
+   "hodCode": "053-01",
+   "note": "single code; no field HoD below"
+  }
+ ]
+}

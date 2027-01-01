@@ -1,0 +1,144 @@
+{
+ "id": "municipal-water-supply",
+ "nodes": [
+  {
+   "id": "municipal-water-supply",
+   "name": "Municipal Administration and Water Supply Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-34",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    34
+   ]
+  },
+  {
+   "id": "municipal-water-supply-034-01",
+   "name": "Municipal Administration and Water Supply Department - Secretariat",
+   "kind": "office",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-34",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    34
+   ],
+   "hodCode": "034-01"
+  },
+  {
+   "id": "municipal-water-supply-034-02",
+   "name": "Commissionerate of Municipal Administration",
+   "kind": "hod",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-34",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    34
+   ],
+   "hodCode": "034-02"
+  },
+  {
+   "id": "municipal-water-supply-034-03",
+   "name": "Directorate of Town Panchayat",
+   "kind": "hod",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-34",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    34
+   ],
+   "hodCode": "034-03"
+  },
+  {
+   "id": "municipal-water-supply-034-04",
+   "name": "Tamilnadu Water Supply and Drainage Board",
+   "kind": "hod",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-34",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    34
+   ],
+   "hodCode": "034-04"
+  },
+  {
+   "id": "municipal-water-supply-034-05",
+   "name": "Chennai Metropolitan Water Supply and Sewerage Board",
+   "kind": "hod",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-34",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    34
+   ],
+   "hodCode": "034-05"
+  },
+  {
+   "id": "municipal-water-supply-ulb-corporations",
+   "name": "Municipal corporations (incl. Greater Chennai Corporation)",
+   "kind": "local_body_group",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-maws-policy-note-2025-26"
+   ]
+  },
+  {
+   "id": "municipal-water-supply-ulb-municipalities",
+   "name": "Municipalities",
+   "kind": "local_body_group",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-maws-policy-note-2025-26"
+   ]
+  },
+  {
+   "id": "municipal-water-supply-ulb-town-panchayats",
+   "name": "Town panchayats",
+   "kind": "local_body_group",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-maws-policy-note-2025-26"
+   ]
+  },
+  {
+   "id": "municipal-water-supply-local-bodies-staff",
+   "name": "Local Bodies Staff",
+   "kind": "local_body_group",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Covers both urban and rural local-body staff (R2 §3.2); MAWS chosen, RD&PR equally valid"
+  },
+  {
+   "id": "municipal-water-supply-tufidco",
+   "name": "Tamil Nadu Urban Finance & Infrastructure Development Corporation",
+   "kind": "psu",
+   "parent": "municipal-water-supply",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  }
+ ]
+}

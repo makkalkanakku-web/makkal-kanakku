@@ -1,0 +1,959 @@
+[
+  {
+    "id": "ariyalur",
+    "name": "Ariyalur",
+    "collector": {
+      "name": "N. Mirunalini",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://ariyalur.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "S. Selvakumar",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://ariyalur.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Ariyalur district administration",
+        "url": "https://ariyalur.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "chengalpattu",
+    "name": "Chengalpattu",
+    "collector": {
+      "name": "M Veerappan",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://chengalpattu.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Ayman Jamal",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://chengalpattu.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Chengalpattu district administration",
+        "url": "https://chengalpattu.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "chennai",
+    "name": "Chennai",
+    "collector": {
+      "name": "S. Malathi Helen",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://chennai.nic.in/list-of-collectors/"
+    },
+    "police": {
+      "name": "A. Amalraj",
+      "office": "Commissioner of Police, Greater Chennai Police",
+      "standing": "Named in Greater Chennai Corporation release; current posting unverified",
+      "asOf": "2026-06-08",
+      "url": "https://chennaicorporation.gov.in/news/news_20260608_1.pdf"
+    },
+    "sources": [
+      {
+        "title": "Chennai district administration",
+        "url": "https://chennai.nic.in/list-of-collectors/",
+        "locator": "Collector listing"
+      },
+      {
+        "title": "Greater Chennai Corporation press release",
+        "url": "https://chennaicorporation.gov.in/news/news_20260608_1.pdf",
+        "locator": "District police listing"
+      },
+      {
+        "title": "Greater Chennai Police news portal",
+        "url": "https://chennaiguardian.mccmrfip.in/",
+        "locator": "Police medals coverage names A. Amalraj"
+      }
+    ]
+  },
+  {
+    "id": "coimbatore",
+    "name": "Coimbatore",
+    "collector": {
+      "name": "Pavankumar G Giriyappanavar",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://coimbatore.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "A. Pavan Kumar Reddy",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://coimbatore.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Coimbatore district administration",
+        "url": "https://coimbatore.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "cuddalore",
+    "name": "Cuddalore",
+    "collector": {
+      "name": "Sibi Adhithya Senthil Kumar",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://cuddalore.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Vivekananda Shukla",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://cuddalore.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Cuddalore district administration",
+        "url": "https://cuddalore.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "dharmapuri",
+    "name": "Dharmapuri",
+    "collector": {
+      "name": "V. Saravanan",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://dharmapuri.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "A. K. Arun Kabilan",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://dharmapuri.nic.in/police/"
+    },
+    "sources": [
+      {
+        "title": "Dharmapuri district administration",
+        "url": "https://dharmapuri.nic.in/about-district/whos-who/",
+        "locator": "Collector listing"
+      },
+      {
+        "title": "Dharmapuri district administration",
+        "url": "https://dharmapuri.nic.in/police/",
+        "locator": "District police listing"
+      }
+    ]
+  },
+  {
+    "id": "dindigul",
+    "name": "Dindigul",
+    "collector": {
+      "name": "Durgamoorthi",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://dindigul.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "S. Jeyakumar",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://dindigul.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Dindigul district administration",
+        "url": "https://dindigul.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "erode",
+    "name": "Erode",
+    "collector": {
+      "name": "S. Kandasamy",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://erode.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "D.V. Kiran Shruthi",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://erode.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Erode district administration",
+        "url": "https://erode.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "kallakurichi",
+    "name": "Kallakurichi",
+    "collector": {
+      "name": "J.E. Padmaja",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://kallakurichi.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Shahnaz I",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://kallakurichi.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Kallakurichi district administration",
+        "url": "https://kallakurichi.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "kancheepuram",
+    "name": "Kancheepuram",
+    "collector": {
+      "name": "D. Sneha",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://kancheepuram.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "S. Aravind",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://kancheepuram.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Kancheepuram district administration",
+        "url": "https://kancheepuram.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "kanniyakumari",
+    "name": "Kanniyakumari",
+    "collector": {
+      "name": "M. Prathap",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://kanniyakumari.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Anshul Nagar",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://kanniyakumari.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Kanniyakumari district administration",
+        "url": "https://kanniyakumari.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "karur",
+    "name": "Karur",
+    "collector": {
+      "name": "S. Prasanna Ramasamy",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://karur.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "B. Ragupathi",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://karur.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Karur district administration",
+        "url": "https://karur.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "krishnagiri",
+    "name": "Krishnagiri",
+    "collector": {
+      "name": "C Dinesh Kumar",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://krishnagiri.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "G.S. Anitha",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://krishnagiri.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Krishnagiri district administration",
+        "url": "https://krishnagiri.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "madurai",
+    "name": "Madurai",
+    "collector": {
+      "name": "Nishant Krishna",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://madurai.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": null,
+      "office": "District Superintendent of Police",
+      "standing": "Office identified; current officeholder not verified",
+      "asOf": "2026-11-19",
+      "url": "https://madurai.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Madurai district administration",
+        "url": "https://madurai.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      },
+      {
+        "title": "Tamil Nadu Police South Zone",
+        "url": "https://eservices.tnpolice.gov.in/CCTNSNICSDC/pdfs/rti/rtidistricts/rtisouthzone/RTI_IGSOUTH.pdf",
+        "locator": "District police jurisdiction chart"
+      }
+    ]
+  },
+  {
+    "id": "mayiladuthurai",
+    "name": "Mayiladuthurai",
+    "collector": {
+      "name": "H.S. Srikanth",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://mayiladuthurai.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "B. Bhukya Sneha Priya",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://mayiladuthurai.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Mayiladuthurai district administration",
+        "url": "https://mayiladuthurai.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "nagapattinam",
+    "name": "Nagapattinam",
+    "collector": {
+      "name": "K.J. Praveen Kumar",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://nagapattinam.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Kelkar Subhramanya Bhalchandra",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://nagapattinam.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Nagapattinam district administration",
+        "url": "https://nagapattinam.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "namakkal",
+    "name": "Namakkal",
+    "collector": {
+      "name": "L. Madhubalan",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://namakkal.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Yadav Girish Ashok",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://namakkal.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Namakkal district administration",
+        "url": "https://namakkal.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "nilgiris",
+    "name": "The Nilgiris",
+    "collector": {
+      "name": "Lakshmi Bhavya Tanneeru",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://nilgiris.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "S Brinda",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://nilgiris.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Nilgiris district administration",
+        "url": "https://nilgiris.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "perambalur",
+    "name": "Perambalur",
+    "collector": {
+      "name": "F. Abdul Razick",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://perambalur.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "V. Lalith Kumar",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://perambalur.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Perambalur district administration",
+        "url": "https://perambalur.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "pudukkottai",
+    "name": "Pudukkottai",
+    "collector": {
+      "name": "M. Aruna",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://pudukkottai.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": null,
+      "office": "District Superintendent of Police",
+      "standing": "Office identified; current officeholder not verified",
+      "asOf": "2026-11-19",
+      "url": "https://pudukkottai.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Pudukkottai district administration",
+        "url": "https://pudukkottai.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "ramanathapuram",
+    "name": "Ramanathapuram",
+    "collector": {
+      "name": "M. Sivaguru Prabhakaran",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://ramanathapuram.nic.in/thiru-m-sivaguru-prabhakaran-i-a-s/"
+    },
+    "police": {
+      "name": null,
+      "office": "District Superintendent of Police",
+      "standing": "Office identified; current officeholder not verified",
+      "asOf": "2026-11-19",
+      "url": "https://ramanathapuram.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Ramanathapuram district administration",
+        "url": "https://ramanathapuram.nic.in/thiru-m-sivaguru-prabhakaran-i-a-s/",
+        "locator": "Collector listing"
+      },
+      {
+        "title": "Ramanathapuram district administration",
+        "url": "https://ramanathapuram.nic.in/about-district/whos-who/",
+        "locator": "District police listing"
+      },
+      {
+        "title": "Tamil Nadu Police South Zone",
+        "url": "https://eservices.tnpolice.gov.in/CCTNSNICSDC/pdfs/rti/rtidistricts/rtisouthzone/RTI_IGSOUTH.pdf",
+        "locator": "District police jurisdiction chart"
+      }
+    ]
+  },
+  {
+    "id": "ranipet",
+    "name": "Ranipet",
+    "collector": {
+      "name": "N. Priya Ravichandran",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://ranipet.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "P. Sibin",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://ranipet.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Ranipet district administration",
+        "url": "https://ranipet.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "salem",
+    "name": "Salem",
+    "collector": {
+      "name": "K. Elambahavath",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://salem.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "S. Kuthalingam",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://salem.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Salem district administration",
+        "url": "https://salem.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "sivaganga",
+    "name": "Sivaganga",
+    "collector": {
+      "name": "P. Akash",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://sivaganga.nic.in/category/press-release/?cmonth=09"
+    },
+    "police": {
+      "name": null,
+      "office": "District Superintendent of Police",
+      "standing": "Office identified; current officeholder not verified",
+      "asOf": "2026-11-19",
+      "url": "https://sivaganga.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Sivaganga district administration",
+        "url": "https://sivaganga.nic.in/category/press-release/?cmonth=09",
+        "locator": "Collector listing"
+      },
+      {
+        "title": "Sivaganga district administration",
+        "url": "https://sivaganga.nic.in/about-district/whos-who/",
+        "locator": "District police listing"
+      }
+    ]
+  },
+  {
+    "id": "tenkasi",
+    "name": "Tenkasi",
+    "collector": {
+      "name": "Monika Rana",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tenkasi.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "R. Stalin",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tenkasi.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Tenkasi district administration",
+        "url": "https://tenkasi.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "thanjavur",
+    "name": "Thanjavur",
+    "collector": {
+      "name": "R. Revathi",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://thanjavur.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "E. Sundaravathanam",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://thanjavur.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Thanjavur district administration",
+        "url": "https://thanjavur.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "theni",
+    "name": "Theni",
+    "collector": {
+      "name": "V. Sivakrishnamurthy",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://theni.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "K. S. Praveen Gowtham",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://theni.nic.in/department/district-administration/"
+    },
+    "sources": [
+      {
+        "title": "Theni district administration",
+        "url": "https://theni.nic.in/about-district/whos-who/",
+        "locator": "Collector listing"
+      },
+      {
+        "title": "Theni district administration",
+        "url": "https://theni.nic.in/department/district-administration/",
+        "locator": "District police listing"
+      }
+    ]
+  },
+  {
+    "id": "thoothukudi",
+    "name": "Thoothukudi",
+    "collector": {
+      "name": "Vishu Mahajan",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://thoothukudi.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": null,
+      "office": "District Superintendent of Police",
+      "standing": "Office identified; current officeholder not verified",
+      "asOf": "2026-11-19",
+      "url": "https://thoothukudi.nic.in/department/police-department/"
+    },
+    "sources": [
+      {
+        "title": "Thoothukudi district administration",
+        "url": "https://thoothukudi.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      },
+      {
+        "title": "Thoothukudi Police Department",
+        "url": "https://thoothukudi.nic.in/department/police-department/",
+        "locator": "Superintendent of Police office listing"
+      }
+    ]
+  },
+  {
+    "id": "tiruchirappalli",
+    "name": "Tiruchirappalli",
+    "collector": {
+      "name": "Pratik Tayal",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruchirappalli.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Dongare Pravin Umesh",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruchirappalli.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Tiruchirappalli district administration",
+        "url": "https://tiruchirappalli.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "tirunelveli",
+    "name": "Tirunelveli",
+    "collector": {
+      "name": "Anand Mohan",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tirunelveli.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Vishwesh Balasubramaniam Shastri",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tirunelveli.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Tirunelveli district administration",
+        "url": "https://tirunelveli.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "tirupathur",
+    "name": "Tirupathur",
+    "collector": {
+      "name": "V. Nallasivan",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tirupathur.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Akshay Anil Wakhare",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tirupathur.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Tirupathur district administration",
+        "url": "https://tirupathur.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "tiruppur",
+    "name": "Tiruppur",
+    "collector": {
+      "name": "C. Muthukumaran",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruppur.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "Shristi Singh",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruppur.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Tiruppur district administration",
+        "url": "https://tiruppur.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "tiruvallur",
+    "name": "Tiruvallur",
+    "collector": {
+      "name": "S. Kavitha",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruvallur.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "V.V. Sai Praneeth",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruvallur.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Tiruvallur district administration",
+        "url": "https://tiruvallur.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "tiruvannamalai",
+    "name": "Tiruvannamalai",
+    "collector": {
+      "name": "Vandana Garg",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruvannamalai.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "R. Uthayakumar",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruvannamalai.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Tiruvannamalai district administration",
+        "url": "https://tiruvannamalai.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "tiruvarur",
+    "name": "Tiruvarur",
+    "collector": {
+      "name": "V. Mohanachandran",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruvarur.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "V. Satish Kumar",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://tiruvarur.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Tiruvarur district administration",
+        "url": "https://tiruvarur.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "vellore",
+    "name": "Vellore",
+    "collector": {
+      "name": "P.S. Leela Alex",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://vellore.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "N.U. Sivaraman",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://vellore.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Vellore district administration",
+        "url": "https://vellore.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "viluppuram",
+    "name": "Viluppuram",
+    "collector": {
+      "name": "S. Sheik Abdul Rahaman",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://viluppuram.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": "S. Madhivanan",
+      "office": "District Superintendent of Police",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://viluppuram.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Viluppuram district administration",
+        "url": "https://viluppuram.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  },
+  {
+    "id": "virudhunagar",
+    "name": "Virudhunagar",
+    "collector": {
+      "name": "Sharanya Ari",
+      "standing": "Listed by district administration on review date; posting date may differ",
+      "asOf": "2026-11-19",
+      "url": "https://virudhunagar.nic.in/about-district/whos-who/"
+    },
+    "police": {
+      "name": null,
+      "office": "District Superintendent of Police",
+      "standing": "Office identified; current officeholder not verified",
+      "asOf": "2026-11-19",
+      "url": "https://virudhunagar.nic.in/about-district/whos-who/"
+    },
+    "sources": [
+      {
+        "title": "Virudhunagar district administration",
+        "url": "https://virudhunagar.nic.in/about-district/whos-who/",
+        "locator": "Collector listing and district police listings"
+      }
+    ]
+  }
+]

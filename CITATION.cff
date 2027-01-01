@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the official paper first. Cite this project only for how the figures were put together."
+title: "Makkal Kanakku Tamil Nadu: the state's public money, with sources"
+type: dataset
+authors:
+  - name: "Makkal Kanakku Tamil Nadu contributors"
+url: "https://makkalkanakku.org"
+license: CC-BY-4.0

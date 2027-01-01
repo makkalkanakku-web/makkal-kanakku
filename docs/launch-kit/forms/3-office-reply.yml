@@ -1,0 +1,11 @@
+name: Reply from a government office
+description: An office can correct a figure or add its answer. We show it beside the figure, in the office's own words.
+title: "[Office reply] "
+body:
+  - type: markdown
+    attributes:
+      value: "Write for the office, not for yourself. **Do not send a paper that is not already public.** We print a reply only when it points to a public official page or paper."
+  - {type: input, id: office, attributes: {label: "Office and post", description: "No personal name."}, validations: {required: true}}
+  - {type: input, id: page, attributes: {label: "Which page on our site?"}, validations: {required: true}}
+  - {type: textarea, id: reply, attributes: {label: "The office's answer"}, validations: {required: true}}
+  - {type: input, id: source, attributes: {label: "Link to the public official page or paper"}, validations: {required: true}}

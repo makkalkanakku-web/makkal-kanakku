@@ -1,0 +1,121 @@
+# Which licence covers which file. NOTICE.md says the same in plain words.
+# Later rows win. LicenseRef-Source-Record is not a permission: the publisher's own terms apply.
+version = 1
+
+[[annotations]]
+path = ["**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Makkal Kanakku Tamil Nadu contributors"
+SPDX-License-Identifier = "AGPL-3.0-only"
+
+[[annotations]]
+path = ["*.md", "CITATION.cff", "docs/**", "data/**", "schemas/**", ".github/**/*.md", ".github/ISSUE_TEMPLATE/**", "src/**/README.md", "service/README.md", "vendor-build/README.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Makkal Kanakku Tamil Nadu contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["src/scenes/*.webp", "src/village/still.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Makkal Kanakku Tamil Nadu contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+SPDX-FileComment = "Made with AI, or origin not recorded. See NOTICE.md for the limits"
+
+[[annotations]]
+path = ["data/accounts/**", "data/budget/**", "data/registry/**", "data/coverage/**", "data/people/*.json", "docs/research/*.csv", "dist/data/*.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Makkal Kanakku Tamil Nadu contributors (selection, arrangement and notes); figures belong to the public record named in each file"
+SPDX-License-Identifier = "CC-BY-4.0 AND LicenseRef-Source-Record"
+
+[[annotations]]
+path = ["dist/data/assembly.json", "dist/data/ministers.json", "dist/data/officers.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "The publishers named in each row"
+SPDX-License-Identifier = "LicenseRef-Source-Record"
+
+[[annotations]]
+path = ["data/village/places/**", "service/villages.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "Jal Jeevan Mission, Ministry of Jal Shakti (tap tables); Tamil Wikipedia contributors (Tamil village names)"
+SPDX-License-Identifier = "LicenseRef-Source-Record AND CC-BY-SA-4.0"
+SPDX-FileComment = "Permission asked by email on 30 December 2026. No reply yet. See data/village/README.md"
+
+[[annotations]]
+path = ["data/i18n/ta.json", "data/i18n/ta/00-names.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Makkal Kanakku Tamil Nadu contributors; Wikidata contributors (seat names)"
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = ["dist/data/district-map.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "Pathways Data Pvt. Ltd.; Local Government Directory; geoBoundaries"
+SPDX-License-Identifier = "ODbL-1.0"
+SPDX-FileComment = "Adapted: Tamil Nadu only, simplified"
+
+[[annotations]]
+path = ["dist/index.html", "dist/data/release.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Makkal Kanakku Tamil Nadu contributors, and the others named in NOTICE.md"
+SPDX-License-Identifier = "AGPL-3.0-only AND CC-BY-4.0 AND LicenseRef-Source-Record AND ODbL-1.0 AND CC0-1.0"
+SPDX-FileComment = "Built files. Each part keeps its own licence. Take a part from its own file"
+
+[[annotations]]
+path = ["src/fonts/*.woff2", "src/fonts/OFL.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "The authors named in src/fonts/OFL.txt"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = ["src/vendor/charts-lite.js", "src/vendor/LICENSES.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "The Apache Software Foundation; Mike Bostock; Baidu Inc.; Microsoft Corporation"
+SPDX-License-Identifier = "Apache-2.0 AND BSD-3-Clause AND 0BSD"
+
+[[annotations]]
+path = ["src/people/ac-12.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Prime Minister's Office, India"
+SPDX-License-Identifier = "LicenseRef-GODL-India"
+
+[[annotations]]
+path = ["src/people/ac-181.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Government of India"
+SPDX-License-Identifier = "LicenseRef-GODL-India"
+
+[[annotations]]
+path = ["src/people/ac-207.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Ministry of Health and Family Welfare, India"
+SPDX-License-Identifier = "LicenseRef-GODL-India"
+
+[[annotations]]
+path = ["src/people/ac-170.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Chathirathan (Wikimedia Commons)"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["src/people/ac-171.webp", "src/people/ac-174.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Chathirathan (Wikimedia Commons)"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = ["src/people/ac-173.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Chathirathan (Wikimedia Commons)"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["src/people/ac-188.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Chathirathan (Wikimedia Commons)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["src/people/ac-229.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Balurbala (Wikimedia Commons)"
+SPDX-License-Identifier = "CC-BY-SA-4.0"

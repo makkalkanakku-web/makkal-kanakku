@@ -1,0 +1,48 @@
+{
+ "id": "natural-resources",
+ "nodes": [
+  {
+   "id": "natural-resources",
+   "name": "Natural Resources Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-55",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    55
+   ]
+  },
+  {
+   "id": "natural-resources-055-01",
+   "name": "Natural Resources Department - Secretariat",
+   "kind": "office",
+   "parent": "natural-resources",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-55"
+   ],
+   "demand": [
+    55
+   ],
+   "hodCode": "055-01"
+  },
+  {
+   "id": "natural-resources-055-02",
+   "name": "Directorate of Geology and Mining",
+   "kind": "hod",
+   "parent": "natural-resources",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-55",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    55
+   ],
+   "hodCode": "055-02",
+   "note": "active code (027-04 is the old one)"
+  }
+ ]
+}

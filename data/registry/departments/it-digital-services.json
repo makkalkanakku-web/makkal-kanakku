@@ -1,0 +1,93 @@
+{
+ "id": "it-digital-services",
+ "nodes": [
+  {
+   "id": "it-digital-services",
+   "name": "Information Technology and Digital Services Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-31",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    31
+   ]
+  },
+  {
+   "id": "it-digital-services-031-01",
+   "name": "Information Technology and Digital Services Department - Secretariat",
+   "kind": "office",
+   "parent": "it-digital-services",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-31",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    31
+   ],
+   "hodCode": "031-01"
+  },
+  {
+   "id": "it-digital-services-031-02",
+   "name": "Tamil Virtual Academy",
+   "kind": "hod",
+   "parent": "it-digital-services",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-31"
+   ],
+   "demand": [
+    31
+   ],
+   "hodCode": "031-02"
+  },
+  {
+   "id": "it-digital-services-031-03",
+   "name": "Directorate of e-Governance",
+   "kind": "hod",
+   "parent": "it-digital-services",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-31"
+   ],
+   "demand": [
+    31
+   ],
+   "hodCode": "031-03"
+  },
+  {
+   "id": "it-digital-services-elcot",
+   "name": "Electronic Corporation of Tamil Nadu",
+   "kind": "psu",
+   "parent": "it-digital-services",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "it-digital-services-arasu-cable-tv",
+   "name": "Tamil Nadu Arasu Cable TV Corporation",
+   "kind": "psu",
+   "parent": "it-digital-services",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Arasu Cable TV under IT (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "it-digital-services-fibernet",
+   "name": "Tamilnadu Fibernet Corporation",
+   "kind": "psu",
+   "parent": "it-digital-services",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only (fibre network, IT); not in R1/R2 department lists"
+  }
+ ]
+}

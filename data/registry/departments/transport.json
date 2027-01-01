@@ -1,0 +1,150 @@
+{
+ "id": "transport",
+ "nodes": [
+  {
+   "id": "transport",
+   "name": "Transport Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-48",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    48
+   ]
+  },
+  {
+   "id": "transport-048-01",
+   "name": "Transport Department - Secretariat",
+   "kind": "office",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-48",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    48
+   ],
+   "hodCode": "048-01"
+  },
+  {
+   "id": "transport-048-02",
+   "name": "Directorate of Motor Vehicles Maintenance",
+   "kind": "hod",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-48",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    48
+   ],
+   "hodCode": "048-02"
+  },
+  {
+   "id": "transport-transport-development-finance-corporation",
+   "name": "Tamil Nadu Transport Development Finance Corporation",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Transport Development Finance Corp under Transport (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "transport-pallavan-transport-consultancy",
+   "name": "Pallavan Transport Consultancy Services Ltd.",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Pallavan Transport Consultancy under Transport (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "transport-mtc-chennai",
+   "name": "Metropolitan Transport Corporation (Chennai)Ltd",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "transport-setc",
+   "name": "State Express Transport Corporation",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "transport-tnstc-villupuram",
+   "name": "Tamilnadu State Transport Corporation-Villupuram",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "transport-tnstc-kumbakonam",
+   "name": "Tamilnadu State Transport Corporation-Kumbakonam",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "transport-tnstc-salem",
+   "name": "Tamilnadu State Transport Corporation-salem",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "transport-tnstc-coimbatore",
+   "name": "Tamilnadu State Transport Corporation-Coimbatore",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "transport-tnstc-madurai",
+   "name": "Tamilnadu State Transport Corporation-Madurai",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "transport-tnstc-tirunelveli",
+   "name": "Tamilnadu State Transport Corporation-Tirunelveli",
+   "kind": "psu",
+   "parent": "transport",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  }
+ ]
+}

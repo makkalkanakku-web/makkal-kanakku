@@ -1,0 +1,15 @@
+{
+ "id": "special-initiatives-metro",
+ "nodes": [
+  {
+   "id": "special-initiatives-metro",
+   "name": "Special Initiatives Department (Chennai Metro Rail Project)",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-assembly-list-of-business-2026"
+   ],
+   "note": "Policy note laid under Demand 26 (2026-27); whether a separate Secretariat department is unconfirmed."
+  }
+ ]
+}

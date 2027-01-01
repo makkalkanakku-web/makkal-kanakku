@@ -1,0 +1,47 @@
+{
+ "id": "differently-abled",
+ "nodes": [
+  {
+   "id": "differently-abled",
+   "name": "Department for the Welfare of Differently Abled Persons",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-52",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    52
+   ]
+  },
+  {
+   "id": "differently-abled-052-01",
+   "name": "Department for the Welfare of Differently abled Persons - Secretariat",
+   "kind": "office",
+   "parent": "differently-abled",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-52"
+   ],
+   "demand": [
+    52
+   ],
+   "hodCode": "052-01"
+  },
+  {
+   "id": "differently-abled-052-02",
+   "name": "Commissionerate for the Welfare of Differently Abled",
+   "kind": "hod",
+   "parent": "differently-abled",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-52",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    52
+   ],
+   "hodCode": "052-02"
+  }
+ ]
+}

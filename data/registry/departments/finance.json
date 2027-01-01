@@ -1,0 +1,212 @@
+{
+ "id": "finance",
+ "nodes": [
+  {
+   "id": "finance",
+   "name": "Finance Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-demand-book-2025-26-50",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    16,
+    50,
+    56,
+    57
+   ],
+   "note": "Also administers Demand 50 (Pensions) and the charged Demands 56 (Debt Charges) and 57 (Public Debt Repayment). The books for Demands 56 and 57 have not been opened yet, so this placement is not checked."
+  },
+  {
+   "id": "finance-016-01",
+   "name": "Finance Department - Secretariat",
+   "kind": "office",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-01"
+  },
+  {
+   "id": "finance-016-02",
+   "name": "Directorate of Treasuries and Accounts",
+   "kind": "hod",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-02"
+  },
+  {
+   "id": "finance-016-03",
+   "name": "Directorate of Local Fund Audit",
+   "kind": "hod",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-03"
+  },
+  {
+   "id": "finance-016-04",
+   "name": "Directorate of Small Savings",
+   "kind": "hod",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-04"
+  },
+  {
+   "id": "finance-016-06",
+   "name": "Commissionerate of Government Data Centre",
+   "kind": "hod",
+   "parent": "finance",
+   "status": "unverified",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-06",
+   "note": "detailed pages only; 2025-26 BE blank — no current provision"
+  },
+  {
+   "id": "finance-016-07",
+   "name": "Directorate of Co-operative Audit",
+   "kind": "hod",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-07"
+  },
+  {
+   "id": "finance-016-08",
+   "name": "State Government Audit Department",
+   "kind": "hod",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-08"
+  },
+  {
+   "id": "finance-016-09",
+   "name": "Directorate of Pension",
+   "kind": "hod",
+   "parent": "finance",
+   "status": "unverified",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-09",
+   "note": "detailed pages only; 2025-26 BE blank — no current provision"
+  },
+  {
+   "id": "finance-016-11",
+   "name": "Directorate of Audit for Milk Co-operatives",
+   "kind": "hod",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-11"
+  },
+  {
+   "id": "finance-016-12",
+   "name": "Directorate of Hindu Religious Institutions Audit",
+   "kind": "hod",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-16",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    16
+   ],
+   "hodCode": "016-12"
+  },
+  {
+   "id": "finance-050-01",
+   "name": "Pension and Other Retirement Benefits",
+   "kind": "office",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-50"
+   ],
+   "demand": [
+    50
+   ],
+   "hodCode": "050-01",
+   "note": "budget head, not an office"
+  },
+  {
+   "id": "finance-state-finance-commission",
+   "name": "State Finance Commission",
+   "kind": "office",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): State Finance Commission; SFC G.O.s issued by Finance (SFC) dept (R2 §3.4); listed in Secretariat block"
+  },
+  {
+   "id": "finance-raffles",
+   "name": "Raffles",
+   "kind": "office",
+   "parent": "finance",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only: likely residual staff of the former TN Raffles (state lottery); parent department unverified"
+  }
+ ]
+}

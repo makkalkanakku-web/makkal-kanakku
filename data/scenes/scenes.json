@@ -1,0 +1,67 @@
+{
+ "note": "Drawings, not photographs. The written prompts asked for no real person, no text, no logo and no party symbol. The site labels each one \"Illustration made with AI\".",
+ "tool": "Google Gemini",
+ "made": "2026-12-26",
+ "scenes": [
+  {
+   "id": "street",
+   "shows": "A town street in the morning with a tea stall, newspaper readers, a bus and a temple tower",
+   "original_sha256": "10c2d36306ab7fb4c9b93cbcb35ace4bf6a005f20ebcac458fc692b478e5edf9",
+   "change": "Resized to 1280 and 720 pixels wide.",
+   "files": {
+    "street.webp": "22f67983ff8a14bc92a46198d8678414ea9c468157cfca6b8814260b0840773d",
+    "street-720.webp": "62b53cf545c616995ac6658866fad71109c4a2dc9633fb8166dbab4c68575796"
+   }
+  },
+  {
+   "id": "money",
+   "shows": "A desk with coins, an open ledger and a lamp, with a harbour outside",
+   "original_sha256": "2fb16d676e5c76ef6e887380ed4f4fa28103aa66fc8e197a9527ca516ba0e0d7",
+   "change": "Resized to 1280 and 720 pixels wide.",
+   "files": {
+    "money.webp": "f092688073014681b6600fbb79a20dbc85feae1e1d74c50144a8b955fe92efbe",
+    "money-720.webp": "f8694a494c2065214e5acb34792b8ec93e87b8c9d1fc7966adf6c79f2809807f"
+   }
+  },
+  {
+   "id": "files",
+   "shows": "An office with piles of tied files and a half-built bridge outside",
+   "original_sha256": "1268c794883e6b511bbc664639b8cec0e1f59472104b99b122bd12a21fbe38e4",
+   "change": "Resized to 1280 and 720 pixels wide.",
+   "files": {
+    "files.webp": "8f6cd36563e279c39d2337c147a05bda8068c38508536ddba18208bdc6da64fd",
+    "files-720.webp": "8521686dbd68a66cab2d795f005a7813576a7a8b8dfefe40142b948ad8b8da3f"
+   }
+  },
+  {
+   "id": "services",
+   "shows": "Children walking to a village school, a health centre and women at a water tap",
+   "original_sha256": "48254893f5dcf3c55ea7f4626e2475fff2cf917c1d4b3793df1d713721c81642",
+   "change": "Resized to 1280 and 720 pixels wide. Cropped at one edge to remove a small invented signature.",
+   "files": {
+    "services.webp": "349050f54dc0751baa83976f2f9c20807823cbe453b5fbb6bc879f7b7acdcce9",
+    "services-720.webp": "305fe39803359465eb554a81799cdf81620d0e5124b9b008a69726e77a1a3664"
+   }
+  },
+  {
+   "id": "places",
+   "shows": "Fields, a river with a bridge, a temple tank and a small town",
+   "original_sha256": "464f57623c4425e8eb7c6c44a42bf84e39f69ed4a99100ab7b960316cda51e4d",
+   "change": "Resized to 1280 and 720 pixels wide.",
+   "files": {
+    "places.webp": "3b033f2a657a257fd1d454310de5aaaf48eeddb26189b068c1ecfc189b0394d4",
+    "places-720.webp": "1517c4d025e7be04a521e1f4624d53a7822fd4df9cd454e5b62eaf1bf5caae11"
+   }
+  },
+  {
+   "id": "office",
+   "shows": "People waiting outside a public office with a clock tower and a banyan tree",
+   "original_sha256": "ba1cc82a38eeb468c0664002a10ccebb3d49793f710a9c27f9e86c3cfb4c0902",
+   "change": "Resized to 1280 and 720 pixels wide.",
+   "files": {
+    "office.webp": "f6423f9ca388ecc451338de6a8314c749a75e132f86d0e3341f23c0f460c6b17",
+    "office-720.webp": "8c3c5f27e65645e9d63ef4e557cc92a4d5d806b17a694bae68885cf032d4ec61"
+   }
+  }
+ ]
+}

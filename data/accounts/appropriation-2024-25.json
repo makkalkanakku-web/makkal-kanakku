@@ -1,0 +1,4735 @@
+{
+ "fy": "2024-25",
+ "source": "cag-tn-appropriation-accounts-2024-25",
+ "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-Appropriation-Accounts-2024-25-0699856fc64fc22-37231673.pdf",
+ "sha256": "093660ccd9151c8dacbc7fa3d34b6e174fa63fd8a449476976b4f19596d1fbc8",
+ "unit": "Rs crore (book prints thousands)",
+ "publisher": "Comptroller and Auditor General of India; Principal Accountant General (A&E), Tamil Nadu",
+ "note": "Grants and appropriations are gross; expenditure here is gross and differs from the net figures in the Finance Accounts by recoveries. Exception stated by the CAG: grants 21, 39 and 40 carry suspense heads with net provision, so their expenditure is net.",
+ "netGrants": [
+  21,
+  39,
+  40
+ ],
+ "netGrantsPage": 22,
+ "grants": [
+  {
+   "no": 1,
+   "name": "State Legislature",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 83.8451,
+      "capital": 0.0,
+      "loan": 1.0287
+     },
+     "spent": {
+      "revenue": 66.6042,
+      "capital": 0.0,
+      "loan": 0.8987
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 17.2409,
+      "capital": 0.0,
+      "loan": 0.13
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "10.30",
+      "capital": "..",
+      "loan": "27.27"
+     },
+     "pct2024_25": {
+      "revenue": "20.56",
+      "capital": "..",
+      "loan": "12.64"
+     },
+     "savingPage": 9
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.8898,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.7592,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 0.1306,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "7.35",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "14.68",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    }
+   }
+  },
+  {
+   "no": 2,
+   "name": "Governor and Council of Ministers",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 75.306,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 71.4615,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 3.8445,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "5.99",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "5.11",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 23.3402,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 22.7719,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 0.5683,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "1.35",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "2.43",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    }
+   }
+  },
+  {
+   "no": 3,
+   "name": "Administration of Justice",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 2260.1103,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 1855.7184,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 404.3919,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "0.38",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "17.89",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 424.8329,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 396.1464,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 28.6865,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "3.63",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "6.75",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    }
+   }
+  },
+  {
+   "no": 4,
+   "name": "Adi-Dravidar and Tribal Welfare Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 3022.7808,
+      "capital": 913.5507,
+      "loan": 1.064
+     },
+     "spent": {
+      "revenue": 2961.4491,
+      "capital": 904.1039,
+      "loan": 1.064
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 61.3317,
+      "capital": 9.4468,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "12.18",
+      "capital": "11.71",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "2.03",
+      "capital": "1.03",
+      "loan": ".."
+     },
+     "savingPage": 9
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 23.5508,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 23.5224,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 0.0284,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "1.05",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "0.12",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    }
+   }
+  },
+  {
+   "no": 5,
+   "name": "Agriculture and Farmer's Welfare Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 14604.2313,
+      "capital": 172.2441,
+      "loan": 244.5756
+     },
+     "spent": {
+      "revenue": 12369.8485,
+      "capital": 169.7605,
+      "loan": 244.572
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 2234.3828,
+      "capital": 2.4836,
+      "loan": 0.0036
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "5.62",
+      "capital": "7.21",
+      "loan": "0.01"
+     },
+     "pct2024_25": {
+      "revenue": "15.30",
+      "capital": "1.44",
+      "loan": "0.00"
+     },
+     "savingPage": 9
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.2737,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.273,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 0.0007,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "1.03",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "0.26",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    }
+   }
+  },
+  {
+   "no": 6,
+   "name": "ANIMAL HUSBANDRY (Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 1415.3183,
+      "capital": 47.7004,
+      "loan": 1.0745
+     },
+     "spent": {
+      "revenue": 1298.2024,
+      "capital": 35.787,
+      "loan": 1.0745
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 117.1159,
+      "capital": 11.9134,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "5.55",
+      "capital": "53.10",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "8.27",
+      "capital": "24.98",
+      "loan": ".."
+     },
+     "savingPage": 9
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.1838,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.1835,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 0.0003,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "0.16",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    }
+   }
+  },
+  {
+   "no": 7,
+   "name": "FISHERIES AND FISHERMEN WELFARE (Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 841.6266,
+      "capital": 927.0006,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 740.4277,
+      "capital": 757.6098,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 101.1989,
+      "capital": 169.3908,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "8.42",
+      "capital": "12.62",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "12.02",
+      "capital": "18.27",
+      "loan": ".."
+     },
+     "savingPage": 9
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    }
+   }
+  },
+  {
+   "no": 8,
+   "name": "DAIRY DEVELOPMENT (Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 111.2821,
+      "capital": 542.0004,
+      "loan": 300.0
+     },
+     "spent": {
+      "revenue": 109.4122,
+      "capital": 486.4715,
+      "loan": 200.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 1.8699,
+      "capital": 55.5289,
+      "loan": 100.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "2.79",
+      "capital": "0.03",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "1.68",
+      "capital": "10.25",
+      "loan": "33.33"
+     },
+     "savingPage": 9
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 8,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 9
+    }
+   }
+  },
+  {
+   "no": 9,
+   "name": "Backward Classes, Most Backward Classes and Minorities Welfare Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 1406.374,
+      "capital": 371.1204,
+      "loan": 0.35
+     },
+     "spent": {
+      "revenue": 1279.9718,
+      "capital": 141.5466,
+      "loan": 0.3285
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 126.4022,
+      "capital": 229.5738,
+      "loan": 0.0215
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "3.79",
+      "capital": "87.31",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "8.99",
+      "capital": "61.86",
+      "loan": "6.14"
+     },
+     "savingPage": 11
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 3.0005,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 1.4877,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 1.5128,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "61.10",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "50.42",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    }
+   }
+  },
+  {
+   "no": 10,
+   "name": "Commercial Taxes (Commercial Taxes and Registration Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 669.0213,
+      "capital": 0.0,
+      "loan": 0.95
+     },
+     "spent": {
+      "revenue": 660.1134,
+      "capital": 0.0,
+      "loan": 0.775
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 8.9079,
+      "capital": 0.0,
+      "loan": 0.175
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "14.75",
+      "capital": "100.00",
+      "loan": "103.22"
+     },
+     "pct2024_25": {
+      "revenue": "1.33",
+      "capital": "..",
+      "loan": "18.42"
+     },
+     "savingPage": 11
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0003,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 0.0003,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    }
+   }
+  },
+  {
+   "no": 11,
+   "name": "Stamps and Registration (Commercial Taxes and Registration Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 488.5785,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 456.1363,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 32.4422,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "13.02",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "6.64",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    }
+   }
+  },
+  {
+   "no": 12,
+   "name": "Co-operation (Co- operation, Food and Consumer Protection Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 5639.7406,
+      "capital": 0.0006,
+      "loan": 2.0003
+     },
+     "spent": {
+      "revenue": 4802.9279,
+      "capital": 0.0,
+      "loan": 0.93
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 836.8127,
+      "capital": 0.0006,
+      "loan": 1.0703
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "1.64",
+      "capital": "100.00",
+      "loan": "1.60"
+     },
+     "pct2024_25": {
+      "revenue": "14.84",
+      "capital": "100.00",
+      "loan": "53.51"
+     },
+     "savingPage": 11
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0004,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 0.0004,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    }
+   }
+  },
+  {
+   "no": 13,
+   "name": "Food and Consumer Protection (Co- operation, Food and Consumer Protection Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 12207.1544,
+      "capital": 2157.3774,
+      "loan": 0.0001
+     },
+     "spent": {
+      "revenue": 12112.88,
+      "capital": 2157.3763,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 94.2744,
+      "capital": 0.0011,
+      "loan": 0.0001
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "2.18",
+      "capital": "65.60",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "0.77",
+      "capital": "0.00",
+      "loan": "100.00"
+     },
+     "savingPage": 11
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0004,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 0.0004,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    }
+   }
+  },
+  {
+   "no": 14,
+   "name": "Energy Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 24661.6633,
+      "capital": 394.3003,
+      "loan": 683.4003
+     },
+     "spent": {
+      "revenue": 24660.3761,
+      "capital": 372.4755,
+      "loan": 114.57
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 1.2872,
+      "capital": 21.8248,
+      "loan": 568.8303
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "0.01",
+      "capital": "1.09",
+      "loan": "57.37"
+     },
+     "pct2024_25": {
+      "revenue": "0.01",
+      "capital": "5.54",
+      "loan": "83.24"
+     },
+     "savingPage": 11
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    }
+   }
+  },
+  {
+   "no": 15,
+   "name": "ENVIRONMENT AND CLIMATE CHANGE (Environment, Climate Change and Forests Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 69.0205,
+      "capital": 70.0001,
+      "loan": 11.65
+     },
+     "spent": {
+      "revenue": 64.443,
+      "capital": 41.0,
+      "loan": 10.9098
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 4.5775,
+      "capital": 29.0001,
+      "loan": 0.7402
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "58.64",
+      "capital": "100.00",
+      "loan": "1.21"
+     },
+     "pct2024_25": {
+      "revenue": "6.63",
+      "capital": "41.43",
+      "loan": "6.35"
+     },
+     "savingPage": 11
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    }
+   }
+  },
+  {
+   "no": 16,
+   "name": "Finance Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 2206.5838,
+      "capital": 150.2006,
+      "loan": 457.3323
+     },
+     "spent": {
+      "revenue": 2122.4526,
+      "capital": 48.125,
+      "loan": 420.623
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 84.1312,
+      "capital": 102.0756,
+      "loan": 36.7093
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "5.19",
+      "capital": "61.13",
+      "loan": "29.90"
+     },
+     "pct2024_25": {
+      "revenue": "3.81",
+      "capital": "67.96",
+      "loan": "8.03"
+     },
+     "savingPage": 11
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0865,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0849,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 0.0016,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "15.67",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "1.85",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    }
+   }
+  },
+  {
+   "no": 17,
+   "name": "Handlooms and Textiles (Handlooms,Handicra fts,Textiles and Khadi Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 1475.5778,
+      "capital": 113.0001,
+      "loan": 6.1179
+     },
+     "spent": {
+      "revenue": 1467.6801,
+      "capital": 0.0,
+      "loan": 6.1175
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 7.8977,
+      "capital": 113.0001,
+      "loan": 0.0004
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.05",
+      "capital": "..",
+      "loan": "0.11"
+     },
+     "pct2024_25": {
+      "revenue": "0.54",
+      "capital": "100.00",
+      "loan": "0.01"
+     },
+     "savingPage": 11
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0002,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 10,
+     "saving": {
+      "revenue": 0.0002,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 11
+    }
+   }
+  },
+  {
+   "no": 18,
+   "name": "Khadi, Village Industries and Handicrafts (Handlooms, Handicrafts, Textiles and Khadi Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 284.0798,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 260.7349,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 23.3449,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "0.23",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "8.22",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 13
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0389,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0387,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 0.0002,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "0.51",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 13
+    }
+   }
+  },
+  {
+   "no": 19,
+   "name": "Health and Family Welfare Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 20915.6987,
+      "capital": 1741.6965,
+      "loan": 0.7153
+     },
+     "spent": {
+      "revenue": 19116.1408,
+      "capital": 1707.6964,
+      "loan": 0.7152
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 1799.5579,
+      "capital": 34.0001,
+      "loan": 0.0001
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "5.64",
+      "capital": "19.34",
+      "loan": "18.34"
+     },
+     "pct2024_25": {
+      "revenue": "8.60",
+      "capital": "1.95",
+      "loan": "0.01"
+     },
+     "savingPage": 13
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 1.9929,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 1.9107,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 0.0822,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "102.03",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "4.12",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "savingPage": 13
+    }
+   }
+  },
+  {
+   "no": 20,
+   "name": "Higher Education Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 7567.512,
+      "capital": 800.8193,
+      "loan": 0.0001
+     },
+     "spent": {
+      "revenue": 5887.3996,
+      "capital": 428.8334,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 1680.1124,
+      "capital": 371.9859,
+      "loan": 0.0001
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "9.42",
+      "capital": "39.03",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "22.20",
+      "capital": "46.45",
+      "loan": "100.00"
+     },
+     "savingPage": 13
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0002,
+      "capital": 0.0002,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 0.0002,
+      "capital": 0.0002,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "savingPage": 13
+    }
+   }
+  },
+  {
+   "no": 21,
+   "name": "Highways and Minor Ports Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 2176.4608,
+      "capital": 17889.8186,
+      "loan": 0.95
+     },
+     "spent": {
+      "revenue": 2134.368,
+      "capital": 16190.1854,
+      "loan": 0.45
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 42.0928,
+      "capital": 1699.6332,
+      "loan": 0.5
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "1.71",
+      "capital": "4.22",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "1.93",
+      "capital": "9.50",
+      "loan": "52.63"
+     },
+     "savingPage": 13
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.159,
+      "capital": 109.6541,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.1587,
+      "capital": 109.6535,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 0.0003,
+      "capital": 0.0006,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "0.11",
+      "capital": "0.41",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "0.19",
+      "capital": "0.00",
+      "loan": ".."
+     },
+     "savingPage": 13
+    }
+   }
+  },
+  {
+   "no": 22,
+   "name": "Police (Home, Prohibition and Excise Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 12101.6116,
+      "capital": 413.2543,
+      "loan": 22.0002
+     },
+     "spent": {
+      "revenue": 11414.6468,
+      "capital": 137.7202,
+      "loan": 8.1615
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 686.9648,
+      "capital": 275.5341,
+      "loan": 13.8387
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "2.16",
+      "capital": "17.79",
+      "loan": "82.01"
+     },
+     "pct2024_25": {
+      "revenue": "5.68",
+      "capital": "66.67",
+      "loan": "62.90"
+     },
+     "savingPage": 13
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 6.201,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 4.8515,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 1.3495,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "14.64",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "21.76",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 13
+    }
+   }
+  },
+  {
+   "no": 23,
+   "name": "Fire and Rescue Services (Home, Prohibition and Excise Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 507.0822,
+      "capital": 87.449,
+      "loan": 0.0001
+     },
+     "spent": {
+      "revenue": 492.1597,
+      "capital": 49.8396,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 14.9225,
+      "capital": 37.6094,
+      "loan": 0.0001
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "4.46",
+      "capital": "65.73",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "2.94",
+      "capital": "43.01",
+      "loan": "100.00"
+     },
+     "savingPage": 13
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.405,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.4048,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 0.0002,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "0.04",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "0.05",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 13
+    }
+   }
+  },
+  {
+   "no": 24,
+   "name": "Prisons and Correctional Services (Home, Prohibition and Excise Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 530.2384,
+      "capital": 9.1193,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 503.9076,
+      "capital": 8.9922,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 26.3308,
+      "capital": 0.1271,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "8.23",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "4.97",
+      "capital": "1.39",
+      "loan": ".."
+     },
+     "savingPage": 13
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.3852,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.305,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 0.0802,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "20.82",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 13
+    }
+   }
+  },
+  {
+   "no": 25,
+   "name": "Motor Vehicles Acts - Administration (Home, Prohibition and Excise Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 671.5021,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 670.4695,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 1.0326,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "4.08",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "0.15",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "savingPage": 13
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 13
+    }
+   }
+  },
+  {
+   "no": 26,
+   "name": "Housing and Urban Development Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 3606.5302,
+      "capital": 7.1358,
+      "loan": 12310.3904
+     },
+     "spent": {
+      "revenue": 2390.9707,
+      "capital": 3.0476,
+      "loan": 8831.4659
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 1215.5595,
+      "capital": 4.0882,
+      "loan": 3478.9245
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "13.58",
+      "capital": "0.00",
+      "loan": "29.28"
+     },
+     "pct2024_25": {
+      "revenue": "33.70",
+      "capital": "57.29",
+      "loan": "28.26"
+     },
+     "savingPage": 13
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 12,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 13
+    }
+   }
+  },
+  {
+   "no": 27,
+   "name": "Industries, Investment, Promotion and Commerce Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 1805.5179,
+      "capital": 538.8613,
+      "loan": 580.6002
+     },
+     "spent": {
+      "revenue": 1050.5248,
+      "capital": 235.6301,
+      "loan": 431.2257
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 754.9931,
+      "capital": 303.2312,
+      "loan": 149.3745
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "60.31",
+      "capital": "40.37",
+      "loan": "65.41"
+     },
+     "pct2024_25": {
+      "revenue": "41.82",
+      "capital": "56.27",
+      "loan": "25.73"
+     },
+     "savingPage": 15
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0002,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 0.0002,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "savingPage": 15
+    }
+   }
+  },
+  {
+   "no": 28,
+   "name": "Information and Publicity (Tamil Development and Information Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 253.1883,
+      "capital": 0.0052,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 226.6223,
+      "capital": 0.005,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 26.566,
+      "capital": 0.0002,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "9.35",
+      "capital": "8.42",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "10.49",
+      "capital": "3.85",
+      "loan": ".."
+     },
+     "savingPage": 15
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "1.01",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 15
+    }
+   }
+  },
+  {
+   "no": 29,
+   "name": "Tourism - Art and Culture (Tourism, Culture and Religious Endowments Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 236.3764,
+      "capital": 249.7731,
+      "loan": 2.0
+     },
+     "spent": {
+      "revenue": 202.4457,
+      "capital": 189.5368,
+      "loan": 1.5048
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 33.9307,
+      "capital": 60.2363,
+      "loan": 0.4952
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "6.32",
+      "capital": "17.91",
+      "loan": "0.08"
+     },
+     "pct2024_25": {
+      "revenue": "14.35",
+      "capital": "24.12",
+      "loan": "24.76"
+     },
+     "savingPage": 15
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0007,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 0.0007,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 15
+    }
+   }
+  },
+  {
+   "no": 30,
+   "name": "Stationery and Printing (Tamil Development and Information Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 187.0765,
+      "capital": 33.1117,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 180.0203,
+      "capital": 15.2888,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 7.0562,
+      "capital": 17.8229,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "3.70",
+      "capital": "20.89",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "3.77",
+      "capital": "53.83",
+      "loan": ".."
+     },
+     "savingPage": 15
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0906,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0231,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 0.0675,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "71.71",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "74.50",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 15
+    }
+   }
+  },
+  {
+   "no": 31,
+   "name": "Information Technology and Digital Services Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 167.4271,
+      "capital": 0.0,
+      "loan": 0.4
+     },
+     "spent": {
+      "revenue": 74.6647,
+      "capital": 0.0,
+      "loan": 0.25
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 92.7624,
+      "capital": 0.0,
+      "loan": 0.15
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "33.24",
+      "capital": "100.00",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "55.40",
+      "capital": "..",
+      "loan": "37.50"
+     },
+     "savingPage": 15
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 15
+    }
+   }
+  },
+  {
+   "no": 32,
+   "name": "Labour Welfare and Skill Development Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 1708.6072,
+      "capital": 102.0807,
+      "loan": 2.0
+     },
+     "spent": {
+      "revenue": 1619.6695,
+      "capital": 79.3837,
+      "loan": 0.5488
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 88.9377,
+      "capital": 22.697,
+      "loan": 1.4512
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "3.59",
+      "capital": "39.58",
+      "loan": "1.94"
+     },
+     "pct2024_25": {
+      "revenue": "5.21",
+      "capital": "22.23",
+      "loan": "72.56"
+     },
+     "savingPage": 15
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0005,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 0.0005,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "savingPage": 15
+    }
+   }
+  },
+  {
+   "no": 33,
+   "name": "Law Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 96.2912,
+      "capital": 0.0,
+      "loan": 2.3712
+     },
+     "spent": {
+      "revenue": 92.1962,
+      "capital": 0.0,
+      "loan": 2.3661
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 4.095,
+      "capital": 0.0,
+      "loan": 0.0051
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "3.35",
+      "capital": "..",
+      "loan": "0.01"
+     },
+     "pct2024_25": {
+      "revenue": "4.25",
+      "capital": "..",
+      "loan": "0.22"
+     },
+     "savingPage": 15
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 15
+    }
+   }
+  },
+  {
+   "no": 34,
+   "name": "Municipal Administration and Water Supply Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 14600.4369,
+      "capital": 11541.7839,
+      "loan": 1259.0006
+     },
+     "spent": {
+      "revenue": 12903.8609,
+      "capital": 11190.4834,
+      "loan": 588.4148
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 1696.576,
+      "capital": 351.3005,
+      "loan": 670.5858
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "9.36",
+      "capital": "12.02",
+      "loan": "6.04"
+     },
+     "pct2024_25": {
+      "revenue": "11.62",
+      "capital": "3.04",
+      "loan": "53.26"
+     },
+     "savingPage": 15
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0003,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 0.0003,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 15
+    }
+   }
+  },
+  {
+   "no": 35,
+   "name": "Human Resources Management Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 177.7053,
+      "capital": 2.8529,
+      "loan": 4.3029
+     },
+     "spent": {
+      "revenue": 168.4051,
+      "capital": 2.7766,
+      "loan": 3.8365
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 9.3002,
+      "capital": 0.0763,
+      "loan": 0.4664
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "4.07",
+      "capital": "42.43",
+      "loan": "7.55"
+     },
+     "pct2024_25": {
+      "revenue": "5.23",
+      "capital": "2.67",
+      "loan": "10.84"
+     },
+     "savingPage": 15
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 157.7979,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 153.1403,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 14,
+     "saving": {
+      "revenue": 4.6576,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "22.06",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "2.95",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 15
+    }
+   }
+  },
+  {
+   "no": 36,
+   "name": "Planning, Development and Special Initiatives Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 336.3028,
+      "capital": 96.125,
+      "loan": 1.0
+     },
+     "spent": {
+      "revenue": 279.3506,
+      "capital": 75.65,
+      "loan": 0.535
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 56.9522,
+      "capital": 20.475,
+      "loan": 0.465
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "61.88",
+      "capital": "0.48",
+      "loan": "43.07"
+     },
+     "pct2024_25": {
+      "revenue": "16.93",
+      "capital": "21.30",
+      "loan": "46.50"
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0008,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 0.0008,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "0.33",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 37,
+   "name": "Prohibition and Excise (Home, Prohibition and Excise Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 212.203,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 209.7171,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 2.4859,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "5.80",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "1.17",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0002,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 0.0002,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 38,
+   "name": "Public Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 1444.1086,
+      "capital": 111.3006,
+      "loan": 14.0
+     },
+     "spent": {
+      "revenue": 1266.6547,
+      "capital": 34.5887,
+      "loan": 12.8117
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 177.4539,
+      "capital": 76.7119,
+      "loan": 1.1883
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "12.89",
+      "capital": "36.75",
+      "loan": "27.58"
+     },
+     "pct2024_25": {
+      "revenue": "12.29",
+      "capital": "68.92",
+      "loan": "8.49"
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 5.6385,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 4.4646,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 1.1739,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "20.82",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 39,
+   "name": "Buildings (Public Works Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 479.1811,
+      "capital": 1388.1812,
+      "loan": 0.5
+     },
+     "spent": {
+      "revenue": 453.8433,
+      "capital": 1340.6111,
+      "loan": 0.4323
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 25.3378,
+      "capital": 47.5701,
+      "loan": 0.0677
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "7.39",
+      "capital": "7.87",
+      "loan": "45.86"
+     },
+     "pct2024_25": {
+      "revenue": "5.29",
+      "capital": "3.43",
+      "loan": "13.54"
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.1358,
+      "capital": 0.6473,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.1357,
+      "capital": 0.6471,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0002,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "0.12",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "0.07",
+      "capital": "0.03",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 40,
+   "name": "Water Resources Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 4474.9886,
+      "capital": 4052.7856,
+      "loan": 0.4627
+     },
+     "spent": {
+      "revenue": 4236.3432,
+      "capital": 3191.1927,
+      "loan": 0.4627
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 238.6454,
+      "capital": 861.5929,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "3.86",
+      "capital": "27.66",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "5.33",
+      "capital": "21.26",
+      "loan": ".."
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.1586,
+      "capital": 26.7556,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.1374,
+      "capital": 18.5985,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 0.0212,
+      "capital": 8.1571,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "9.76",
+      "capital": "0.77",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "13.37",
+      "capital": "30.49",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 41,
+   "name": "Revenue and Disaster Management Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 8540.2361,
+      "capital": 0.0071,
+      "loan": 1.217
+     },
+     "spent": {
+      "revenue": 8198.4838,
+      "capital": 0.0,
+      "loan": 1.217
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 341.7523,
+      "capital": 0.0071,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "7.63",
+      "capital": "100.00",
+      "loan": "6.00"
+     },
+     "pct2024_25": {
+      "revenue": "4.00",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.4669,
+      "capital": 3.6341,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.2186,
+      "capital": 3.634,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 0.2483,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "76.41",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "53.18",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 42,
+   "name": "Rural Development and Panchayat Raj Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 24371.5369,
+      "capital": 5223.0507,
+      "loan": 1.645
+     },
+     "spent": {
+      "revenue": 20056.1208,
+      "capital": 3455.1526,
+      "loan": 1.145
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 4315.4161,
+      "capital": 1767.8981,
+      "loan": 0.5
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "8.65",
+      "capital": "14.93",
+      "loan": "29.31"
+     },
+     "pct2024_25": {
+      "revenue": "17.71",
+      "capital": "33.85",
+      "loan": "30.40"
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0004,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 0.0004,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 43,
+   "name": "School Education Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 44296.2531,
+      "capital": 1475.0992,
+      "loan": 1.0
+     },
+     "spent": {
+      "revenue": 37756.7001,
+      "capital": 1002.4666,
+      "loan": 0.6309
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 6539.553,
+      "capital": 472.6326,
+      "loan": 0.3691
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "4.76",
+      "capital": "41.18",
+      "loan": "141.83"
+     },
+     "pct2024_25": {
+      "revenue": "14.76",
+      "capital": "32.04",
+      "loan": "36.91"
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0042,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.003,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 0.0012,
+      "capital": 0.0001,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "28.57",
+      "capital": "100.00",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 44,
+   "name": "Micro, Small and Medium Enterprises Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 1527.5963,
+      "capital": 0.7003,
+      "loan": 40.6
+     },
+     "spent": {
+      "revenue": 1370.1129,
+      "capital": 0.0,
+      "loan": 4.1185
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 157.4834,
+      "capital": 0.7003,
+      "loan": 36.4815
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "10.38",
+      "capital": "50.00",
+      "loan": "53.76"
+     },
+     "pct2024_25": {
+      "revenue": "10.31",
+      "capital": "100.00",
+      "loan": "89.86"
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 45,
+   "name": "Social Welfare and Women Empowerment Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 7762.4637,
+      "capital": 187.7936,
+      "loan": 0.9
+     },
+     "spent": {
+      "revenue": 7303.9429,
+      "capital": 172.8512,
+      "loan": 0.25
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 458.5208,
+      "capital": 14.9424,
+      "loan": 0.65
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "12.19",
+      "capital": "49.22",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "5.91",
+      "capital": "7.96",
+      "loan": "72.22"
+     },
+     "savingPage": 17
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 16,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 17
+    }
+   }
+  },
+  {
+   "no": 46,
+   "name": "Tamil Development(Tamil Development and Information Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 145.8295,
+      "capital": 0.0,
+      "loan": 0.5
+     },
+     "spent": {
+      "revenue": 134.124,
+      "capital": 0.0,
+      "loan": 0.4992
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 11.7055,
+      "capital": 0.0,
+      "loan": 0.0008
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "8.75",
+      "capital": "..",
+      "loan": "25.16"
+     },
+     "pct2024_25": {
+      "revenue": "8.03",
+      "capital": "..",
+      "loan": "0.16"
+     },
+     "savingPage": 19
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0003,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 0.0003,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    }
+   }
+  },
+  {
+   "no": 47,
+   "name": "Hindu Religious and Charitable Endowments (Tourism, Culture and Religious Endowments Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 666.7505,
+      "capital": 109.8405,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 606.4881,
+      "capital": 98.5491,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 60.2624,
+      "capital": 11.2914,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "5.40",
+      "capital": "0.00",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "9.04",
+      "capital": "10.28",
+      "loan": ".."
+     },
+     "savingPage": 19
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 13.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 13.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    }
+   }
+  },
+  {
+   "no": 48,
+   "name": "Transport Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 7386.0951,
+      "capital": 2092.0637,
+      "loan": 1434.696
+     },
+     "spent": {
+      "revenue": 7233.7571,
+      "capital": 2035.4802,
+      "loan": 1360.8368
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 152.338,
+      "capital": 56.5835,
+      "loan": 73.8592
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "0.12",
+      "capital": "25.70",
+      "loan": "41.15"
+     },
+     "pct2024_25": {
+      "revenue": "2.06",
+      "capital": "2.70",
+      "loan": "5.15"
+     },
+     "savingPage": 19
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    }
+   }
+  },
+  {
+   "no": 49,
+   "name": "Youth Welfare and Sports Development Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 473.9266,
+      "capital": 0.8,
+      "loan": 0.6511
+     },
+     "spent": {
+      "revenue": 317.8906,
+      "capital": 0.1427,
+      "loan": 0.6511
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 156.036,
+      "capital": 0.6573,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "18.93",
+      "capital": "37.23",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "32.92",
+      "capital": "82.16",
+      "loan": ".."
+     },
+     "savingPage": 19
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    }
+   }
+  },
+  {
+   "no": 50,
+   "name": "Pension and Other Retirement Benefits",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 42468.985,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 40604.0077,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 1864.9773,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "8.61",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "4.39",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 67.1554,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 60.2998,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 6.8556,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "3.15",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "10.21",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    }
+   }
+  },
+  {
+   "no": 51,
+   "name": "Relief on account of Natural Calamities",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 4023.3754,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 3747.0374,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 276.338,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "13.02",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "6.87",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0403,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 0.0403,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "0.21",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    }
+   }
+  },
+  {
+   "no": 52,
+   "name": "Department for the Welfare of Differently Abled Persons",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 1372.1639,
+      "capital": 17.0033,
+      "loan": 0.0001
+     },
+     "spent": {
+      "revenue": 1070.626,
+      "capital": 1.5082,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 301.5379,
+      "capital": 15.4951,
+      "loan": 0.0001
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "13.79",
+      "capital": "86.29",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "21.98",
+      "capital": "91.13",
+      "loan": "100.00"
+     },
+     "savingPage": 19
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 0.0001,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    }
+   }
+  },
+  {
+   "no": 53,
+   "name": "Department of Special Programme Implementation",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 14372.5194,
+      "capital": 0.0,
+      "loan": 0.215
+     },
+     "spent": {
+      "revenue": 14175.1225,
+      "capital": 0.0,
+      "loan": 0.2149
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 197.3969,
+      "capital": 0.0,
+      "loan": 0.0001
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "2.84",
+      "capital": "..",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "1.37",
+      "capital": "..",
+      "loan": "0.05"
+     },
+     "savingPage": 19
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    }
+   }
+  },
+  {
+   "no": 54,
+   "name": "FORESTS (Environment, Climate Change and Forests Department)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 812.4152,
+      "capital": 456.7747,
+      "loan": 0.0001
+     },
+     "spent": {
+      "revenue": 687.1654,
+      "capital": 350.3051,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 125.2498,
+      "capital": 106.4696,
+      "loan": 0.0001
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "12.84",
+      "capital": "41.26",
+      "loan": "100.00"
+     },
+     "pct2024_25": {
+      "revenue": "15.42",
+      "capital": "23.31",
+      "loan": "100.00"
+     },
+     "savingPage": 19
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0494,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0492,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 18,
+     "saving": {
+      "revenue": 0.0002,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "13.69",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "0.40",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 19
+    }
+   }
+  },
+  {
+   "no": 55,
+   "name": "Natural Resources Department",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 246.7576,
+      "capital": 12.2494,
+      "loan": 0.25
+     },
+     "spent": {
+      "revenue": 242.4121,
+      "capital": 10.7522,
+      "loan": 0.25
+     },
+     "page": 20,
+     "saving": {
+      "revenue": 4.3455,
+      "capital": 1.4972,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "1.76",
+      "capital": "12.22",
+      "loan": ".."
+     },
+     "savingPage": 21
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0631,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 20,
+     "saving": {
+      "revenue": 0.0631,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "100.00",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 21
+    }
+   }
+  }
+ ],
+ "appropriations": [
+  {
+   "no": "D1",
+   "name": "Debt charges (interest)",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 20,
+     "saving": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 21
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 63635.2236,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 60170.8619,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 20,
+     "saving": {
+      "revenue": 3464.3617,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "5.94",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "5.44",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 21
+    }
+   }
+  },
+  {
+   "no": "D2",
+   "name": "Public debt repayment",
+   "lines": {
+    "voted": {
+     "kind": "voted",
+     "grantAmt": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "page": 20,
+     "saving": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "pct2024_25": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": ".."
+     },
+     "savingPage": 21
+    },
+    "charged": {
+     "kind": "charged",
+     "grantAmt": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 41178.2576
+     },
+     "spent": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 40684.4043
+     },
+     "page": 20,
+     "saving": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 493.8533
+     },
+     "excess": {
+      "revenue": 0.0,
+      "capital": 0.0,
+      "loan": 0.0
+     },
+     "pct2023_24": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": "0.60"
+     },
+     "pct2024_25": {
+      "revenue": "..",
+      "capital": "..",
+      "loan": "1.20"
+     },
+     "savingPage": 21
+    }
+   }
+  }
+ ],
+ "totals": {
+  "Total Voted": {
+   "grantAmt": {
+    "revenue": 304245.2457,
+    "capital": 54500.0323,
+    "loan": 17391.9117
+   },
+   "spent": {
+    "revenue": 276439.2126,
+    "capital": 47122.9257,
+    "loan": 12254.8574
+   },
+   "page": 20,
+   "saving": {
+    "revenue": 27806.0331,
+    "capital": 7377.1066,
+    "loan": 5137.0543
+   },
+   "excess": {
+    "revenue": 0.0,
+    "capital": 0.0,
+    "loan": 0.0
+   }
+  },
+  "Total Charged": {
+   "grantAmt": {
+    "revenue": 64365.1707,
+    "capital": 140.6917,
+    "loan": 41178.2576
+   },
+   "spent": {
+    "revenue": 60855.232,
+    "capital": 132.5331,
+    "loan": 40684.4043
+   },
+   "page": 20,
+   "saving": {
+    "revenue": 3509.9387,
+    "capital": 8.1586,
+    "loan": 493.8533
+   },
+   "excess": {
+    "revenue": 0.0,
+    "capital": 0.0,
+    "loan": 0.0
+   }
+  },
+  "Grand Total": {
+   "grantAmt": {
+    "revenue": 368610.4164,
+    "capital": 54640.724,
+    "loan": 58570.1693
+   },
+   "spent": {
+    "revenue": 337294.4446,
+    "capital": 47255.4588,
+    "loan": 52939.2617
+   },
+   "page": 20,
+   "saving": {
+    "revenue": 31315.9718,
+    "capital": 7385.2652,
+    "loan": 5630.9076
+   },
+   "excess": {
+    "revenue": 0.0,
+    "capital": 0.0,
+    "loan": 0.0
+   }
+  }
+ },
+ "stated": {
+  "surrenderAboveSaving": {
+   "page": 22,
+   "cagWords": "the amount surrendered during the year was in excess of the ultimate saving / excess, resulting in the assessment of the requirement not having been made properly",
+   "grants": [
+    {
+     "grant": 5,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 7,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 8,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 14,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 19,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 31,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 33,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 39,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 47,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 9,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 16,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 19,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 30,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 32,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 39,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 45,
+     "part": "capital",
+     "kind": "voted"
+    }
+   ]
+  },
+  "withoutAuthority": {
+   "page": 23,
+   "unit": "Rs lakh",
+   "items": {
+    "unauthorised": [
+     {
+      "grant": 42,
+      "head": "2505.01.702 JP",
+      "lakh": 6.57
+     },
+     {
+      "grant": 51,
+      "head": "2245.02.112 AC",
+      "lakh": 1.34
+     },
+     {
+      "grant": 56,
+      "head": "2049.03.107 AB (C)",
+      "lakh": 0.0
+     }
+    ],
+    "newService": [
+     {
+      "grant": 21,
+      "head": "3054.80.001 AR",
+      "lakh": 12.24,
+      "provisionLakh": 12.25
+     },
+     {
+      "grant": 43,
+      "head": "2202.02.109 KX",
+      "lakh": 7.28,
+      "provisionLakh": 7.28
+     }
+    ]
+   },
+   "printedTotal": {
+    "unauthorised": 7.91,
+    "newService": 19.52
+   },
+   "cagWords": {
+    "unauthorised": "expenditure was incurred without provision / reappropriation or after withdrawal of provision through reappropriation, which led to unauthorised expenditure",
+    "newService": "Failure to observe the prescribed procedure had led to incurring of the expenditure on the schemes without the authority of the Legislature."
+   }
+  },
+  "persistentSaving": {
+   "page": 27,
+   "cagWords": "Persistent saving occurred for more than 5 years under the following Grants/Appropriations",
+   "grants": [
+    {
+     "grant": 2,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 6,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 11,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 26,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 27,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 28,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 29,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 31,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 38,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 46,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 47,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 49,
+     "part": "revenue",
+     "kind": "voted"
+    },
+    {
+     "grant": 1,
+     "part": "revenue",
+     "kind": "charged"
+    },
+    {
+     "grant": 38,
+     "part": "revenue",
+     "kind": "charged"
+    },
+    {
+     "grant": 6,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 16,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 20,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 22,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 29,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 30,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 32,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 40,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 42,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 43,
+     "part": "capital",
+     "kind": "voted"
+    },
+    {
+     "grant": 14,
+     "part": "loan",
+     "kind": "voted"
+    },
+    {
+     "grant": 16,
+     "part": "loan",
+     "kind": "voted"
+    },
+    {
+     "grant": 22,
+     "part": "loan",
+     "kind": "voted"
+    }
+   ]
+  },
+  "toFinanceAccounts": {
+   "page": 28,
+   "gross": {
+    "voted": {
+     "revenue": 276439.2126,
+     "capital": 47122.9257,
+     "loan": 12254.8574
+    },
+    "charged": {
+     "revenue": 60855.232,
+     "capital": 132.5331,
+     "loan": 40684.4043
+    }
+   },
+   "recoveries": {
+    "voted": {
+     "revenue": 8617.6509,
+     "capital": 147.5046,
+     "loan": 0.0
+    },
+    "charged": {
+     "revenue": 7.3909,
+     "capital": 0.0,
+     "loan": 0.0
+    }
+   },
+   "net": {
+    "voted": {
+     "revenue": 267821.5617,
+     "capital": 46975.4211,
+     "loan": 12254.8574
+    },
+    "charged": {
+     "revenue": 60847.8411,
+     "capital": 132.5331,
+     "loan": 40684.4043
+    }
+   }
+  }
+ }
+}

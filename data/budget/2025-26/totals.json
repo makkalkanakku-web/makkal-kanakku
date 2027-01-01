@@ -1,0 +1,56 @@
+{
+ "fy": "2025-26",
+ "unit": "Rs crore",
+ "columns": {
+  "accounts_2023_24": "Accounts 2023-24",
+  "be_2024_25": "Budget estimate 2024-25",
+  "re_2024_25": "Revised estimate 2024-25",
+  "be_2025_26": "Budget estimate 2025-26"
+ },
+ "note": "Budget estimates are plans, revised estimates are mid-year updates, accounts are what was actually recorded. This is the budget presented in March 2025; it is not the latest year.",
+ "source": "tn-budget-2025-26-pub62-memorandum-1",
+ "totals": {
+  "unionTaxes": {
+   "page": 33,
+   "accounts_2023_24": 46072.275,
+   "be_2024_25": 49754.95,
+   "re_2024_25": 52491.8799,
+   "be_2025_26": 58021.5
+  },
+  "stateTaxes": {
+   "page": 33,
+   "accounts_2023_24": 167278.3909,
+   "be_2024_25": 195172.9945,
+   "re_2024_25": 192752.4291,
+   "be_2025_26": 220894.5705
+  },
+  "nonTax": {
+   "page": 33,
+   "accounts_2023_24": 25903.8359,
+   "be_2024_25": 30727.8193,
+   "re_2024_25": 28123.6939,
+   "be_2025_26": 28818.5797
+  },
+  "grants": {
+   "page": 33,
+   "accounts_2023_24": 25342.1571,
+   "be_2024_25": 23354.2201,
+   "re_2024_25": 20538.4027,
+   "be_2025_26": 23834.1057
+  },
+  "revenueReceipts": {
+   "page": 33,
+   "accounts_2023_24": 264596.6589,
+   "be_2024_25": 299009.9839,
+   "re_2024_25": 293906.4056,
+   "be_2025_26": 331568.7559
+  },
+  "revenueExpenditure": {
+   "page": 33,
+   "accounts_2023_24": 309717.768,
+   "be_2024_25": 348288.7174,
+   "re_2024_25": 340373.9067,
+   "be_2025_26": 373203.6943
+  }
+ }
+}

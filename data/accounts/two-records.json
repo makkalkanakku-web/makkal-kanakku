@@ -1,0 +1,370 @@
+{
+ "note": "Two public records on the same subject, side by side. A pair that agrees is shown as well as a pair that does not. A difference is a question, never a finding.",
+ "checkedOn": "2026-12-27",
+ "sources": {
+  "register": {
+   "title": "Water Quality Management Information System, 2026-27",
+   "publisher": "Jal Jeevan Mission, Ministry of Jal Shakti, Government of India",
+   "url": "https://ejalshakti.gov.in/wqmis",
+   "asOn": "2026-12-26",
+   "note": "A live page. The row for Tamil Nadu was read on 27 December 2026; the figures change as new samples are entered."
+  },
+  "survey": {
+   "title": "Functionality Assessment of Household Tap Connections, State Report 2024, Tamil Nadu",
+   "publisher": "Jal Jeevan Mission, Ministry of Jal Shakti, Government of India",
+   "url": "https://jaljeevanmission.gov.in/sites/default/files/2025-12/FHTC_Tamil%20Nadu_State%20Report.pdf",
+   "sha256": "46b092dc76d814522af8ebc5f131bd8c087b260ab7481993cc309e6f5f233bcd",
+   "note": "Survey of August to October 2024. Page numbers are PDF pages."
+  },
+  "madurai2022": {
+   "title": "Functionality Assessment of Household Tap Connections, District Report: Madurai, 2022",
+   "publisher": "Jal Jeevan Mission, Ministry of Jal Shakti, Government of India",
+   "url": "https://jaljeevanmission.gov.in/sites/default/files/2022-12/FHTC_Madurai.pdf",
+   "sha256": "2c0abbe9f278cdc8f29d5ea63906964370054f7fd5917440f02d879531c8f511",
+   "note": "Survey of March to April 2022. Page numbers are PDF pages."
+  },
+  "gasNews": {
+   "title": "Report on the free gas and bus announcements",
+   "publisher": "India Blooms",
+   "url": "https://www.indiablooms.com/news/vijays-big-freebie-push-3-lpg-cylinders-expanded-free-bus-travel-for-women/details",
+   "date": "2026-08-25",
+   "note": "A news report, not a government order."
+  },
+  "morth": {
+   "title": "Road Accidents in India 2025",
+   "publisher": "Ministry of Road Transport and Highways, Government of India",
+   "url": "https://morth.gov.in/backend/documents/uploaded/Road%20Accidents%20in%20India%202025.pdf",
+   "sha256": "39d30468012632ab3b8b6210636b208b69ddf118011673b84b0d4a2393ac19a4",
+   "note": "Page numbers are PDF pages."
+  },
+  "ncrb": {
+   "title": "Accidental Deaths and Suicides in India 2024, chapter 1A",
+   "publisher": "National Crime Records Bureau, Government of India",
+   "url": "https://www.ncrb.mha.gov.in/uploads/files/7ADSI-2024Chapter-1ATraffic.pdf",
+   "sha256": "132764aa01a89c8a22bd23be005e5fa16d0b7a41004b5203747577ce70009fe7",
+   "note": "Page numbers are PDF pages."
+  }
+ },
+ "water": {
+  "register": {
+   "tested": 663918,
+   "contaminated": 78,
+   "actionTaken": 78
+  },
+  "survey": {
+   "passed": 83.7,
+   "page": 6,
+   "methodPage": 27,
+   "homesPage": 24,
+   "districts": [
+    {
+     "id": "ariyalur",
+     "printed": "Ariyalur",
+     "passed": 95.1,
+     "page": 27,
+     "homes": 468
+    },
+    {
+     "id": "chengalpattu",
+     "printed": "Chengalpattu",
+     "passed": 42.3,
+     "page": 27,
+     "homes": 480
+    },
+    {
+     "id": "coimbatore",
+     "printed": "Coimbatore",
+     "passed": 96.9,
+     "page": 27,
+     "homes": 480
+    },
+    {
+     "id": "cuddalore",
+     "printed": "Cuddalore",
+     "passed": 94.7,
+     "page": 27,
+     "homes": 480
+    },
+    {
+     "id": "dharmapuri",
+     "printed": "Dharmapuri",
+     "passed": 100.0,
+     "page": 27,
+     "homes": 48
+    },
+    {
+     "id": "dindigul",
+     "printed": "Dindigul",
+     "passed": 80.9,
+     "page": 27,
+     "homes": 276
+    },
+    {
+     "id": "erode",
+     "printed": "Erode",
+     "passed": 83.6,
+     "page": 27,
+     "homes": 480
+    },
+    {
+     "id": "kallakurichi",
+     "printed": "Kallakurichi",
+     "passed": 84.0,
+     "page": 27,
+     "homes": 276
+    },
+    {
+     "id": "kancheepuram",
+     "printed": "Kanchipuram",
+     "passed": 89.6,
+     "page": 27,
+     "homes": 480
+    },
+    {
+     "id": "kanniyakumari",
+     "printed": "Kanniyakumari",
+     "passed": 79.9,
+     "page": 27,
+     "homes": 480
+    },
+    {
+     "id": "karur",
+     "printed": "Karur",
+     "passed": 98.7,
+     "page": 27,
+     "homes": 276
+    },
+    {
+     "id": "krishnagiri",
+     "printed": "Krishnagiri",
+     "passed": 98.9,
+     "page": 27,
+     "homes": 276
+    },
+    {
+     "id": "madurai",
+     "printed": "Madurai",
+     "passed": 0.0,
+     "page": 27,
+     "homes": 288
+    },
+    {
+     "id": "mayiladuthurai",
+     "printed": "Mayiladuthurai",
+     "passed": 100.0,
+     "page": 27,
+     "homes": 288
+    },
+    {
+     "id": "nagapattinam",
+     "printed": "Nagapattinam",
+     "passed": 91.6,
+     "page": 28,
+     "homes": 264
+    },
+    {
+     "id": "namakkal",
+     "printed": "Namakkal",
+     "passed": 90.1,
+     "page": 28,
+     "homes": 480
+    },
+    {
+     "id": "nilgiris",
+     "printed": "Nilgiris",
+     "passed": 83.8,
+     "page": 28,
+     "homes": 288
+    },
+    {
+     "id": "perambalur",
+     "printed": "Perambalur",
+     "passed": 69.7,
+     "page": 28,
+     "homes": 276
+    },
+    {
+     "id": "pudukkottai",
+     "printed": "Pudukkottai",
+     "passed": 99.1,
+     "page": 28,
+     "homes": 264
+    },
+    {
+     "id": "ramanathapuram",
+     "printed": "Ramanathapuram",
+     "passed": 0.0,
+     "page": 28,
+     "homes": 48
+    },
+    {
+     "id": "ranipet",
+     "printed": "Ranipet",
+     "passed": 81.1,
+     "page": 28,
+     "homes": 480
+    },
+    {
+     "id": "salem",
+     "printed": "Salem",
+     "passed": 96.3,
+     "page": 28,
+     "homes": 420
+    },
+    {
+     "id": "sivaganga",
+     "printed": "Sivaganga",
+     "passed": 100.0,
+     "page": 28,
+     "homes": 276
+    },
+    {
+     "id": "tenkasi",
+     "printed": "Tenkasi",
+     "passed": 65.9,
+     "page": 28,
+     "homes": 276
+    },
+    {
+     "id": "thanjavur",
+     "printed": "Thanjavur",
+     "passed": 65.2,
+     "page": 28,
+     "homes": 468
+    },
+    {
+     "id": "theni",
+     "printed": "Theni",
+     "passed": 97.1,
+     "page": 28,
+     "homes": 384
+    },
+    {
+     "id": "thoothukudi",
+     "printed": "Thoothukudi",
+     "passed": 98.0,
+     "page": 28,
+     "homes": 300
+    },
+    {
+     "id": "tiruchirappalli",
+     "printed": "Tiruchirappalli",
+     "passed": 95.1,
+     "page": 28,
+     "homes": 480
+    },
+    {
+     "id": "tirunelveli",
+     "printed": "Tirunelveli",
+     "passed": 96.3,
+     "page": 28,
+     "homes": 288
+    },
+    {
+     "id": "tirupathur",
+     "printed": "Tirupathur",
+     "passed": 95.6,
+     "page": 28,
+     "homes": 264
+    },
+    {
+     "id": "tiruppur",
+     "printed": "Tiruppur",
+     "passed": 93.0,
+     "page": 28,
+     "homes": 276
+    },
+    {
+     "id": "tiruvallur",
+     "printed": "Tiruvallur",
+     "passed": 53.9,
+     "page": 28,
+     "homes": 480
+    },
+    {
+     "id": "tiruvannamalai",
+     "printed": "Tiruvannamalai",
+     "passed": 92.8,
+     "page": 28,
+     "homes": 468
+    },
+    {
+     "id": "tiruvarur",
+     "printed": "Tiruvarur",
+     "passed": 82.6,
+     "page": 28,
+     "homes": 288
+    },
+    {
+     "id": "vellore",
+     "printed": "Vellore",
+     "passed": 97.2,
+     "page": 28,
+     "homes": 480
+    },
+    {
+     "id": "viluppuram",
+     "printed": "Villupuram",
+     "passed": 100.0,
+     "page": 28,
+     "homes": 288
+    },
+    {
+     "id": "virudhunagar",
+     "printed": "Virudhunagar",
+     "passed": 93.9,
+     "page": 28,
+     "homes": 384
+    }
+   ],
+   "changesPage": 3,
+   "boardPage": 22
+  },
+  "madurai2022": {
+   "passed": 99,
+   "homes": 387,
+   "page": 16,
+   "testsPage": 17,
+   "bacteriaTested": false
+  }
+ },
+ "gas": {
+  "promised": 6,
+  "announced": 3,
+  "announcedOn": "2026-08-24",
+  "familiesCrore": 1.3,
+  "yearCostCrore": 4000,
+  "incomeLakh": 2.5
+ },
+ "roads": {
+  "morthPage": 116,
+  "byYear": {
+   "2021": 15384,
+   "2022": 17884,
+   "2023": 18347,
+   "2024": 18449,
+   "2025": 18503
+  },
+  "ncrb": {
+   "year": 2024,
+   "road": 18449,
+   "roadPage": 9,
+   "allTraffic": 20390,
+   "allTrafficPage": 1
+  },
+  "plan": {
+   "speechPage": 72,
+   "roadsMissionPage": 59,
+   "safetyFundCrore": 130
+  },
+  "ordered": {
+   "works": 494,
+   "crore": 209.16,
+   "orderDate": "2026-11-16",
+   "department": "Highways and Minor Ports",
+   "newsDate": "2026-11-19",
+   "url": "https://www.dtnext.in/news/tamilnadu/tn-sanctions-rs-6513-crore-for-2221-road-works-across-4126-km",
+   "note": "A news report of the government order. We have not read the order itself."
+  }
+ }
+}

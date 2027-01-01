@@ -1,0 +1,102 @@
+{
+ "note": "Revised Budget Estimates 2026-27 as printed in the budget speech of 5 August 2026, Rs crore. Page numbers are PDF pages of the copy named in this-government.json. A plan, not accounts.",
+ "pages": {
+  "table": 108,
+  "debt": [
+   94,
+   105
+  ],
+  "borrowing": [
+   104,
+   105
+  ],
+  "whitePaper": 6
+ },
+ "ownTax": 226740,
+ "ownNonTax": 27835,
+ "unionShare": 62531,
+ "unionGrants": 32922,
+ "revenueReceipts": 350027,
+ "otherCapitalReceipts": 17,
+ "loansTaken": 173445,
+ "loansRepaid": 51971,
+ "revenueDeficit": 55775,
+ "capitalOutlay": 56985,
+ "netLending": 9075,
+ "spending": {
+  "subsidies": 174494,
+  "salaries": 91032,
+  "interest": 78683,
+  "building": 56985,
+  "repay": 51971,
+  "pensions": 41846,
+  "running": 19698,
+  "lending": 9075,
+  "other": 50
+ },
+ "liabilityMarch2027": 1098768,
+ "departments": [
+  [
+   "School Education",
+   44527,
+   14
+  ],
+  [
+   "Rural Development and Panchayat Raj",
+   39609,
+   69
+  ],
+  [
+   "Municipal Administration and Water Supply",
+   29863,
+   58
+  ],
+  [
+   "Health and Family Welfare",
+   23357,
+   34
+  ],
+  [
+   "Highways and Minor Ports",
+   21524,
+   59
+  ],
+  [
+   "Home, Prohibition and Excise",
+   17290,
+   72
+  ],
+  [
+   "Special Programme Implementation",
+   17150,
+   20
+  ],
+  [
+   "Energy",
+   15828,
+   52
+  ]
+ ],
+ "soFar": {
+  "to": "2026-11-30",
+  "revenueReceipts": 196285,
+  "spent": 245936,
+  "source": "finance.json: Accounts at a Glance, November 2026, unaudited"
+ },
+ "later": {
+  "page": 108,
+  "revenueDeficit": {
+   "2027-28": 53933,
+   "2028-29": 51058
+  },
+  "liabilityShare": {
+   "2026-27": 27.01,
+   "2027-28": 26.57,
+   "2028-29": 26.1
+  },
+  "netDebt": {
+   "2027-28": 133206,
+   "2028-29": 147770
+  }
+ }
+}

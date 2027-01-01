@@ -1,0 +1,11 @@
+name: A figure is wrong or missing
+description: Anyone can send this. No expert knowledge is needed.
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. **Do not write anyone's name, phone, address or complaint.** For a complaint, use the government helpline."
+  - {type: input, id: page, attributes: {label: "Which page?", description: "Paste the link."}, validations: {required: true}}
+  - {type: textarea, id: change, attributes: {label: "What does it say now, and what should it say?"}, validations: {required: true}}
+  - {type: input, id: source, attributes: {label: "Link to the official paper", description: "No paper? Write \"not found\". We will look, and change nothing until we find one."}, validations: {required: true}}
+  - {type: input, id: where, attributes: {label: "Page or table in it, and its date"}, validations: {required: true}}

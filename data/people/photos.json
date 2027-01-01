@@ -1,0 +1,122 @@
+{
+ "note": "Only photographs with a named reusable licence and a believable origin. Photographs whose file or description points to another owner, and party portraits uploaded as own work, are left out.",
+ "photos": [
+  {
+   "constituencyNo": 12,
+   "name": "C. Joseph Vijay",
+   "file": "ac-12.webp",
+   "sha256": "c644d538ac5995de63ee04696d25674e45743112d4b9fe17edf6b15c7d8898ca",
+   "author": "Prime Minister's Office",
+   "taken": "27 May 2026",
+   "license": "GODL-India",
+   "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "page": "https://commons.wikimedia.org/wiki/File:JosephVijay.jpg",
+   "change": "Resized",
+   "checked": "2026-12-25"
+  },
+  {
+   "constituencyNo": 170,
+   "name": "Chezhiaan Govi",
+   "file": "ac-170.webp",
+   "sha256": "ba6f0375e7105bdc1bfc9bc521c1b24ef8962136bc1c6471a99720a3f2dbdc73",
+   "author": "Chathirathan (சத்திரத்தான்)",
+   "taken": "13 April 2025",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Govichelian.jpg",
+   "change": "Cropped and resized",
+   "checked": "2026-12-25"
+  },
+  {
+   "constituencyNo": 171,
+   "name": "R. Vinoth",
+   "file": "ac-171.webp",
+   "sha256": "8c6ed3c60e4496f42457b1371c653ca462299f7929ef7c085cae3a15136a6f7f",
+   "author": "Chathirathan (சத்திரத்தான்)",
+   "taken": "17 November 2026",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:R_Vinoth.jpg",
+   "change": "Cropped and resized",
+   "checked": "2026-12-25"
+  },
+  {
+   "constituencyNo": 173,
+   "name": "Durai Chandrasekaran",
+   "file": "ac-173.webp",
+   "sha256": "ff61776c530ff68d5d91a3cb6ab755ac466bc5c59e7a1655bb803673effe92e0",
+   "author": "Chathirathan (சத்திரத்தான்)",
+   "taken": "before 3 April 2023",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Durai_Chandrasekaran.jpg",
+   "change": "Cropped and resized",
+   "checked": "2026-12-25"
+  },
+  {
+   "constituencyNo": 174,
+   "name": "R. Vijaysaravanan",
+   "file": "ac-174.webp",
+   "sha256": "ef6378a8794c1200748097df95a2c30283856d7f45516c60a8e74a66546a1c12",
+   "author": "Chathirathan (சத்திரத்தான்)",
+   "taken": "before 9 June 2026",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vijay_Saravanan.jpg",
+   "change": "Cropped and resized",
+   "checked": "2026-12-25"
+  },
+  {
+   "constituencyNo": 181,
+   "name": "S. Regupathy",
+   "file": "ac-181.webp",
+   "sha256": "b5ce1745de2bf3d6bfcab5662f13dc5a26f4dce591089aaf2e3c97e32e1851a1",
+   "author": "Government of India",
+   "taken": "26 May 2004",
+   "license": "GODL-India",
+   "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "page": "https://commons.wikimedia.org/wiki/File:S._Regupathy_in_2004_(cropped).jpg",
+   "change": "Cropped and resized",
+   "checked": "2026-12-25"
+  },
+  {
+   "constituencyNo": 188,
+   "name": "P. Viswanathan",
+   "file": "ac-188.webp",
+   "sha256": "538983b4d07890702a35384a61e0b28732ab8559fe50d75213f48860cbf49c76",
+   "author": "Chathirathan (சத்திரத்தான்)",
+   "taken": "23 September 2026",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%AE%B5%E0%AE%BF%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%A8%E0%AE%BE%E0%AE%A4%E0%AE%A9%E0%AF%8D.png",
+   "change": "Cropped and resized",
+   "checked": "2026-12-25"
+  },
+  {
+   "constituencyNo": 207,
+   "name": "K.K.S.S.R. Ramachandran",
+   "file": "ac-207.webp",
+   "sha256": "e889ad3d256caefc71162b8899388912cdf1d4f8c4456369bd823a1f846230e1",
+   "author": "Ministry of Health and Family Welfare",
+   "taken": "21 June 2006",
+   "license": "GODL-India",
+   "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Health_Minister_of_Tamil_Nadu_Shri_K.K.S.S.R._Ramachandran_and_the_Special_Representative,_Govt._of_Tamil_Nadu,_Shri_Cumbum_Selvendran_calling_on_the_Union_Minister_for_Health_%26_Family_Welfare,_Dr._Anbumani_Ramadoss_(cropped).jpg",
+   "change": "Cropped and resized",
+   "checked": "2026-12-25"
+  },
+  {
+   "constituencyNo": 229,
+   "name": "N. Thalavai Sundaram",
+   "file": "ac-229.webp",
+   "sha256": "ac59c3fd9b44bd6e84298f199911b3ce52a94305d0268c2da959b3501df8704d",
+   "author": "Balurbala",
+   "taken": "23 March 2021",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ThalavaiSundaram.jpg",
+   "change": "Cropped and resized",
+   "checked": "2026-12-25"
+  }
+ ]
+}

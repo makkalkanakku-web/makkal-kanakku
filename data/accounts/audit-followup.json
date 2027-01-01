@@ -1,0 +1,941 @@
+{
+ "source": "cag-tn-sfar-2024-25",
+ "sha256": "b7e5dc47f7b6430b69a98ec48b5e3ff81df00db33305c8cdbcf4290a9c681249",
+ "asAt": "2025-03-31",
+ "unit": "Rs crore",
+ "previous": {
+  "source": "cag-tn-sfar-2023-24",
+  "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/English-SFAR-2023-24-068f705991fcd54.32361460.pdf",
+  "sha256": "ce18ded6da6a77680d44a886773ad12d6d50b0410e9aae5bc85a50ff3d02fb81"
+ },
+ "utilisation": {
+  "page": 116,
+  "rows": [
+   {
+    "label": "Upto 2016-17",
+    "n": 2,
+    "amount": 6.23
+   },
+   {
+    "label": "2017-18",
+    "n": 2,
+    "amount": 3.4
+   },
+   {
+    "label": "2018-19",
+    "n": 0,
+    "amount": 0.0
+   },
+   {
+    "label": "2019-20",
+    "n": 1,
+    "amount": 0.11
+   },
+   {
+    "label": "2020-21",
+    "n": 5,
+    "amount": 51.59
+   },
+   {
+    "label": "2021-22",
+    "n": 11,
+    "amount": 41.99
+   },
+   {
+    "label": "2022-23",
+    "n": 26,
+    "amount": 1199.93
+   },
+   {
+    "label": "2023-24",
+    "n": 65,
+    "amount": 885.4
+   },
+   {
+    "label": "Total",
+    "n": 112,
+    "amount": 2188.65
+   }
+  ],
+  "said": {
+   "page": 116,
+   "text": "As of March 2025, 310 outstanding UCs amounting to ₹6,632.30 crore became due for submission. Out of these, 198 UCs amounting to ₹4,443.66 crore were cleared during the year. It was noticed that out of the remaining 112 UCs (₹2,188.65 crore) relating to 13 grants"
+  },
+  "risk": {
+   "page": 116,
+   "text": "To the extent of non-submission of UCs, there is a risk that the amount shown in the State Finance Accounts may not have reached the beneficiaries."
+  },
+  "later": {
+   "page": 117,
+   "text": "out of ₹802.86 crore, ₹800 crore was towards grants-in-aid for creation of capital assets for the scheme “Child Friendly School Infrastructure Development” (2202-01-103-AE-090-002) relating to 2022-23. Audit observed that the UC was submitted in October 2025 after a delay of more than one year from the due date of submission."
+  },
+  "holders": {
+   "page": 117,
+   "rows": [
+    {
+     "grant": 42,
+     "amount": 802.86
+    },
+    {
+     "grant": 34,
+     "amount": 496.37
+    },
+    {
+     "grant": 26,
+     "amount": 498.45
+    },
+    {
+     "grant": 19,
+     "amount": 337.98
+    }
+   ]
+  }
+ },
+ "advances": {
+  "page": 118,
+  "rows": [
+   {
+    "label": "More than 10 years",
+    "n": 2,
+    "amount": 0.67
+   },
+   {
+    "label": "More than 5 years & less than 10 years",
+    "n": 4,
+    "amount": 12.58
+   },
+   {
+    "label": "More than 1 year & less than 5 years",
+    "n": 42,
+    "amount": 59.65
+   },
+   {
+    "label": "less than 1 year",
+    "n": 457,
+    "amount": 85.23
+   },
+   {
+    "label": "TOTAL",
+    "n": 505,
+    "amount": 158.13
+   }
+  ],
+  "rule": {
+   "page": 117,
+   "text": "Such advances are required to be adjusted by presenting detailed bills and vouchers within three months from the date of drawal of advances."
+  },
+  "holders": {
+   "page": 118,
+   "rows": [
+    {
+     "label": "Government Examinations",
+     "amount": 54.72
+    },
+    {
+     "label": "Public Libraries",
+     "amount": 53.85
+    },
+    {
+     "label": "Welfare of Differently Abled Persons",
+     "amount": 14.82
+    },
+    {
+     "label": "Social Welfare",
+     "amount": 12.56
+    },
+    {
+     "label": "Revenue Administration",
+     "amount": 6.45
+    }
+   ]
+  },
+  "later": {
+   "page": 118,
+   "text": "fours bills under PAOs jurisdiction amounting to ₹12.58 crore drawn during the period (March 2019 to March 2020) were remitted back into the government account between July 2025 and October 2025."
+  }
+ },
+ "bodies": {
+  "page": 124,
+  "rows": [
+   {
+    "label": "Upto one year",
+    "n": 56
+   },
+   {
+    "label": "More than one year and upto three years",
+    "n": 24
+   },
+   {
+    "label": "More than three years and upto five years",
+    "n": 6
+   },
+   {
+    "label": "Total",
+    "n": 86
+   }
+  ],
+  "byKind": {
+   "page": 181,
+   "last": 86,
+   "rows": [
+    {
+     "label": "Universities",
+     "n": 12
+    },
+    {
+     "label": "Engineering colleges",
+     "n": 2
+    },
+    {
+     "label": "Arts and science colleges",
+     "n": 42
+    },
+    {
+     "label": "Polytechnic colleges",
+     "n": 18
+    },
+    {
+     "label": "Other bodies",
+     "n": 12
+    }
+   ]
+  }
+ },
+ "losses": {
+  "page": 128,
+  "rows": [
+   {
+    "label": "0-5",
+    "n": 60,
+    "amount": 3.43
+   },
+   {
+    "label": "6-10",
+    "n": 15,
+    "amount": 9.44
+   },
+   {
+    "label": "11-15",
+    "n": 29,
+    "amount": 3.37
+   },
+   {
+    "label": "16-20",
+    "n": 29,
+    "amount": 2.95
+   },
+   {
+    "label": "21 and above",
+    "n": 207,
+    "amount": 8.73
+   },
+   {
+    "label": "Total",
+    "n": 340,
+    "amount": 27.92
+   }
+  ],
+  "reasons": [
+   {
+    "label": "Awaiting departmental and criminal investigation",
+    "n": 139,
+    "amount": 10.65
+   },
+   {
+    "label": "Departmental action initiated but not finalized",
+    "n": 99,
+    "amount": 4.99
+   },
+   {
+    "label": "Criminal proceedings finalized but recovery of the amount still pending",
+    "n": 12,
+    "amount": 0.76
+   },
+   {
+    "label": "Awaiting orders for recovery or write off",
+    "n": 65,
+    "amount": 3.72
+   },
+   {
+    "label": "Pending in Courts of law",
+    "n": 25,
+    "amount": 7.8
+   }
+  ],
+  "reasonsTotal": {
+   "n": 340,
+   "amount": 27.92
+  },
+  "byDepartment": {
+   "page": 184,
+   "rows": [
+    {
+     "label": "Agriculture",
+     "n": 117,
+     "lakh": 440.98,
+     "kinds": [
+      7,
+      97,
+      13
+     ]
+    },
+    {
+     "label": "Animal husbandry",
+     "n": 6,
+     "lakh": 87.93,
+     "kinds": [
+      4,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Higher Education",
+     "n": 22,
+     "lakh": 52.18,
+     "kinds": [
+      8,
+      6,
+      8
+     ]
+    },
+    {
+     "label": "Commercial Tax",
+     "n": 3,
+     "lakh": 127.68,
+     "kinds": [
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Co-operation",
+     "n": 2,
+     "lakh": 0.16,
+     "kinds": [
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Election",
+     "n": 1,
+     "lakh": 0.23,
+     "kinds": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Elementary Education",
+     "n": 2,
+     "lakh": 68.0,
+     "kinds": [
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Energy",
+     "n": 1,
+     "lakh": 0.07,
+     "kinds": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Finance",
+     "n": 4,
+     "lakh": 234.11,
+     "kinds": [
+      0,
+      0,
+      4
+     ]
+    },
+    {
+     "label": "Forest",
+     "n": 2,
+     "lakh": 0.32,
+     "kinds": [
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Health and Family Welfare",
+     "n": 29,
+     "lakh": 115.96,
+     "kinds": [
+      4,
+      6,
+      19
+     ]
+    },
+    {
+     "label": "Highways",
+     "n": 2,
+     "lakh": 16.79,
+     "kinds": [
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Home",
+     "n": 8,
+     "lakh": 23.5,
+     "kinds": [
+      1,
+      1,
+      6
+     ]
+    },
+    {
+     "label": "Horticulture",
+     "n": 5,
+     "lakh": 10.87,
+     "kinds": [
+      0,
+      4,
+      1
+     ]
+    },
+    {
+     "label": "Inspector of factories",
+     "n": 2,
+     "lakh": 1.43,
+     "kinds": [
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Labour and Employment",
+     "n": 2,
+     "lakh": 2.14,
+     "kinds": [
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Museum",
+     "n": 1,
+     "lakh": 14.57,
+     "kinds": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Public Works",
+     "n": 9,
+     "lakh": 3.46,
+     "kinds": [
+      0,
+      9,
+      0
+     ]
+    },
+    {
+     "label": "Rural Development and Panchayat Raj",
+     "n": 4,
+     "lakh": 10.29,
+     "kinds": [
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Revenue",
+     "n": 76,
+     "lakh": 173.42,
+     "kinds": [
+      0,
+      2,
+      74
+     ]
+    },
+    {
+     "label": "School Education",
+     "n": 5,
+     "lakh": 50.28,
+     "kinds": [
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "label": "Sericulture",
+     "n": 1,
+     "lakh": 1.36,
+     "kinds": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Social Welfare",
+     "n": 5,
+     "lakh": 2.32,
+     "kinds": [
+      0,
+      0,
+      5
+     ]
+    },
+    {
+     "label": "Transport",
+     "n": 2,
+     "lakh": 14.77,
+     "kinds": [
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Treasury",
+     "n": 29,
+     "lakh": 1339.37,
+     "kinds": [
+      0,
+      1,
+      28
+     ]
+    },
+    {
+     "label": "TOTAL",
+     "n": 340,
+     "lakh": 2792.19,
+     "kinds": [
+      29,
+      136,
+      175
+     ]
+    }
+   ]
+  }
+ },
+ "pac": {
+  "page": 128,
+  "text": "Out of 273 pending paragraphs included in the SFARs from 2008-09 to 2023-24 pending for discussion, only 31 paragraphs have been discussed (as of November 2025).",
+  "pending": 273,
+  "discussed": 31,
+  "duty": {
+   "page": 128,
+   "text": "The line departments are also required to provide Action Taken Notes (ATNs) to the Accountant General (Audit) (for vetting and onward transmission to the PAC) within three months of tabling the Reports."
+  }
+ },
+ "projects": {
+  "page": 77,
+  "byYear": [
+   {
+    "label": "2015",
+    "n": 1,
+    "estimated": 79.5,
+    "inYear": 0.0,
+    "spent": 40.01
+   },
+   {
+    "label": "2017",
+    "n": 1,
+    "estimated": 1.6,
+    "inYear": 0.0,
+    "spent": 0.12
+   },
+   {
+    "label": "2020",
+    "n": 1,
+    "estimated": 14.81,
+    "inYear": 1.94,
+    "spent": 13.04
+   },
+   {
+    "label": "2022",
+    "n": 1,
+    "estimated": 2.08,
+    "inYear": 0.73,
+    "spent": 2.68
+   },
+   {
+    "label": "2023",
+    "n": 4,
+    "estimated": 6775.17,
+    "inYear": 306.67,
+    "spent": 5595.61
+   },
+   {
+    "label": "2024",
+    "n": 67,
+    "estimated": 1028.77,
+    "inYear": 240.55,
+    "spent": 526.69
+   },
+   {
+    "label": "Total",
+    "n": 75,
+    "estimated": 7901.93,
+    "inYear": 549.89,
+    "spent": 6178.15
+   }
+  ],
+  "byDepartment": [
+   {
+    "label": "Highways and Minor Ports",
+    "n": 31,
+    "estimated": 6840.04,
+    "inYear": 338.77,
+    "spent": 5621.95
+   },
+   {
+    "label": "Water Resources",
+    "n": 29,
+    "estimated": 912.67,
+    "inYear": 144.02,
+    "spent": 434.85
+   },
+   {
+    "label": "Higher Education",
+    "n": 13,
+    "estimated": 86.52,
+    "inYear": 24.86,
+    "spent": 78.55
+   },
+   {
+    "label": "Animal Husbandry, Dairying, Fisheries and Fishermen Welfare",
+    "n": 1,
+    "estimated": 60.0,
+    "inYear": 41.99,
+    "spent": 41.99
+   },
+   {
+    "label": "Tourism, Culture and Religious Endowments",
+    "n": 1,
+    "estimated": 2.7,
+    "inYear": 0.25,
+    "spent": 0.81
+   },
+   {
+    "label": "Total",
+    "n": 75,
+    "estimated": 7901.93,
+    "inYear": 549.89,
+    "spent": 6178.15
+   }
+  ],
+  "note": "Only projects whose target year of completion was 2024 or earlier, as listed in Appendix IX of the Finance Accounts.",
+  "later": {
+   "page": 78,
+   "text": "the project was completed within the original administrative sanction, and the Completion Report was recorded on 11 November 2025.",
+   "project": "restoration of the heritage building at the Government Arts College, Kumbakonam"
+  }
+ },
+ "arrears": {
+  "page": 74,
+  "rows": [
+   {
+    "label": "Registration Department",
+    "amount": 415.74,
+    "over5": 386.46
+   },
+   {
+    "label": "Prohibition and Excise",
+    "amount": 31.59,
+    "over5": 31.59
+   },
+   {
+    "label": "Transport Department",
+    "amount": 10.34,
+    "over5": 0.0
+   },
+   {
+    "label": "Commercial Taxes Department (other than GST)",
+    "amount": 24389.1,
+    "over5": 16277.0
+   },
+   {
+    "label": "Commercial Taxes Department (SGST)",
+    "amount": 33263.39,
+    "over5": 12031.48
+   },
+   {
+    "label": "Total",
+    "amount": 58110.16,
+    "over5": 28726.53
+   }
+  ],
+  "read": 6,
+  "pct": 27.18,
+  "ownRevenue": 213828.0,
+  "share": {
+   "page": 74,
+   "text": "Arrears of revenue of the State accounted to 27.18 per cent of the State’s Own Revenue (₹2,13,828 crore)."
+  },
+  "reply": {
+   "page": 74,
+   "text": "The department replied (January 2026) that the outstanding amount was distributed under various heads viz., arrears covered by First Appeal, NCLT, High Court Stay, remanded by Appellate forums and stopped business cases where no property details were available in the registration file of taxpayers. Further, it was stated that collectable arrears as on 31 March 2025 under SGST and GST were ₹600.18 crore and ₹244.18 crore respectively for which continuous follow up is made by initiating recovery process."
+  },
+  "collectable": [
+   600.18,
+   244.18
+  ]
+ },
+ "timing": {
+  "page": 100,
+  "months": {
+   "Apr": 34964.23,
+   "May": 25126.37,
+   "Jun": 42934.36,
+   "Jul": 27388.04,
+   "Aug": 32643.5,
+   "Sep": 34464.68,
+   "Oct": 37886.99,
+   "Nov": 30265.34,
+   "Dec": 39235.29,
+   "Jan": 33627.67,
+   "Feb": 26351.72,
+   "Mar": 72600.97
+  },
+  "printedPct": [
+   5.74,
+   6.02,
+   6.26,
+   6.92,
+   7.46,
+   7.69,
+   7.88,
+   7.99,
+   8.66,
+   8.97,
+   9.81,
+   16.59
+  ],
+  "rushPage": 99,
+  "rush": [
+   {
+    "label": "Last Quarter of the year",
+    "amount": 132580.36,
+    "pct": 30.3
+   },
+   {
+    "label": "Last month of the year",
+    "amount": 72600.97,
+    "pct": 16.59
+   },
+   {
+    "label": "Last day of the year",
+    "amount": 2049.84,
+    "pct": 0.47
+   }
+  ],
+  "rule": {
+   "page": 99,
+   "text": "government funds should be evenly spent throughout the year and rush of expenditure, particularly in the closing months of the financial year, should be avoided. The rush of expenditure towards the end of the financial year is considered as a breach of financial propriety."
+  },
+  "quarters": {
+   "page": 100,
+   "text": "the State Government has prescribed quarter-wise percentages viz., 1st Quarter-25 per cent; 2nd Quarter-25 per cent; 3rd Quarter-25 per cent; 4th Quarter-25 per cent) for incurring expenditure during the year, with the aim of regulating the expenditure in a phased manner."
+  },
+  "why": {
+   "page": 99,
+   "text": "Further scrutiny of March 2025 expenditure revealed that the increase was mainly due to major payments made towards interest on various pension schemes, provident funds"
+  },
+  "whyRest": {
+   "page": 100,
+   "text": "assignments to local bodies, capital expenditure on water supply and sanitation and Roads and bridges."
+  },
+  "onlyMarch": {
+   "page": 100,
+   "text": "for 122 sub heads, entire expenditure (₹12,469.02 crore) was incurred only in the month of March 2025"
+  }
+ },
+ "announced": [
+  {
+   "page": 98,
+   "text": "the Government had provided only ₹1,700 crore (48.57 per cent) as against the budget commitment of ₹3,500 crore",
+   "scheme": "Kalaignarin Kanavu Illam"
+  },
+  {
+   "page": 98,
+   "text": "the Government had not provided any funds for the above scheme during 2024-25 as the scheme was administratively sanctioned and launched only during the month of August of the succeeding year.",
+   "scheme": "Chief Minister Thayumanavar Scheme"
+  }
+ ],
+ "offBudget": {
+  "page": 111,
+  "rows": [
+   {
+    "label": "Tamil Nadu Rural Housing and Infrastructure Development Corporation",
+    "opening": 257.28,
+    "raised": 0.0,
+    "repaid": 51.46,
+    "closing": 205.82
+   },
+   {
+    "label": "Water and Sanitation Pooled Fund (Tamil Nadu Urban Infrastructure Financial Services Limited)",
+    "opening": 460.62,
+    "raised": 0.0,
+    "repaid": 34.57,
+    "closing": 426.05
+   },
+   {
+    "label": "Tamil Nadu Water Resources Conservation and River Restoration Corporation",
+    "opening": 3140.92,
+    "raised": 593.24,
+    "repaid": 479.48,
+    "closing": 3254.68
+   },
+   {
+    "label": "Total",
+    "opening": 3858.82,
+    "raised": 593.24,
+    "repaid": 565.51,
+    "closing": 3886.55
+   }
+  ],
+  "read": 4,
+  "undisclosed": {
+   "page": 112,
+   "text": "However, the Government had not disclosed the above borrowings as OBBs in their statements."
+  },
+  "undisclosedOutstanding": {
+   "page": 112,
+   "TNUIFSL": 0.38,
+   "TUFIDCO": 9.15
+  },
+  "said": {
+   "page": 112,
+   "text": "Since these OBBs do not form part of the outstanding liabilities shown in the Finance Accounts, there was a lack of transparency in the actual outstanding borrowings of the Government at the end of the year."
+  },
+  "previousEditionClosing": {
+   "page": 80,
+   "value": 3919.1
+  }
+ },
+ "guarantees": {
+  "page": 73,
+  "yearEnd": {
+   "2015-16": 51586.0,
+   "2016-17": 29145.0,
+   "2017-18": 36131.0,
+   "2018-19": 43661.0,
+   "2019-20": 47319.0,
+   "2020-21": 65659.0,
+   "2021-22": 91975.0,
+   "2022-23": 90709.0,
+   "2023-24": 122270.0,
+   "2024-25": 145011.0
+  },
+  "said": {
+   "page": 73,
+   "text": "the total outstanding guarantees of the State Government constituted 54.80 per cent of the total revenue receipts of the previous year 2023–24 (₹2,64,597 crore) and 4.65 per cent of the GSDP at current prices (₹31,18,590 crore). These levels were well within the ceilings prescribed for guarantees by the Government."
+  },
+  "power": {
+   "page": 73,
+   "text": "the outstanding guarantees for ₹1,45,011 crore as on 31 March 2025 related to Power Sector (₹1,13,435 crore), State Finance Corporations (₹5,903 crore), Co-operatives (₹279 crore), Urban Development and Housing (₹207 crore) and Others (₹25,187 crore)."
+  },
+  "parts": {
+   "Power sector": 113435,
+   "State finance corporations": 5903,
+   "Co-operatives": 279,
+   "Urban development and housing": 207,
+   "Others": 25187
+  },
+  "pctReceipts": 54.8,
+  "pctGsdp": 4.65,
+  "feeShortfall": {
+   "page": 73,
+   "text": "against the estimated receivable guarantee fees of ₹776.33 crore, the Government realised only ₹720.58 crore, resulting in a shortfall in the collection of guarantee fees amounting to ₹55.75 crore."
+  },
+  "yearStart": {
+   "2015-16": 53698.0,
+   "2016-17": 51586.0,
+   "2018-19": 36131.0,
+   "2022-23": 91975.0,
+   "2023-24": 90709.0,
+   "2024-25": 122270.0,
+   "2017-18": 29540.0,
+   "2019-20": 44163.0,
+   "2020-21": 47420.0,
+   "2021-22": 68149.0
+  },
+  "why": {
+   "2017-18": "Differs from the outstanding guarantees at the end of 2016-17 due to inclusion of outstanding guarantees to the tune of ₹394.71 crore under Industries sector.",
+   "2019-20": "Differs from outstanding (OS) guarantees at the end of 2018-19 due to revision of balances by TANGEDCO and Tamil Nadu Rural Housing and Infrastructure Development Corporation (TNRHIDC) Limited during 2019-20.",
+   "2020-21": "Differs from OS guarantees at the end of 2019-20 due to revision of balances by TANGEDCO during 2020-21.",
+   "2021-22": "Differs from OS guarantees at the end of 2020-21 by ₹2,559.10 crore which was under examination (TANGEDCO)"
+  }
+ },
+ "backToBack": {
+  "page": 61,
+  "text": "Outstanding back-to-back loan (₹ 6,241 crore (2020-21), ₹14,336 crore (2021-22 and 2022-23) and ₹3,437 crore (2023-24 and 2024-25)) included as outstanding debt in respective Finance Accounts has been excluded since these are non-repayable by the State to the GoI.",
+  "values": {
+   "2020-21": 6241,
+   "2021-22": 14336,
+   "2022-23": 14336,
+   "2023-24": 3437,
+   "2024-25": 3437
+  }
+ },
+ "targetSaid": {
+  "above": {
+   "page": 16,
+   "text": "Although the fiscal deficit marginally exceeded the three per cent threshold prescribed under the Tamil Nadu Fiscal Responsibility Act, it declined from 3.36 per cent in 2023-24 and has shown a moderating trend over the past five years, indicating gradual fiscal consolidation."
+  },
+  "estimates": {
+   "page": 69,
+   "text": "During the year 2024-25, the State was unable to contain the revenue surplus-GSDP and fiscal deficit-GSDP ratios within the limit fixed by the XV FC and those projected in the revised budget estimates. However, outstanding liabilities/debt as percentage of GSDP remained within the target."
+  },
+  "within": {
+   "page": 110,
+   "text": "For the year 2024-25, the State targeted the debt stock to be within 28.90 per cent of GSDP and fiscal deficit at 3.26 per cent (as per the revised estimates reflected under MTFP) which includes additional borrowing of 0.5 per cent of GSDP over and above three per cent on fulfilment of Power Sector Reforms as recommended by the XV Finance Commission. During the year, the fiscal deficit stood at 3.25 per cent and ratio of debt to GSDP was 27.49 per cent. Thus, the debt stock as a percentage of GSDP as well as the fiscal deficit were within the targets fixed."
+  }
+ },
+ "previousEdition": {
+  "page": 34,
+  "gsdp": {
+   "2019-20": 1743144.0,
+   "2020-21": 1788074.0,
+   "2021-22": 2072496.0,
+   "2022-23": 2393364.0,
+   "2023-24": 2721571.0
+  },
+  "fiscalDeficitPct": {
+   "2019-20": 3.45,
+   "2020-21": 5.26,
+   "2021-22": 3.95,
+   "2022-23": 3.46,
+   "2023-24": 3.32
+  },
+  "liabilitiesPct": {
+   "2019-20": 24.35,
+   "2020-21": 28.7,
+   "2021-22": 28.83,
+   "2022-23": 28.39,
+   "2023-24": 28.0
+  },
+  "misprint": {
+   "fy": "2022-23",
+   "table": 3.46,
+   "chart": 3.42,
+   "chartPage": 33
+  },
+  "note": "The 2023-24 edition counts off-budget borrowing in liabilities; the 2024-25 edition does not."
+ }
+}

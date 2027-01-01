@@ -1,0 +1,168 @@
+{
+ "id": "energy",
+ "nodes": [
+  {
+   "id": "energy",
+   "name": "Energy Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-14",
+    "tn-energy-policy-note-2024-25",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    14
+   ]
+  },
+  {
+   "id": "energy-014-01",
+   "name": "Energy Department - Secretariat",
+   "kind": "office",
+   "parent": "energy",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-14",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    14
+   ],
+   "hodCode": "014-01"
+  },
+  {
+   "id": "energy-014-02",
+   "name": "Chief Electrical Inspectorate",
+   "kind": "hod",
+   "parent": "energy",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-14",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    14
+   ],
+   "hodCode": "014-02"
+  },
+  {
+   "id": "energy-014-03",
+   "name": "Tamilnadu Electricity Board",
+   "kind": "hod",
+   "parent": "energy",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-14"
+   ],
+   "demand": [
+    14
+   ],
+   "hodCode": "014-03",
+   "note": "budget code named Tamilnadu Electricity Board; see Energy undertakings below"
+  },
+  {
+   "id": "energy-014-04",
+   "name": "Tamilnadu Energy Development Agency",
+   "kind": "hod",
+   "parent": "energy",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-14",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    14
+   ],
+   "hodCode": "014-04"
+  },
+  {
+   "id": "energy-tneb-ltd",
+   "name": "Tamil Nadu Electricity Board Limited (holding company)",
+   "kind": "psu",
+   "parent": "energy",
+   "status": "needs_review",
+   "sources": [
+    "tn-energy-white-paper-2026",
+    "tn-energy-policy-note-2024-25",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "energy-tnpdcl",
+   "name": "Tamil Nadu Power Distribution Corporation Ltd (TNPDCL, formerly TANGEDCO)",
+   "kind": "psu",
+   "parent": "energy-tneb-ltd",
+   "status": "needs_review",
+   "sources": [
+    "tn-gazette-ex-90-2024",
+    "tn-energy-white-paper-2026"
+   ]
+  },
+  {
+   "id": "energy-tnpgcl",
+   "name": "Tamil Nadu Power Generation Corporation Ltd (TNPGCL)",
+   "kind": "psu",
+   "parent": "energy-tneb-ltd",
+   "status": "needs_review",
+   "sources": [
+    "tn-gazette-ex-90-2024",
+    "tn-energy-white-paper-2026"
+   ]
+  },
+  {
+   "id": "energy-tngecl",
+   "name": "Tamil Nadu Green Energy Corporation Ltd (TNGECL)",
+   "kind": "psu",
+   "parent": "energy-tneb-ltd",
+   "status": "needs_review",
+   "sources": [
+    "tn-gazette-ex-90-2024",
+    "tn-energy-white-paper-2026"
+   ]
+  },
+  {
+   "id": "energy-tantransco",
+   "name": "Tamil Nadu Transmission Corporation Ltd (TANTRANSCO)",
+   "kind": "psu",
+   "parent": "energy-tneb-ltd",
+   "status": "needs_review",
+   "sources": [
+    "tn-energy-policy-note-2024-25",
+    "tn-energy-white-paper-2026"
+   ]
+  },
+  {
+   "id": "energy-tnerc",
+   "name": "Tamil Nadu Electricity Regulatory Commission",
+   "kind": "board",
+   "parent": "energy",
+   "status": "needs_review",
+   "sources": [
+    "tnerc-trueup-tnpdcl-2023-24"
+   ],
+   "note": "Statutory regulator; listed under Energy for navigation."
+  },
+  {
+   "id": "energy-power-companies",
+   "name": "All four power companies together",
+   "kind": "office",
+   "parent": "energy-tneb-ltd",
+   "status": "needs_review",
+   "sources": [
+    "tn-energy-white-paper-2026"
+   ],
+   "note": "Aggregate row used only for the White Paper's combined headcount."
+  },
+  {
+   "id": "energy-powerfin",
+   "name": "Tamil Nadu Power Finance and Infrastructure Development Corporation",
+   "kind": "psu",
+   "parent": "energy",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Power Finance & Infra Dev Corp under Energy (R2 §1.2a pointer (unverified))"
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "source": "cag-tn-sfar-2024-25",
+ "url": "https://www.digitalreports.cag.gov.in/states/tamilnadu/Tamilnadu.pdf",
+ "sha256": "b7e5dc47f7b6430b69a98ec48b5e3ff81df00db33305c8cdbcf4290a9c681249",
+ "unit": "Rs crore; ratios in per cent",
+ "title": "State Finances Audit Report of the Comptroller and Auditor General of India for the year ended 31 March 2025, Government of Tamil Nadu (Report No. 2 of 2026)",
+ "years": [
+  "2015-16",
+  "2016-17",
+  "2017-18",
+  "2018-19",
+  "2019-20",
+  "2020-21",
+  "2021-22",
+  "2022-23",
+  "2023-24",
+  "2024-25"
+ ],
+ "gsdp": {
+  "page": 22,
+  "values": {
+   "2015-16": 1176500.0,
+   "2016-17": 1302639.0,
+   "2017-18": 1465051.0,
+   "2018-19": 1630209.0,
+   "2019-20": 1743144.0,
+   "2020-21": 1788074.0,
+   "2021-22": 2072496.0,
+   "2022-23": 2372469.0,
+   "2023-24": 2688963.0,
+   "2024-25": 3118590.0
+  },
+  "gdp": {
+   "2015-16": 13771874.0,
+   "2016-17": 15391669.0,
+   "2017-18": 17090042.0,
+   "2018-19": 18899668.0,
+   "2019-20": 20103593.0,
+   "2020-21": 19854096.0,
+   "2021-22": 23597399.0,
+   "2022-23": 26890473.0,
+   "2023-24": 30122956.0,
+   "2024-25": 33068145.0
+  },
+  "pciTN": {
+   "2015-16": 142028.0,
+   "2016-17": 156595.0,
+   "2017-18": 175276.0,
+   "2018-19": 194373.0,
+   "2019-20": 206165.0,
+   "2020-21": 209628.0,
+   "2021-22": 242339.0,
+   "2022-23": 275272.0,
+   "2023-24": 313329.0,
+   "2024-25": 361619.0
+  },
+  "pciIndia": {
+   "2015-16": 94797.0,
+   "2016-17": 104880.0,
+   "2017-18": 115224.0,
+   "2018-19": 125946.0,
+   "2019-20": 132341.0,
+   "2020-21": 127244.0,
+   "2021-22": 150906.0,
+   "2022-23": 169145.0,
+   "2023-24": 188892.0,
+   "2024-25": 205324.0
+  },
+  "basis": "Current prices, 2011-12 series, from MoSPI as printed by the CAG. 2022-23 final, 2023-24 first revised, 2024-25 provisional estimate: later revisions can change every ratio."
+ },
+ "table131": {
+  "page": 67,
+  "revenueDeficit": {
+   "2015-16": 11985.0,
+   "2016-17": 12964.0,
+   "2017-18": 21594.0,
+   "2018-19": 23459.0,
+   "2019-20": 35909.0,
+   "2020-21": 62326.0,
+   "2021-22": 46538.0,
+   "2022-23": 36215.0,
+   "2023-24": 45121.0,
+   "2024-25": 45840.0
+  },
+  "fiscalDeficit": {
+   "2015-16": 32627.0,
+   "2016-17": 56170.0,
+   "2017-18": 39840.0,
+   "2018-19": 47335.0,
+   "2019-20": 60179.0,
+   "2020-21": 93983.0,
+   "2021-22": 81835.0,
+   "2022-23": 81886.0,
+   "2023-24": 90430.0,
+   "2024-25": 101344.0
+  },
+  "fiscalDeficitPct": {
+   "2015-16": 2.77,
+   "2016-17": 4.31,
+   "2017-18": 2.72,
+   "2018-19": 2.9,
+   "2019-20": 3.45,
+   "2020-21": 5.26,
+   "2021-22": 3.95,
+   "2022-23": 3.45,
+   "2023-24": 3.36,
+   "2024-25": 3.25
+  },
+  "fiscalDeficitTargetPct": {
+   "2015-16": 3.0,
+   "2016-17": 3.0,
+   "2017-18": 3.0,
+   "2018-19": 3.0,
+   "2019-20": 3.0,
+   "2020-21": 3.0,
+   "2021-22": 3.0,
+   "2022-23": 3.0,
+   "2023-24": 3.0,
+   "2024-25": 3.0
+  },
+  "liabilities": {
+   "2015-16": 223030.0,
+   "2016-17": 283394.0,
+   "2017-18": 326518.0,
+   "2018-19": 368736.0,
+   "2019-20": 423743.0,
+   "2020-21": 512555.0,
+   "2021-22": 596331.0,
+   "2022-23": 677255.0,
+   "2023-24": 758086.0,
+   "2024-25": 853765.0
+  },
+  "liabilitiesPct": {
+   "2015-16": 18.96,
+   "2016-17": 21.76,
+   "2017-18": 22.29,
+   "2018-19": 22.62,
+   "2019-20": 24.31,
+   "2020-21": 28.67,
+   "2021-22": 28.77,
+   "2022-23": 28.55,
+   "2023-24": 28.19,
+   "2024-25": 27.38
+  },
+  "liabilitiesTargetPct": {
+   "2015-16": 25.2,
+   "2016-17": 25.2,
+   "2017-18": 25.2,
+   "2018-19": 25.2,
+   "2019-20": 25.2,
+   "2020-21": 25.2,
+   "2021-22": 28.7,
+   "2022-23": 29.3,
+   "2023-24": 29.1,
+   "2024-25": 28.9
+  }
+ },
+ "grossFiscalDeficitTable129": {
+  "page": 66,
+  "values": {
+   "2015-16": 32627.0,
+   "2016-17": 56170.0,
+   "2017-18": 39840.0,
+   "2018-19": 47335.0,
+   "2019-20": 60179.0,
+   "2020-21": 93983.0,
+   "2021-22": 81835.0,
+   "2022-23": 81886.0,
+   "2023-24": 90430.0,
+   "2024-25": 101344.0
+  }
+ },
+ "mtfp2024_25": {
+  "page": 68,
+  "rows": [
+   {
+    "no": 1,
+    "item": "Own Tax Revenue",
+    "projection": 213795.0,
+    "actual": 180225.0,
+    "variationPct": -15.7
+   },
+   {
+    "no": 2,
+    "item": "Non-Tax Revenue",
+    "projection": 23864.0,
+    "actual": 33603.0,
+    "variationPct": 40.81
+   },
+   {
+    "no": 3,
+    "item": "Share of Central Taxes",
+    "projection": 48331.0,
+    "actual": 52492.0,
+    "variationPct": 8.61
+   },
+   {
+    "no": 4,
+    "item": "Grants-in-aid from GoI",
+    "projection": 25249.0,
+    "actual": 16509.0,
+    "variationPct": -34.62
+   },
+   {
+    "no": 5,
+    "item": "Revenue Receipts (1+2+3+4)",
+    "projection": 311239.0,
+    "actual": 282829.0,
+    "variationPct": -9.13
+   },
+   {
+    "no": 6,
+    "item": "Revenue Expenditure",
+    "projection": 329822.0,
+    "actual": 328669.0,
+    "variationPct": -0.35
+   },
+   {
+    "no": 7,
+    "item": "Revenue Deficit (+) / Surplus (-) (5-6)",
+    "projection": 18583.0,
+    "actual": 45840.0,
+    "variationPct": 146.68
+   },
+   {
+    "no": 8,
+    "item": "Fiscal Deficit (+) / Surplus (-)",
+    "projection": 96031.0,
+    "actual": 101344.0,
+    "variationPct": 5.53
+   },
+   {
+    "no": 9,
+    "item": "Debt-GSDP ratio (per cent)",
+    "projection": 28.9,
+    "actual": 27.38,
+    "variationPct": null
+   },
+   {
+    "no": 10,
+    "item": "GSDP growth rate at current prices (per cent)",
+    "projection": 17.61,
+    "actual": 15.98,
+    "variationPct": null
+   }
+  ]
+ },
+ "said": {
+  "targets": {
+   "page": 67,
+   "text": "As per the Tamil Nadu Fiscal Responsibility (TNFR) Act of 2003 and its amendments aligned with the XV FC, the State aims to:  eliminate revenue deficit by 2026-27.  maintain the fiscal deficit within the ceiling of 3 per cent of GSDP, with an additional 0.5 per cent permitted based on certain performance criteria in the Power sector.  achieve Debt-GSDP ratio at 28.90 per cent.  the State also follows a Medium-Term Fiscal Plan (MTFP) and is required to disclose contingent liabilities and off-budget borrowings."
+  },
+  "fiscalDeficit": {
+   "page": 68,
+   "text": "Though the State could not contain the ratio of Fiscal Deficit to GSDP within 3 per cent as per the TNFR Act, it could be seen from Chart 1.34 above that the percentage had decreased from 3.36 in 2023-24 to 3.25 during the year and also declined during the past five years, which is an encouraging trend."
+  },
+  "revenueDeficit": {
+   "page": 68,
+   "text": "Audit observed that though the State had improved in Debt to GSDP ratio, it continues to reel under revenue deficit as could not achieve the XV FC projection of Revenue Surplus from the year 2022-23 onwards."
+  },
+  "postAudit": {
+   "page": 66,
+   "text": "From Table 1.30 above, it could be seen that, the post audit Revenue Deficit works out to ₹45,946.17 crore (1.47 per cent of the GSDP) and Fiscal Deficit to ₹1,01,449.79 crore (3.25 per cent of the GSDP)."
+  },
+  "offBudget": {
+   "page": "66-67",
+   "text": "However, if Off Budget Borrowings (₹593.24 crore) made by the Government during the year are considered as part of State’s liabilities, the ratio of Fiscal Deficit to GSDP would be 3.27 per cent."
+  },
+  "debtExcludes": {
+   "page": 67,
+   "text": "After excluding outstanding back-to-back loans received from GoI in lieu of GST compensation, since these are non-repayable by the State to the GoI."
+  }
+ }
+}

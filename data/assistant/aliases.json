@@ -1,0 +1,461 @@
+{
+ "note": "Words people type for each department and measure: English, Tamil script and Tanglish (Tamil in Latin letters). Used only to understand questions, never shown as labels. Tamil and Tanglish entries are a first draft and need review by a native Tamil speaker (status: seed). Add new words here when the miss log shows a question that was not understood.",
+ "status": "seed",
+ "metrics": {
+  "posts": [
+   "posts",
+   "staff",
+   "employees",
+   "employee",
+   "headcount",
+   "head count",
+   "workforce",
+   "how many people work",
+   "how many work",
+   "sanctioned posts",
+   "strength",
+   "personnel",
+   "பணியிடங்கள்",
+   "பணியிடம்",
+   "ஊழியர்கள்",
+   "ஊழியர்",
+   "பணியாளர்கள்",
+   "பணியாளர்",
+   "அலுவலர்கள்",
+   "paniyidam",
+   "paniyidangal",
+   "oozhiyar",
+   "uzhiyar",
+   "oozhiyargal",
+   "paniyalar",
+   "paniyalargal",
+   "staff evlo",
+   "evlo per"
+  ]
+ },
+ "rank": [
+  "most",
+  "largest",
+  "biggest",
+  "highest",
+  "top",
+  "maximum",
+  "rank",
+  "ranking",
+  "which department has",
+  "athigam",
+  "adhigam",
+  "periya",
+  "அதிக",
+  "பெரிய"
+ ],
+ "total": [
+  "total",
+  "overall",
+  "state",
+  "all",
+  "entire",
+  "government employees",
+  "motham",
+  "mottham",
+  "மொத்தம்",
+  "மொத்த"
+ ],
+ "change": [
+  "change",
+  "changed",
+  "increase",
+  "decrease",
+  "fell",
+  "rose",
+  "drop",
+  "grew",
+  "since last year",
+  "compared",
+  "vs",
+  "year on year",
+  "maatram",
+  "மாற்றம்",
+  "குறைவு",
+  "அதிகரிப்பு"
+ ],
+ "who": [
+  "who is",
+  "who's",
+  "who heads",
+  "who holds",
+  "name of the",
+  "yaar",
+  "yaaru",
+  "யார்"
+ ],
+ "departments": {
+  "administration-of-justice": [
+   "courts",
+   "court",
+   "judiciary",
+   "judges",
+   "high court",
+   "நீதிமன்றம்",
+   "neethimandram"
+  ],
+  "agriculture": [
+   "agriculture",
+   "farmers",
+   "farming",
+   "agri",
+   "வேளாண்மை",
+   "விவசாயம்",
+   "velanmai",
+   "vivasayam"
+  ],
+  "animal-husbandry-fisheries": [
+   "animal husbandry",
+   "dairy",
+   "fisheries",
+   "fishermen",
+   "veterinary",
+   "கால்நடை",
+   "மீன்வளம்",
+   "kalnadai",
+   "meenvalam"
+  ],
+  "bc-mbc-minorities": [
+   "backward classes",
+   "mbc",
+   "minorities welfare",
+   "பிற்படுத்தப்பட்ட"
+  ],
+  "commercial-taxes-registration-endowments": [
+   "commercial taxes",
+   "gst",
+   "registration",
+   "religious endowments",
+   "hr&ce",
+   "hrce",
+   "temples",
+   "வணிக வரி",
+   "பதிவு",
+   "அறநிலையம்"
+  ],
+  "cooperation-food": [
+   "cooperation",
+   "co-operation",
+   "cooperative",
+   "food",
+   "ration",
+   "pds",
+   "civil supplies",
+   "கூட்டுறவு",
+   "உணவு",
+   "ரேஷன்",
+   "kootturavu",
+   "ration kadai"
+  ],
+  "differently-abled": [
+   "differently abled",
+   "disabled",
+   "disability",
+   "மாற்றுத்திறனாளி"
+  ],
+  "energy": [
+   "energy",
+   "electricity",
+   "power",
+   "eb",
+   "tneb",
+   "tangedco",
+   "tantransco",
+   "tnpdcl",
+   "electricity board",
+   "மின்சாரம்",
+   "மின்",
+   "minsaaram",
+   "minsaram"
+  ],
+  "environment-forests": [
+   "environment",
+   "forest",
+   "forests",
+   "climate",
+   "pollution",
+   "சுற்றுச்சூழல்",
+   "வனம்",
+   "காடு",
+   "vanam"
+  ],
+  "finance": [
+   "finance department",
+   "treasury",
+   "treasuries",
+   "நிதித் துறை",
+   "நிதி"
+  ],
+  "handlooms-textiles-khadi": [
+   "handloom",
+   "handlooms",
+   "textiles",
+   "khadi",
+   "weavers",
+   "கைத்தறி",
+   "kaiththari"
+  ],
+  "health": [
+   "health",
+   "hospital",
+   "hospitals",
+   "medical",
+   "doctors",
+   "nurses",
+   "phc",
+   "சுகாதாரம்",
+   "மருத்துவம்",
+   "மருத்துவமனை",
+   "sugadharam",
+   "maruthuvam",
+   "aaspathiri"
+  ],
+  "higher-education": [
+   "higher education",
+   "college",
+   "colleges",
+   "university",
+   "universities",
+   "உயர் கல்வி",
+   "கல்லூரி",
+   "uyar kalvi"
+  ],
+  "highways-minor-ports": [
+   "highways",
+   "roads",
+   "road",
+   "ports",
+   "நெடுஞ்சாலை",
+   "சாலை",
+   "saalai"
+  ],
+  "home-prohibition-excise": [
+   "home department",
+   "police",
+   "prisons",
+   "fire",
+   "prohibition",
+   "excise",
+   "tasmac",
+   "காவல்",
+   "போலீஸ்",
+   "காவல்துறை",
+   "kaaval",
+   "police dept"
+  ],
+  "housing-urban-development": [
+   "housing",
+   "urban development",
+   "housing board",
+   "cmda",
+   "வீட்டுவசதி"
+  ],
+  "human-resources-management": [
+   "human resources",
+   "hrm",
+   "personnel and administrative reforms",
+   "p&ar",
+   "tnpsc",
+   "மனித வள"
+  ],
+  "industries": [
+   "industries",
+   "industry",
+   "investment",
+   "commerce",
+   "sipcot",
+   "tidco",
+   "தொழில்"
+  ],
+  "it-digital-services": [
+   "information technology",
+   "it department",
+   "digital services",
+   "elcot",
+   "e-governance",
+   "தகவல் தொழில்நுட்பம்"
+  ],
+  "labour-skill": [
+   "labour",
+   "labor",
+   "employment",
+   "skill development",
+   "workers welfare",
+   "தொழிலாளர்"
+  ],
+  "law": [
+   "law department",
+   "legal affairs",
+   "சட்டத் துறை"
+  ],
+  "legislature": [
+   "legislative assembly",
+   "assembly secretariat",
+   "legislature",
+   "சட்டமன்றம்",
+   "sattamandram"
+  ],
+  "msme": [
+   "msme",
+   "small industries",
+   "micro small medium",
+   "குறு சிறு"
+  ],
+  "municipal-water-supply": [
+   "municipal",
+   "municipalities",
+   "corporations",
+   "water supply",
+   "local bodies",
+   "urban local bodies",
+   "நகராட்சி",
+   "குடிநீர்",
+   "nagaraatchi",
+   "kudineer"
+  ],
+  "natural-resources": [
+   "natural resources",
+   "mining",
+   "geology",
+   "minerals",
+   "கனிம"
+  ],
+  "planning-special-initiatives": [
+   "planning",
+   "special initiatives",
+   "திட்டம்"
+  ],
+  "public": [
+   "public department",
+   "protocol"
+  ],
+  "public-elections": [
+   "elections",
+   "election",
+   "தேர்தல்"
+  ],
+  "public-works": [
+   "public works",
+   "pwd",
+   "buildings",
+   "பொதுப்பணி",
+   "podhupani"
+  ],
+  "revenue-disaster-management": [
+   "revenue",
+   "revenue department",
+   "vao",
+   "village administrative officer",
+   "tahsildar",
+   "taluk",
+   "disaster",
+   "collectorate",
+   "வருவாய்",
+   "varuvaai",
+   "varuvai"
+  ],
+  "rural-development-panchayat-raj": [
+   "rural development",
+   "panchayat",
+   "panchayats",
+   "village panchayat",
+   "ஊரக வளர்ச்சி",
+   "ஊராட்சி",
+   "panchayathu",
+   "ooratchi"
+  ],
+  "school-education": [
+   "school education",
+   "schools",
+   "school",
+   "teachers",
+   "teacher",
+   "பள்ளி",
+   "பள்ளிக் கல்வி",
+   "ஆசிரியர்",
+   "palli",
+   "palli kalvi",
+   "aasiriyar",
+   "teacher posts"
+  ],
+  "social-justice": [
+   "social justice",
+   "adi dravidar",
+   "tribal welfare",
+   "sc st",
+   "ஆதிதிராவிடர்"
+  ],
+  "social-reforms": [
+   "social reforms"
+  ],
+  "social-welfare-women": [
+   "social welfare",
+   "women",
+   "noon meal",
+   "icds",
+   "anganwadi",
+   "சமூக நலன்",
+   "சத்துணவு",
+   "அங்கன்வாடி",
+   "sathunavu",
+   "anganvadi"
+  ],
+  "special-initiatives-metro": [
+   "metro",
+   "metro rail",
+   "cmrl",
+   "மெட்ரோ"
+  ],
+  "special-programme-implementation": [
+   "special programme implementation",
+   "spi"
+  ],
+  "tamil-development-information": [
+   "tamil development",
+   "information and public relations",
+   "tamil valarchi",
+   "தமிழ் வளர்ச்சி"
+  ],
+  "tourism-culture": [
+   "tourism",
+   "culture",
+   "archaeology",
+   "museums",
+   "சுற்றுலா"
+  ],
+  "transport": [
+   "transport",
+   "buses",
+   "bus",
+   "tnstc",
+   "mtc",
+   "setc",
+   "rto",
+   "போக்குவரத்து",
+   "பேருந்து",
+   "pokkuvarathu",
+   "perundhu"
+  ],
+  "water-resources": [
+   "water resources",
+   "irrigation",
+   "dams",
+   "tanks",
+   "நீர்வளம்",
+   "பாசனம்",
+   "neervalam"
+  ],
+  "youth-sports": [
+   "youth",
+   "sports",
+   "sdat",
+   "விளையாட்டு",
+   "vilayattu"
+  ]
+ }
+}

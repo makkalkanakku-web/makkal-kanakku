@@ -1,0 +1,260 @@
+section,serial,name_en,total,action,node_id,new_parent,new_kind,confidence,reason
+Secretariat Department,1(i),Adi-Dravidar and Tribal Welfare,158,match,social-justice-004-01,,,high,ADTW Secretariat; dept renamed Social Justice (R1 §2)
+Secretariat Department,1(ii),Agriculture,229,match,agriculture-005-01,,,high,"Agriculture Secretariat (R1 §3, 005-01)"
+Secretariat Department,1(iii),"Animal Husbandry, Dairying and Fisheries",132,match,animal-husbandry-fisheries-006-01,,,high,"AH, Dairying & Fisheries Secretariat (006-01)"
+Secretariat Department,1(iv),"Backward Classes, Most Backward Classes and Minorities Welfare",78,match,bc-mbc-minorities-009-01,,,high,"BC, MBC & Minorities Secretariat (009-01)"
+Secretariat Department,1(v),Commercial Taxes and Registration,100,match,commercial-taxes-registration-endowments-010-01,,,high,CT & Registration Secretariat (010-01)
+Secretariat Department,1(vi),"Co-operation, Food and Consumer Protection",187,match,cooperation-food-012-01,,,high,"Co-operation, Food & CP Secretariat (012-01)"
+Secretariat Department,1(vii),Department of Special Programme Implementation,58,match,special-programme-implementation-053-01,,,medium,Only node of Demand 53 and identical name; no separate Secretariat office node
+Secretariat Department,1(viii),Energy,51,match,energy-014-01,,,high,Energy Secretariat (014-01)
+Secretariat Department,1(ix),"Environment, Climate change and Forests",147,match,environment-forests-015-01,,,high,"Environment, CC & Forests Secretariat (015-01)"
+Secretariat Department,1(x),Finance,533,match,finance-016-01,,,high,Finance Secretariat (016-01)
+Secretariat Department,1(xi),"Handlooms, Handicrafts, Textiles and Khadi",54,match,handlooms-textiles-khadi-017-01,,,high,"Handlooms, Handicrafts, Textiles & Khadi Secretariat (017-01)"
+Secretariat Department,1(xii),Health and Family Welfare,199,match,health-019-01,,,high,Health & FW Secretariat (019-01)
+Secretariat Department,1(xiii),Higher Education,98,match,higher-education-020-01,,,high,Higher Education Secretariat (020-01)
+Secretariat Department,1(xiv),Highways and Minor Ports,92,match,highways-minor-ports-021-01,,,high,Highways & Minor Ports Secretariat (021-01)
+Secretariat Department,1(xv),"Home, Prohibition and Excise",512,match,home-prohibition-excise-022-01,,,high,"Home, Prohibition & Excise Secretariat (022-01)"
+Secretariat Department,1(xvi),Housing and Urban Development,157,match,housing-urban-development-026-01,,,high,Housing & UD Secretariat (026-01)
+Secretariat Department,1(xvii),Industries,131,match,industries-027-01,,,high,Industries Secretariat (027-01)
+Secretariat Department,1(xviii),Tourism and Culture,175,match,tourism-culture-029-01,,,high,"Tourism, Culture (& Religious Endowments) Secretariat (029-01)"
+Secretariat Department,1(xix),Information Technology,139,match,it-digital-services-031-01,,,high,IT & Digital Services Secretariat (031-01)
+Secretariat Department,1(xx),Labour and Employment,169,match,labour-skill-032-01,,,high,Labour & Employment = Labour Welfare & Skill Development Secretariat (032-01)
+Secretariat Department,1(xxi),Law,232,match,law-033-01,,,high,Law Secretariat (033-01)
+Secretariat Department,1(xxii),Municipal Administration and Water Supply,227,match,municipal-water-supply-034-01,,,high,MAWS Secretariat (034-01)
+Secretariat Department,1(xxiii),Human Resources Management,530,match,human-resources-management-035-01,,,high,HRM Secretariat (035-01)
+Secretariat Department,1(xxiv),"Planning , Development and Special Initiatives",148,match,planning-special-initiatives-036-01,,,high,"Planning, Development & SI Secretariat (036-01)"
+Secretariat Department,1(xxv),Public,4030,match,public-038-01,,,high,"Public Secretariat (038-01); 4,030 posts likely include Secretariat-wide common staff"
+Secretariat Department,1(xxvi),Public Works,209,match,public-works-039-01,,,high,PWD Secretariat (039-01)
+Secretariat Department,1(xxvii),Revenue and Disaster Management,291,match,revenue-disaster-management-041-01,,,high,Revenue & DM Secretariat (041-01)
+Secretariat Department,1(xxviii),Rural Development and Panchayat Raj,199,match,rural-development-panchayat-raj-042-01,,,high,RD&PR Secretariat (042-01)
+Secretariat Department,1(xxix),School Education,146,match,school-education-043-01,,,high,School Education Secretariat (043-01)
+Secretariat Department,1(xxx),"Micro, Small and Medium Enterprises",68,match,msme-044-01,,,high,MSME Secretariat (044-01)
+Secretariat Department,1(xxxi),Social Welfare and Women Empowerment,115,match,social-welfare-women-045-01,,,high,Social Welfare & WE Secretariat (045-01)
+Secretariat Department,1(xxxii),Tamil Development- Religious Endowments and Information,179,match,tamil-development-information-046-01,,,high,Tamil Development & Information Secretariat (046-01); 2023 label adds Religious Endowments
+Secretariat Department,1(xxxiii),Transport,79,match,transport-048-01,,,high,Transport Secretariat (048-01)
+Secretariat Department,1(xxxiv),Youth Welfare and Sports Development,24,match,youth-sports-049-01,,,high,Youth Welfare & Sports Secretariat (049-01)
+Secretariat Department,1(xxxv),State Finance Commission,105,new,finance-state-finance-commission,finance,office,medium,State Finance Commission; SFC G.O.s issued by Finance (SFC) dept (R2 §3.4); listed in Secretariat block
+Secretariat Department,1(xxxvi),Water Resources,5,match,water-resources-040-06,,,high,WRD Secretariat (040-06); dept split from PWD in 2021 hence 5 posts
+Legislative Assembly Secretariat,1-A,Legislative Assembly Secretariat,525,match,legislature,,,medium,Legislative Assembly Secretariat; dept root used because 001-01 State Legislature is a budget head (R1 §3)
+Head of Departments,2,Adi Dravidar Welfare,15790,match,social-justice-004-02,,,high,Directorate of Adi Dravidar Welfare (004-02)
+Head of Departments,3,Administration of Justice (High Court and Judicial),16507,match,administration-of-justice-003-01,,,medium,"Admin of Justice budget unit (003-01); additive with rows 51 and 65 in source HoD subtotal, so a distinct line"
+Head of Departments,4,Administrative Tribunal (Tamil Nadu),130,new,human-resources-management-tn-administrative-tribunal,human-resources-management,office,low,"Name only: service-matters tribunal, a P&AR (now HRM) subject; no node in 2025-26 books, may be residual posts"
+Head of Departments,5,Agricultural Engineering,4015,match,agriculture-005-06,,,high,Agricultural Engineering Department (005-06)
+Head of Departments,6,Agricultural Income Tax,152,new,commercial-taxes-registration-endowments-agricultural-income-tax,commercial-taxes-registration-endowments,office,medium,Name only: agricultural income tax is administered with Commercial Taxes; no 2025-26 node
+Head of Departments,7,Agricultural Marketing & Agricultural Business,2215,match,agriculture-005-03,,,high,Directorate of Agricultural Marketing & Agri Business (005-03)
+Head of Departments,8,Agriculture,14382,match,agriculture-005-02,,,high,Directorate of Agriculture (005-02)
+Head of Departments,9,Archaeology,313,match,tourism-culture-029-03,,,high,Directorate of Archaeology (029-03)
+Head of Departments,10,Archives and Historical Research,315,match,higher-education-020-05,,,high,Commissionerate of Archives and Historical Research (020-05)
+Head of Departments,11,Art and Culture,632,match,tourism-culture-029-05,,,high,Directorate of Art and Culture (029-05)
+Head of Departments,12,Audit for Milk Co-operatives,376,match,finance-016-11,,,high,Directorate of Audit for Milk Co-operatives (016-11)
+Head of Departments,13,Backward Classes and Minorities Welfare,5299,match,bc-mbc-minorities-009-02,,,medium,"Directorate of BC Welfare (009-02); row also covers minorities welfare, now 009-06 (no separate row)"
+Head of Departments,14,Backward Classes Commission,72,match,bc-mbc-minorities-009-04,,,high,Backward Classes Commission (009-04)
+Head of Departments,15,Civil Supplies and Consumer Protection,2957,match,cooperation-food-013-01,,,high,Commissionerate of Civil Supplies & CP (013-01)
+Head of Departments,16,Council for Science and Technology,23,match,higher-education-020-06,,,high,TN State Council for Science and Technology (020-06)
+Head of Departments,17,Commercial Taxes,10942,match,commercial-taxes-registration-endowments-010-02,,,high,Commissionerate of Commercial Taxes (010-02)
+Head of Departments,18,Co-operative Audit,2877,match,finance-016-07,,,high,Directorate of Co-operative Audit (016-07)
+Head of Departments,19,Co-operative Socities,3516,match,cooperation-food-012-02,,,high,Registrar of Co-operative Societies (012-02)
+Head of Departments,20,Registrar of Co-operative Societies - Housing,317,match,housing-urban-development-026-03,,,high,Registrar of Co-operative Societies (Housing) (026-03)
+Head of Departments,21,Commissionerate of Disciplinary Proceedings,124,match,human-resources-management-035-08,,,high,Commissionerate of Disciplinary Proceedings (035-08)
+Head of Departments,22,Economics and Statistics,1681,match,planning-special-initiatives-036-02,,,high,Commissionerate of Economics and Statistics (036-02)
+Head of Departments - Education,23,Collegiate Education,35354,match,higher-education-020-02,,,high,Directorate of Collegiate Education (020-02)
+Head of Departments - Education,24,Elementary Education,188941,match,school-education-043-02,,,high,Directorate of Elementary Education (043-02)
+Head of Departments - Education,25,Government Examinations,714,match,school-education-043-04,,,high,Directorate of Government Examination (043-04)
+Head of Departments - Education,26,Private Schools,109,match,school-education-043-10,,,high,Directorate of Private Schools (043-10)
+Head of Departments - Education,27,National Cadet Corps,1190,match,youth-sports-049-03,,,high,"Directorate of NCC (049-03), now under Youth Welfare & Sports"
+Head of Departments - Education,28,Non-Formal and Adult Education,41,match,school-education-043-06,,,high,Directorate of Non-Formal and Adult Education (043-06)
+Head of Departments - Education,29,School Education,189445,match,school-education-043-03,,,high,Directorate of School Education (043-03)
+Head of Departments - Education,30,"Teachers Education, Research & Training",1629,match,school-education-043-07,,,high,"Teachers Education, Research & Training = SCERT (043-07)"
+Head of Departments - Education,31,Teachers Recruitment Board,106,match,school-education-043-09,,,high,Teachers Recruitment Board (043-09)
+Head of Departments - Education,32,Technical Education,12612,match,higher-education-020-03,,,high,Directorate of Technical Education (020-03)
+Head of Departments - Education,33,Physical Education & Sports University,13,match,youth-sports-049-04,,,high,TN Physical Education and Sports University (049-04)
+Head of Departments - Education,34,Anna Institute of Management,57,new,human-resources-management-anna-institute-of-management,human-resources-management,office,medium,"Name-based: R1 §5 lists Anna Administrative Staff College under HRM; link to Anna Institute of Management assumed from name; may overlap 035-06, verify"
+Head of Departments,35,Chief Electrical Inspectorate,288,match,energy-014-02,,,high,Chief Electrical Inspectorate (014-02)
+Head of Departments,36,Employment and Training,6851,match,labour-skill-032-03,,,medium,"Directorate of Employment and Training; one office with two wings 032-03 (Training) and 032-06 (Employment) per R1 §3, row covers both"
+Head of Departments,37,Environment and Climate Change,35,match,environment-forests-015-02,,,high,Directorate of Environment and Climate Change (015-02)
+Head of Departments,38,Evaluation and Applied Research,106,match,planning-special-initiatives-036-03,,,high,Directorate of Evaluation and Applied Research (036-03)
+Head of Departments,39,Ex-servicemen Welfare,447,match,public-038-03,,,high,Directorate of Ex-Servicemen (038-03)
+Head of Departments,40,Energy Development Agency,99,match,energy-014-04,,,high,TN Energy Development Agency (014-04); absorbed into TNGECL in 2024 (R2 §1.3)
+Head of Departments,41,Industrial Safety and Health,958,match,labour-skill-032-04,,,high,Directorate of Industrial Safety and Health (032-04)
+Head of Departments,42,Fire and Rescue Services,8283,match,home-prohibition-excise-023-01,,,high,Directorate of Fire and Rescue Services (023-01)
+Head of Departments,43,Fisheries,1943,match,animal-husbandry-fisheries-007-01,,,high,Directorate of Fisheries (007-01)
+Head of Departments,44,Forests,9356,match,environment-forests-054-01,,,high,Forests Department (054-01)
+Head of Departments,45,Geology and Mining,479,match,natural-resources-055-02,,,medium,"Directorate of Geology and Mining, now under Natural Resources (055-02); industries-027-04 is the old code with no 2025-26 provision"
+Head of Departments,46,Government Data Centre,201,match,finance-016-06,,,high,Commissionerate of Government Data Centre (016-06)
+Head of Departments,47,Government Museum,327,match,tourism-culture-029-04,,,high,Directorate of Government Museum (029-04)
+Head of Departments,48,Governor's Household,168,match,governor-council-of-ministers-002-02,,,high,Governor's Household (002-02)
+Head of Departments,49,Governor's Secretariat,52,match,governor-council-of-ministers-002-01,,,high,Governor's Secretariat (002-01)
+Head of Departments,50,Handlooms and Textiles,758,match,handlooms-textiles-khadi-017-02,,,medium,"Handlooms and Textiles, since split into Commissionerates of Handlooms (017-02) and Textiles (017-03); row covers both"
+Head of Departments,51,High Court,3358,new,administration-of-justice-high-court,administration-of-justice,office,high,Madras High Court establishment; not Highways; additive with rows 3 and 65 in source subtotal
+Head of Departments,52,Human Rights Commission,111,match,public-038-06,,,high,State Human Rights Commission (038-06)
+Head of Departments - Highways,53,Designs and Investigation,171,match,highways-minor-ports-021-08,,,high,"Highways Planning, Designs & Investigation (021-08)"
+Head of Departments - Highways,54,CE (General).Highways,18025,match,highways-minor-ports-021-03,,,low,"CE (General) Highways: no own 2025-26 code; 18,025 posts fits the C&M field wing (021-03); could instead be 021-11 DG Highways, verify"
+Head of Departments - Highways,55,Highways Research Station,514,match,highways-minor-ports-021-06,,,high,Highways Research Station (021-06)
+Head of Departments - Highways,56,Highways-NABARD and Rural Roads,1363,match,highways-minor-ports-021-07,,,high,CE (Highways) NABARD and Rural Roads (021-07)
+Head of Departments - Highways,57,National HIghways,3035,match,highways-minor-ports-021-02,,,high,CE National Highways (021-02)
+Head of Departments - Highways,58,Highways-Projects,1722,match,highways-minor-ports-021-04,,,high,CE (Highways) Projects (021-04)
+Head of Departments - Highways,59,Road Sector Project,340,match,highways-minor-ports-021-05,,,high,TN Road Sector Project (021-05)
+Head of Departments,60,Hill Areas Development Programme,27,match,planning-special-initiatives-036-05,,,high,Hill Areas Development Programme (036-05)
+Head of Departments,61,Hindu Religious and Charitable Endowments,3586,match,commercial-taxes-registration-endowments-047-01,,,high,Commissionerate of HR&CE (047-01)
+Head of Departments,62,Horticulture and Plantation Crops,3310,match,agriculture-005-05,,,high,Directorate of Horticulture and Plantation Crops (005-05)
+Head of Departments,63,Industries and Commerce,2433,match,industries-027-02,,,medium,Commissionerate of Industries and Commerce (027-02); same office repeated as msme-044-02 (R1 §3)
+Head of Departments,64,Information and Public Relations,1100,match,tamil-development-information-028-02,,,high,Directorate of Information and Public Relations (028-02)
+Head of Departments,65,Judicial (Other than High Court),9974,new,administration-of-justice-subordinate-judiciary,administration-of-justice,office,high,District and subordinate courts; not Higher Education; additive with rows 3 and 51 in source subtotal
+Head of Departments,66,Internal Audit and Statutory Boards Audit,902,match,finance-016-08,,,low,"No Internal Audit node; 016-08 State Government Audit Department is the likely successor under Finance, unverified"
+Head of Departments,67,Commissionerate of Labour,2269,match,labour-skill-032-02,,,high,Commissionerate of Labour (032-02)
+Head of Departments,68,Labour-Special Industrial Tribunal,6,new,labour-skill-special-industrial-tribunal,labour-skill,office,medium,Name only: industrial tribunal under Labour; no 2025-26 node
+Head of Departments,69,Land Administration,2823,match,revenue-disaster-management-041-06,,,high,Commissionerate of Land Administration (041-06)
+Head of Departments,70,Land Reforms,550,match,revenue-disaster-management-041-03,,,high,Commissionerate of Land Reforms (041-03)
+Head of Departments,71,Legal Studies,623,match,law-033-02,,,high,Directorate of Legal Studies (033-02)
+Head of Departments,72,Local Fund Audit,1333,match,finance-016-03,,,high,Directorate of Local Fund Audit (016-03)
+Head of Departments - Medical,73,Tamilnadu Health Systems Project,5776,match,health-019-10,,,high,TN Health Systems Project (019-10)
+Head of Departments - Medical,74,Family Welfare,5692,match,health-019-05,,,high,Directorate of Family Welfare (019-05)
+Head of Departments - Medical,75,Indian Medicine and Homeopathy,4225,match,health-019-07,,,high,Directorate of Indian Medicine and Homoeopathy (019-07)
+Head of Departments - Medical,76,Medical and Rural Health Services,20052,match,health-019-02,,,high,Directorate of Medical and Rural Health Services (019-02)
+Head of Departments - Medical,77,Medical and Rural Health Services (ESI),5434,match,labour-skill-032-05,,,high,"MRHS (ESI) = Directorate of MRHS (ESIS) (032-05), budgeted under Labour not Health"
+Head of Departments - Medical,78,Medical Education,50542,match,health-019-03,,,high,Directorate of Medical Education (019-03)
+Head of Departments - Medical,79,Public Health and Preventive Medicine (including PHC),41796,match,health-019-04,,,high,Directorate of Public Health and Preventive Medicine (019-04)
+Head of Departments - Medical,80,Reproductive and Child Health Project,245,match,health-019-09,,,high,Reproductive Child Health Project (019-09)
+Head of Departments - Medical,81,State Drugs Control Administration,1429,match,health-019-06,,,medium,Drugs Control now part of TN Food Safety and Drug Administration Department (019-06)
+Head of Departments - Medical,82,State Health Transport,666,match,health-019-08,,,high,Directorate of TN State Health Transport (019-08)
+Head of Departments,83,Milk Production and Dairy Development,881,match,animal-husbandry-fisheries-008-01,,,high,Commissionerate of Milk Production and Dairy Development (008-01)
+Head of Departments,84,Minorities Commission,22,match,bc-mbc-minorities-009-05,,,high,State Minorities Commission (009-05)
+Head of Departments,85,Most Backward Classes and Denotified Communities Welfare,3401,match,bc-mbc-minorities-009-03,,,high,Directorate of MBC & DNC Welfare (009-03)
+Head of Departments,86,Motor Vehicles Maintenance,1373,match,transport-048-02,,,high,Directorate of Motor Vehicles Maintenance (048-02)
+Head of Departments,87,Municipal Administration,3623,match,municipal-water-supply-034-02,,,high,Commissionerate of Municipal Administration (034-02)
+Head of Departments,88,Pension,88,match,finance-016-09,,,high,"Directorate of Pension (016-09), not the 050-01 budget head"
+Head of Departments,89,Planning Commission (State),206,match,planning-special-initiatives-036-04,,,high,State Planning Commission (036-04)
+Head of Departments - Police,90,Civil Defence,16,match,home-prohibition-excise-022-06,,,high,Directorate of Civil Defence (022-06)
+Head of Departments - Police,91,"Commissioner of Police, Chennai",22437,match,home-prohibition-excise-022-03,,,high,"Commissioner of Police, Chennai (022-03)"
+Head of Departments - Police,92,Director General of Police,124387,match,home-prohibition-excise-022-02,,,high,Director General of Police (022-02)
+Head of Departments - Police,93,Forensic Science,606,match,home-prohibition-excise-022-09,,,high,Directorate of Forensic Science (022-09)
+Head of Departments - Police,94,Litigation,211,match,home-prohibition-excise-022-08,,,high,Directorate of Litigation (022-08)
+Head of Departments - Police,95,Police Training College,381,match,home-prohibition-excise-022-07,,,high,Police Training College (022-07)
+Head of Departments - Police,96,Prosecution (Directorate),694,match,home-prohibition-excise-022-05,,,high,Directorate of Prosecution (022-05)
+Head of Departments - Police,97,Protection of Civil Rights (IGP),296,match,home-prohibition-excise-022-04,,,high,Protection of Civil Rights (IGP) (022-04)
+Head of Departments,98,Prisions,5359,match,home-prohibition-excise-024-01,,,high,"""Prisions"" = Prisons (IGP) (024-01)"
+Head of Departments,99,Prohibition and Excise,1373,match,home-prohibition-excise-037-01,,,high,Commissionerate of Prohibition and Excise (037-01)
+Head of Departments,100,Public Libraries,3388,match,school-education-043-05,,,high,Directorate of Public Libraries (043-05)
+Head of Departments - Public Works,101,Boilers (Chief Inspector),156,new,public-works-chief-inspector-of-boilers,public-works,office,low,"Listed in Public Works sub-section; no 2025-26 node; boilers inspectorate may now sit under labour-skill, verify"
+Head of Departments - Public Works,102,Buildings (Public Works),5790,match,public-works-039-02,,,high,Public Works - Buildings (039-02)
+Head of Departments - Public Works,103,Ground Water,1214,match,water-resources-040-02,,,high,WRD - Ground Water (040-02); moved from PWD in 2021 split
+Head of Departments - Public Works,104,Institute of Water Studies,96,match,water-resources-040-05,,,high,Institute of Water Studies (040-05)
+Head of Departments - Public Works,105,Irrigation (Public Works),14723,match,water-resources-040-01,,,medium,Irrigation wing of PWD became Water Resources Department (040-01) in 2021 split
+Head of Departments - Public Works,106,Krishna Water Supply Project,160,new,water-resources-krishna-water-supply-project,water-resources,office,medium,"Krishna Water Supply Project, irrigation-side project moved to WRD in 2021 split; no node; not IAMWARM"
+Head of Departments,107,Raffles,69,new,finance-raffles,finance,office,low,Name only: likely residual staff of the former TN Raffles (state lottery); parent department unverified
+Head of Departments,108,Registration,5945,match,commercial-taxes-registration-endowments-011-01,,,high,Registration Department (011-01)
+Head of Departments,109,Rehabilitation and non-Residential Tamils,279,match,public-038-04,,,high,Commissionerate of Rehabilitation and Welfare of Non-Resident Tamils (038-04)
+Head of Departments,110,Rehabilitation of the Disabled,1511,match,differently-abled-052-02,,,high,Rehabilitation of the Disabled = Commissionerate for Welfare of Differently Abled (052-02)
+Head of Departments,111,Revenue Administration,62928,match,revenue-disaster-management-041-02,,,high,Commissionerate of Revenue Administration (041-02); 051-01 is the same office repeated (R1 §3)
+Head of Departments,112,Rural Development,31881,match,rural-development-panchayat-raj-042-02,,,high,Directorate of Rural Development and Panchayat Raj (042-02)
+Head of Departments,113,Sales Tax Appellate Tribunal,145,match,commercial-taxes-registration-endowments-010-03,,,high,Sales Tax Appellate Tribunal (010-03)
+Head of Departments,114,Seed Certification,505,match,agriculture-005-04,,,high,Directorate of Seed Certification (005-04)
+Head of Departments,115,Sericulture,1632,match,handlooms-textiles-khadi-018-02,,,high,Directorate of Sericulture (018-02)
+Head of Departments,116,Small Savings,246,match,finance-016-04,,,high,Directorate of Small Savings (016-04)
+Head of Departments,117,Social Defence,1024,match,social-welfare-women-045-02,,,high,Directorate of Social Defence (045-02)
+Head of Departments,118,Social Welfare,5932,match,social-welfare-women-045-03,,,high,Directorate of Social Welfare (045-03)
+Head of Departments,119,State Consumer Disputes Redressal Commission,276,match,cooperation-food-013-02,,,high,State Consumer Disputes Redressal Commission (013-02)
+Head of Departments,120,"District Election Officer, Corporation of Chennai",458,new,public-district-election-officer-chennai,public,office,medium,"District Election Officer, Corporation of Chennai: electoral machinery sits under Public (CEO is 038-02 in Demand 38, R1 §2); not State Election Commission; distinct office from CEO"
+Head of Departments,121,State Election Commission,62,match,rural-development-panchayat-raj-042-03,,,high,State Election Commission (042-03)
+Head of Departments,122,"State Guest Houses, Chennai & Udagamandalam",159,new,public-state-guest-houses,public,office,medium,"Name only: State Guest Houses (Chennai, Udhagamandalam), protocol function of Public Dept"
+Head of Departments,123,State Law Commission,76,match,law-033-05,,,high,State Law Commission (033-05)
+Head of Departments,124,State Legal Services Authority,246,match,administration-of-justice-003-02,,,high,TN State Legal Services Authority (003-02)
+Head of Departments,125,Sports Development Authority of Tamilnadu,543,match,youth-sports-049-02,,,high,Sports Development Authority of TN (049-02)
+Head of Departments,126,Stationery and Printing,5038,match,tamil-development-information-030-01,,,high,Directorate of Stationery and Printing (030-01)
+Head of Departments,127,Science City in Chennai,11,match,higher-education-020-08,,,high,"Science City, Chennai (020-08)"
+Head of Departments,128,Directorate of Sugar,69,match,agriculture-005-10,,,high,Directorate of Sugar (005-10)
+Head of Departments,129,Survey and Settlement,8891,match,revenue-disaster-management-041-05,,,high,Commissionerate of Survey and Settlement (041-05)
+Head of Departments,130,Science and Technology Centre,93,match,higher-education-020-07,,,high,TN Science and Technology Centre (020-07)
+Head of Departments,131,Tamil Development,429,match,tamil-development-information-046-02,,,high,Directorate of Tamil Development (046-02)
+Head of Departments,132,Directorate of Tamil Etymological Dictionary Project,16,match,tamil-development-information-046-03,,,high,Directorate of Tamil Etymological Dictionary Project (046-03)
+Head of Departments,133,Official Language (Legislation) Commission,20,match,law-033-03,,,high,State Official Language (Legislation) Commission (033-03)
+Head of Departments,134,Tamilnadu House at New Delhi,110,match,public-038-05,,,high,Tamilnadu House at New Delhi (038-05)
+Head of Departments,135,Taxation Special Tribunal,81,new,commercial-taxes-registration-endowments-taxation-special-tribunal,commercial-taxes-registration-endowments,office,medium,Name only: TN Taxation Special Tribunal hears state tax matters; no 2025-26 node
+Head of Departments,136,Tourism,326,match,tourism-culture-029-02,,,high,Directorate of Tourism (029-02)
+Head of Departments,137,Town and Country Planning,780,match,housing-urban-development-026-02,,,high,Directorate of Town and Country Planning (026-02)
+Head of Departments,138,Town Panchayat (Directorate),350,match,municipal-water-supply-034-03,,,high,Directorate of Town Panchayat (034-03)
+Head of Departments,139,Transport,3397,match,home-prohibition-excise-025-01,,,high,"Commissionerate of Transport (025-01, under Home), not Transport Secretariat"
+Head of Departments,140,Treasuries and Accounts,5457,match,finance-016-02,,,high,Directorate of Treasuries and Accounts (016-02)
+Head of Departments,141,Tribal Welfare,2108,match,social-justice-004-03,,,high,Directorate of Tribal Welfare (004-03)
+Head of Departments,142,Uniformed Services Recruitment Board,31,match,home-prohibition-excise-022-10,,,high,TN Uniformed Services Recruitment Board (022-10)
+Head of Departments,143,Urban Land Ceiling and Urban Land Tax,412,match,revenue-disaster-management-041-07,,,high,Directorate of Urban Land Ceiling & Urban Land Tax (041-07)
+Head of Departments,144,Animal Husbandry,13490,match,animal-husbandry-fisheries-006-02,,,high,Directorate of Animal Husbandry (006-02)
+Head of Departments,145,Vigilance and Anti-Corruption,903,match,human-resources-management-035-02,,,high,Directorate of Vigilance and Anti-Corruption (035-02)
+Head of Departments,146,Vigilance Commission,56,match,human-resources-management-035-03,,,high,State Vigilance Commission (035-03)
+Head of Departments,147,Directorate of Hndu Religious Institutons Audit,1,match,finance-016-12,,,high,Directorate of Hindu Religious Institutions Audit (016-12)
+Head of Departments,148,Tamil Nadu Online Gaming Authority,9,match,home-prohibition-excise-022-11,,,high,TN Online Gaming Authority (022-11)
+Other Government Employees,149,Tamil Nadu Public Service Commission,857,match,human-resources-management-035-04,,,high,TN Public Service Commission (035-04)
+Other Government Employees,150,Local Bodies Staff,99586,new,municipal-water-supply-local-bodies-staff,municipal-water-supply,local_body_group,low,"Covers both urban and rural local-body staff (R2 §3.2); MAWS chosen, RD&PR equally valid"
+Other Government Employees,151,Noon Meal Employees including Integrated Child Development Services Scheme (ICDS),282501,new,social-welfare-women-noon-meal-icds-employees,social-welfare-women,office,medium,Noon meal and ICDS (anganwadi) field workers of Social Welfare programmes (R1 §5); not the 045-04 HoD office itself
+State Public Sector Undertakings - Agriculture and Allied Group,1,Tamil Nadu Forest Plantation Corporation,236,new,environment-forests-tafcorn,environment-forests,psu,high,"TAFCORN under Environment, CC & Forests (R1 §5)"
+State Public Sector Undertakings - Agriculture and Allied Group,2,Tamil Nadu Tea Plantation Corporation,3557,new,environment-forests-tantea,environment-forests,psu,high,"TANTEA under Environment, CC & Forests (R1 §5)"
+State Public Sector Undertakings - Agriculture and Allied Group,3,Tamil Nadu Medicinal Plant Farms & Herbal Medicine Corporation,78,new,health-tampcol,health,psu,medium,TAMPCOL under Health (R2 §1.2a pointer (unverified); R1 §5 Wikipedia list)
+State Public Sector Undertakings - Agriculture and Allied Group,4,Arasu Rubber Corporation,77,new,environment-forests-arasu-rubber,environment-forests,psu,medium,Arasu Rubber under Environment & Forests (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Construction Group,5,Tamil Nadu Adi Dravidar Housing and Development Corporation,213,new,social-justice-tahdco,social-justice,psu,high,TAHDCO under Social Justice/ADTW (R1 §5)
+State Public Sector Undertakings - Construction Group,6,Tamil Nadu Police Housing Corporation,270,new,home-prohibition-excise-police-housing-corporation,home-prohibition-excise,psu,medium,TN Police Housing Corp under Home (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Construction Group,7,Tamil Nadu State Construction Corportaion Ltd,,new,public-works-state-construction-corporation,public-works,psu,medium,TN State Construction Corp under Public Works (R2 §1.2a pointer (unverified)); inactive per CAG
+State Public Sector Undertakings - Construction Group,8,Tamil Nadu Rural Housing Infrastructure Development Corporation,,new,rural-development-panchayat-raj-rural-housing-infrastructure-corporation,rural-development-panchayat-raj,psu,low,Name only (rural housing); R2 §1.2a gives no department
+State Public Sector Undertakings - Construction Group,9,Tamil Nadu Road Infrastructure Development Corporation,16,new,highways-minor-ports-road-infrastructure-corporation,highways-minor-ports,psu,medium,TN Road Infrastructure Dev Corp under Highways (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Development (Industries & Finance) Group,10,State Industries Promotion Corporation of Tamil Nadu Limited,148,new,industries-sipcot,industries,psu,medium,SIPCOT under Industries (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Development (Industries & Finance) Group,11,Tamil Nadu Power Finance and Infrastructure Development Corporation,20,new,energy-powerfin,energy,psu,medium,TN Power Finance & Infra Dev Corp under Energy (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Development (Industries & Finance) Group,12,Tamil Nadu Industrial Investment Corporation,265,new,industries-tiic,industries,psu,medium,TIIC under Industries (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Development (Industries & Finance) Group,13,Tamil Nadu Industrial Development Corporation,32,new,industries-tidco,industries,psu,high,TIDCO under Industries (R1 §5)
+State Public Sector Undertakings - Development (Industries & Finance) Group,14,Tamil Nadu Urban Finance & Infrastructure Development Corporation,21,new,municipal-water-supply-tufidco,municipal-water-supply,psu,high,"TUFIDCO under MAWS (R2 §1.2, verified S7/S8)"
+State Public Sector Undertakings - Development (Industries & Finance) Group,15,Tamil Nadu Transport Development Finance Corporation,17,new,transport-transport-development-finance-corporation,transport,psu,medium,TN Transport Development Finance Corp under Transport (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Development (Industries & Finance) Group,16,Tamil Nadu Small Industries Development Corporation,291,new,msme-sidco,msme,psu,medium,SIDCO under MSME (R2 §1.2a pointer (unverified)); distinct from TANSI
+State Public Sector Undertakings - Development (Industries & Finance) Group,17,Tamil Nadu Textiles Corporation (TNTC),28,new,handlooms-textiles-khadi-textiles-corporation,handlooms-textiles-khadi,psu,medium,TN Textiles Corp under Handlooms & Textiles (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Development (Industries & Finance) Group,18,Tamil Nadu Handloom Development Corporation,2,new,handlooms-textiles-khadi-handloom-development-corporation,handlooms-textiles-khadi,psu,medium,TN Handloom Dev Corp under Handlooms & Textiles (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Development - Others Group,19,Tamil Nadu Tourism Development Corporation,192,new,tourism-culture-ttdc,tourism-culture,psu,high,TTDC under Tourism & Culture (R1 §5)
+State Public Sector Undertakings - Development - Others Group,20,Tamil Nadu Handicrafts Development Corporation,99,new,handlooms-textiles-khadi-poompuhar-handicrafts,handlooms-textiles-khadi,psu,high,"Poompuhar (Handicrafts Dev Corp) under Handlooms, Handicrafts, Textiles & Khadi (R1 §5)"
+State Public Sector Undertakings - Development - Others Group,21,Tamil Nadu Fisheries Development Corporation,83,new,animal-husbandry-fisheries-fisheries-development-corporation,animal-husbandry-fisheries,psu,medium,"TN Fisheries Dev Corp under AH, Dairying & Fisheries (R2 §1.2a pointer (unverified))"
+State Public Sector Undertakings - Development - Others Group,22,Tamil Nadu Backward Classes Economic Development Corporation,13,new,bc-mbc-minorities-tabcedco,bc-mbc-minorities,psu,high,"TABCEDCO under BC, MBC & Minorities (R1 §5)"
+State Public Sector Undertakings - Development - Others Group,23,Tamil Nadu Corporation for Development of Women,441,new,rural-development-panchayat-raj-tncdw,rural-development-panchayat-raj,psu,medium,R1 §5 lists TNCDW under both RD&PR and Social Welfare; RD&PR per R2 §1.2a
+State Public Sector Undertakings - Development - Others Group,24,Tamil Nadu Minorities Economic Development Corporation,12,new,bc-mbc-minorities-tamco,bc-mbc-minorities,psu,medium,"TAMCO under BC, MBC & Minorities (R2 §1.2a pointer (unverified))"
+State Public Sector Undertakings - Development - Others Group,25,Tamil Nadu Skill Development Corporation,10,new,labour-skill-skill-development-corporation,labour-skill,psu,medium,TN Skill Development Corp under Labour (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Development - Others Group,26,Tamilnadu Linguistic Minorities Social and Economic Development Corporation,,new,bc-mbc-minorities-linguistic-minorities-corporation,bc-mbc-minorities,psu,low,Name only (minorities development corporation); not in R1/R2 department lists
+State Public Sector Undertakings - Manufacturing Group,27,Tamil Nadu Small Industries Corporation,202,new,msme-tansi,msme,psu,medium,TANSI under MSME (R2 §1.2a pointer (unverified)); distinct from SIDCO
+State Public Sector Undertakings - Manufacturing Group,28,Tamil Nadu Sugar Corporation,11,new,industries-sugar-corporation,industries,psu,medium,TN Sugar Corp under Industries (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Manufacturing Group,29,Tamil Nadu Salt Corporation,39,new,industries-salt-corporation,industries,psu,medium,TN Salt Corp under Industries (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Manufacturing Group,30,Electronic Corporation of Tamil Nadu,93,new,it-digital-services-elcot,it-digital-services,psu,high,ELCOT under IT & Digital Services (R1 §5)
+State Public Sector Undertakings - Manufacturing Group,31,Tamilnadu Zari Ltd.,41,new,handlooms-textiles-khadi-tn-zari,handlooms-textiles-khadi,psu,medium,TN Zari under Handlooms & Textiles (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Manufacturing Group,32,Tamil Nadu Cements Corportation Ltd.,256,new,industries-tancem,industries,psu,high,TANCEM under Industries (R1 §5)
+State Public Sector Undertakings - Manufacturing Group,33,Tamil Nadu News Print and Papers Ltd.,3257,new,industries-tnpl,industries,psu,medium,TNPL under Industries (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Manufacturing Group,34,Tamil Nadu Industrial Explosives Ltd.,,new,industries-industrial-explosives,industries,psu,medium,TN Industrial Explosives under Industries (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Mining Group,35,Tamil Nadu Minerals Ltd.,541,new,industries-tamin,industries,psu,low,TAMIN under Industries per R2 §1.2a pointer (unverified); may have moved to natural-resources with Geology & Mining
+State Public Sector Undertakings - Mining Group,36,Tamil Nadu Magnesites Ltd.,217,new,industries-tn-magnesite,industries,psu,low,TN Magnesite under Industries per R2 §1.2a pointer (unverified); may have moved to natural-resources with Geology & Mining
+State Public Sector Undertakings - Miscellaneous Group,37,Tamil Nadu Warehousing Corporation,409,new,cooperation-food-warehousing-corporation,cooperation-food,psu,medium,"TN Warehousing Corp under Co-operation, Food & CP (R2 §1.2a pointer (unverified))"
+State Public Sector Undertakings - Miscellaneous Group,38,Overseas Manpower Corporation,7,new,labour-skill-overseas-manpower-corporation,labour-skill,psu,medium,OMCL under Labour (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Miscellaneous Group,39,Pallavan Transport Consultancy Services Ltd.,3,new,transport-pallavan-transport-consultancy,transport,psu,medium,Pallavan Transport Consultancy under Transport (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Miscellaneous Group,40,Tamil Nadu Ex-Servicemen's Corporation,85,new,public-texco,public,psu,medium,TEXCO under Public (R2 §1.2a pointer (unverified)); Ex-Servicemen directorate also under Public
+State Public Sector Undertakings - Miscellaneous Group,41,Tamil Nadu Medical Services Corporation,232,new,health-tnmsc,health,psu,high,TNMSC under Health (R1 §5)
+State Public Sector Undertakings - Miscellaneous Group,42,Tamil Nadu Arasu Cable TV Corporation,225,new,it-digital-services-arasu-cable-tv,it-digital-services,psu,medium,Arasu Cable TV under IT (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Miscellaneous Group,43,Tamilnadu Working Women Hostels Corporation,2,new,social-welfare-women-working-women-hostels-corporation,social-welfare-women,psu,low,Name only (women welfare); not in R1/R2 department lists
+State Public Sector Undertakings - Miscellaneous Group,44,Tamil Nadu Water Resources Conservation and Rivers restoration Corp. Ltd.,23,new,water-resources-rivers-restoration-corporation,water-resources,psu,low,Name only (water resources conservation); not in R1/R2 department lists
+State Public Sector Undertakings - Miscellaneous Group,45,Tamil Nadu Wilderness Experiences Corporation Limited,3,new,environment-forests-wilderness-experiences-corporation,environment-forests,psu,low,Name only (forest eco-tourism); not in R1/R2 department lists
+State Public Sector Undertakings - Miscellaneous Group,46,Tamil Nadu Unmanned Aerial Vehicles Corporation Ltd.(TNUAVC),11,new,industries-tnuavc,industries,psu,low,"Name only; not in R1/R2 department lists; could be IT, verify"
+State Public Sector Undertakings - Miscellaneous Group,47,Tamil Nadu Green Climate Company,1,new,environment-forests-green-climate-company,environment-forests,psu,low,Name only (climate change); not in R1/R2 department lists
+State Public Sector Undertakings - Miscellaneous Group,48,Tamil Nadu Startup and Innovation Mission,58,new,msme-startuptn,msme,psu,low,"Name only; StartupTN believed under MSME, not in R1/R2 department lists"
+State Public Sector Undertakings - Miscellaneous Group,49,Tamil Nadu Food Processing and Agri export Promotion Corporation,4,new,agriculture-food-processing-agri-export-corporation,agriculture,psu,low,Name only (agri export); not in R1/R2 department lists
+State Public Sector Undertakings - Miscellaneous Group,50,Tamil Nadu Coir Business Development Corporation,12,new,msme-coir-business-development-corporation,msme,psu,low,"Name only; coir believed under MSME, not in R1/R2 department lists"
+State Public Sector Undertakings - Miscellaneous Group,51,Namma School Foundaton,,new,school-education-namma-school-foundation,school-education,psu,low,Name only (school foundation); not in R1/R2 department lists
+State Public Sector Undertakings - Miscellaneous Group,52,Tamilnadu Fibernet Corporation,41,new,it-digital-services-fibernet,it-digital-services,psu,low,"Name only (fibre network, IT); not in R1/R2 department lists"
+State Public Sector Undertakings - Other Transport Group,53,Poompuhar Shipping Corporation,40,new,highways-minor-ports-poompuhar-shipping,highways-minor-ports,psu,medium,Poompuhar Shipping under Highways & Minor Ports (R2 §1.2a pointer (unverified))
+State Public Sector Undertakings - Trading Group,54,Tamil Nadu Civil Supplies Corporation,7702,new,cooperation-food-tncsc,cooperation-food,psu,high,"TNCSC under Co-operation, Food & CP (R1 §5)"
+State Public Sector Undertakings - Trading Group,55,Tamil Nadu State Marketing Corporation,712,new,home-prohibition-excise-tasmac,home-prohibition-excise,psu,high,"TASMAC under Home, Prohibition & Excise (R1 §2, §5)"
+State Public Sector Undertakings - Passenger Transport,56,Metropolitan Transport Corporation (Chennai)Ltd,19520,new,transport-mtc-chennai,transport,psu,high,MTC under Transport (R1 §5)
+State Public Sector Undertakings - Passenger Transport,57,State Express Transport Corporation,4384,new,transport-setc,transport,psu,high,SETC under Transport (R1 §5)
+State Public Sector Undertakings - Passenger Transport,58,Tamilnadu State Transport Corporation-Villupuram,19114,new,transport-tnstc-villupuram,transport,psu,high,TNSTC Villupuram under Transport per task rule (transport corporations -> transport); also R2 §1.2a
+State Public Sector Undertakings - Passenger Transport,59,Tamilnadu State Transport Corporation-Kumbakonam,19057,new,transport-tnstc-kumbakonam,transport,psu,high,TNSTC Kumbakonam under Transport per task rule (transport corporations -> transport); also R2 §1.2a
+State Public Sector Undertakings - Passenger Transport,60,Tamilnadu State Transport Corporation-salem,11057,new,transport-tnstc-salem,transport,psu,high,TNSTC Salem under Transport per task rule (transport corporations -> transport); also R2 §1.2a
+State Public Sector Undertakings - Passenger Transport,61,Tamilnadu State Transport Corporation-Coimbatore,16148,new,transport-tnstc-coimbatore,transport,psu,high,TNSTC Coimbatore under Transport per task rule (transport corporations -> transport); also R2 §1.2a
+State Public Sector Undertakings - Passenger Transport,62,Tamilnadu State Transport Corporation-Madurai,13200,new,transport-tnstc-madurai,transport,psu,high,TNSTC Madurai under Transport per task rule (transport corporations -> transport); also R2 §1.2a
+State Public Sector Undertakings - Passenger Transport,63,Tamilnadu State Transport Corporation-Tirunelveli,9643,new,transport-tnstc-tirunelveli,transport,psu,high,TNSTC Tirunelveli under Transport per task rule (transport corporations -> transport); also R2 §1.2a
+Energy Group,64,Tamil Nadu Electricity Board (TANGEDCO & TANTRANSCO),81594,match,energy-tneb-ltd,,,high,TNEB incl. TANGEDCO & TANTRANSCO; TNEB Ltd holding company (R1 §4.7); alt energy-power-companies or 014-03
+Statutory Boards,65,Chennai Metropolitan Development Authority,431,match,housing-urban-development-026-04,,,high,CMDA (026-04)
+Statutory Boards,66,Tamil Nadu Housing Board,916,match,housing-urban-development-026-05,,,high,TN Housing Board (026-05)
+Statutory Boards,67,Chennai Metropolitan Water Supply and Sewerage Board,2249,match,municipal-water-supply-034-05,,,high,CMWSSB (034-05)
+Statutory Boards,68,Tamil Nadu Maritime Board,106,match,highways-minor-ports-021-09,,,high,Tamilnadu Maritime Board (021-09)
+Statutory Boards,69,Tamil Nadu Pollution Control Board,620,new,environment-forests-tnpcb,environment-forests,board,high,"TN Pollution Control Board under Environment, CC & Forests (R1 §5)"
+Statutory Boards,70,Tamil Nadu Water Supply and Drainage Board,2171,match,municipal-water-supply-034-04,,,high,TWAD Board (034-04)
+Statutory Boards,71,Tamil Nadu Khadi and Village Industries Board,248,match,handlooms-textiles-khadi-018-01,,,high,Khadi and Village Industries Board (018-01)
+Statutory Boards,72',Tamil Nadu Urban Habitat Development Board,591,match,housing-urban-development-026-06,,,high,TN Urban Habitat Development Board (026-06)

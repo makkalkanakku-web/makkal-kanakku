@@ -1,0 +1,40 @@
+/* One Assembly term beside another: who was Chief Minister, and the same four measures for each, out of ₹100.
+   No score and no opinion. Each measure is a sum over the years of the term, divided by another sum. Nothing is typed in here. */
+const PER=()=>db.periods;
+const PM=[
+ {id:'interest',part:'interest',whole:v=>v.income,h:'Interest paid',per:'Of every ₹100 of income.',f:'Interest paid ÷ income × 100'},
+ {id:'running',part:'running',whole:v=>v.income,h:'Running costs: salaries, pensions, subsidies, interest',per:'For every ₹100 of income.',f:'Running costs ÷ income × 100. Above 100 means running costs were more than income.'},
+ {id:'assets',part:'assets',whole:v=>v.running+v.assets,h:'Roads, buildings and other lasting things',per:'Of every ₹100 spent.',f:'Capital spending ÷ all spending × 100. Loans the state gave are not counted.'},
+ {id:'borrowed',part:'borrowed',whole:v=>v.running+v.assets,h:'Spending that income did not cover',per:'For every ₹100 spent.',f:'The gap ÷ all spending × 100. New loans, deposits held by the state and its own cash filled it.'}];
+const MON3=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const monthOf=s=>`${MON3[+s.slice(5)-1]} ${s.slice(0,4)}`;
+const termOf=id=>PER().terms.find(t=>t.id===id);
+const termName=t=>`${t.start}–${t.holders.at(-1).to?String(t.end+1).slice(-2):'now'}`;
+const termYears=t=>Object.keys(PER().years).map(Number).filter(y=>y>=t.start&&y<=t.end);
+/* A term still running is compared on the same months of every year. */
+const running=t=>!t.holders.at(-1).to;
+function termSums(t,same){const s={income:0,running:0,assets:0,interest:0,borrowed:0};for(const y of termYears(t)){const v=PER().years[y][same?'same':'full'];if(!v)return null;for(const k in s)s[k]+=v[k]}return s}
+const rate=(m,s)=>s[m.part]/m.whole(s)*100;
+function cmFace(h,all,big){const p=all&&cmPhoto(h);return p&&faces()?`<img class="face${big?' big1':''}" src="${esc(faces()+p.file)}" width="320" height="400" alt="${esc(h.name)}">`:`<svg class="face" viewBox="0 0 80 100" aria-hidden="true" translate="no"><rect width="80" height="100"/><text x="40" y="58" text-anchor="middle">${esc(h.name[0]+h.name.split(' ').at(-1)[0])}</text></svg>`}
+/* Portraits show only when every person on the page has one, so nobody stands out. */
+const cmPhoto=h=>h.seat?photoOf(h.seat):PER().photos[h.key];
+/* Which months the figures cover: a term still running is shorter than the title says. */
+const termSpan=(t,same)=>{const m=esc(MFULL[PER().latest.at]),z=termYears(t).at(-1);return !same?`Accounts: April ${t.start} to March ${z+1}`:running(t)?`Accounts: April to ${m} ${z}, provisional`:`Accounts: April to ${m} of each year, ${t.start} to ${z}`};
+function termCard(t,c,all,same){return `<div class="term ${c}"><h2>${esc(termName(t))}</h2><p class="span">${termSpan(t,same)}</p><ol class="holders">${t.holders.map(h=>`<li>${cmFace(h,all)}<span><b>${esc(h.name)}</b><small>${esc(monthOf(h.from))} to ${h.to?esc(monthOf(h.to)):'now'}</small></span></li>`).join('')}</ol></div>`}
+function periodsBody(a,b){const A=termOf(a),B=b&&b!==a?termOf(b):null,T=[A,B].filter(Boolean),same=T.some(running),S=T.map(t=>termSums(t,same)),L=PER().latest,p1=v=>'₹'+esc(fmt(v,1));
+ const rows=PM.map(m=>{const v=S.map(s=>rate(m,s)),mx=Math.max(...v,100),d=v.length>1?Math.round(v[1]*10)/10-Math.round(v[0]*10)/10:0;return `<div class="pmeasure"><div><h3>${esc(m.h)}</h3><p class="formula">${esc(m.f)}</p></div><div>${T.map((t,i)=>`<div class="pbar ${'ab'[i]}"><span>${esc(termName(t))}</span><i style="--w:${(v[i]/mx*100).toFixed(1)}%"></i><b>${p1(v[i])}</b></div>`).join('')}<p class="pdiff">${esc(m.per)} ${v.length>1?(Math.abs(d)<.05?'The two are the same.':`${p1(Math.abs(d))} ${d>0?'more':'less'} in ${esc(termName(B))} than in ${esc(termName(A))}.`):''}</p></div></div>`}).join('');
+ const ev=PER().events.filter(e=>T.some(t=>e.fy>=t.start&&e.fy<=t.end)&&!(same&&e.lateInYear)),ys=T.flatMap(t=>termYears(t).map(y=>({y,t}))),all=T.every(t=>t.holders.every(cmPhoto)),ph=!all?[]:[...new Map(T.flatMap(t=>t.holders).map(h=>[h.key,cmPhoto(h)])).values()].filter(Boolean),c=(v,k)=>v.cite[k]?pageLink(v.cite[k].url,'Report',v.cite[k].page):'';
+ const cards=T.map((t,i)=>termCard(t,'ab'[i],all,same)).join('');
+ return `<div class="terms${B?'':' one'}">${cards}</div>${creditLine(ph.map(p=>({...p,name:p.name||''})))}${cards.includes('<svg class="face')?SHAPES:''}
+ <section class="section before"><h2>Read these before you compare</h2><ul class="need"><li>Each new government since 2011 took office in May. The year that began that April is counted with the new term, so its first weeks belong to the government before.</li><li>The figures show what happened in those years. They do not say who caused it.</li></ul></section>
+ <section class="section"><h2>Out of every ₹100</h2><p class="sub">${same?`The present term is still running, so every year is counted only from April to ${esc(MFULL[L.at])}.`:'Every year of the term is added together, April to March.'} The month-by-month accounts are provisional.</p>${rows}</section>
+ <section class="section"><h2>What these figures can and cannot tell you</h2><p class="sub">This page gives no mark. To turn four numbers into one, somebody must decide how much each one matters. That choice is yours. Prices, Union money, court cases and older loans also move these numbers.</p><p class="sub">Schemes, services and what reached people are not compared here, because no record covers all these years in the same way.</p>
+ ${ev.length?`<details class="tablelink"><summary>Unusual events the audit reports mention</summary><p class="sub">This list is not complete. We have not yet searched every year’s report in the same way, so do not use it to compare the terms.</p><ul class="need">${ev.map(e=>`<li>${esc(e.text)} ${pageLink(e.url,e.source,e.page)}</li>`).join('')}</ul></details>`:''}
+ <details class="tablelink"><summary>See every year and its page</summary><div class="tablewrap"><table><thead><tr><th>Year from April</th>${['Income','Running costs','Capital spending','Interest','Gap'].map(x=>`<th class="r">${x}, ₹ crore</th>`).join('')}<th>Pages</th></tr></thead><tbody>${ys.map(({y})=>{const v=PER().years[y][same?'same':'full'];return `<tr><td>${esc(mFy(y))}</td>${['income','running','assets','interest','borrowed'].map(k=>`<td class="r">${esc(fmt(v[k],0))}</td>`).join('')}<td>${['income','interest','assets','borrowed'].map(k=>c(v,k)).join(' ')}</td></tr>`}).join('')}</tbody></table></div></details>
+ <p class="chartnote">Rupees are not adjusted for prices; shares of ₹100 make the terms comparable. Office dates: ${`<a href="${esc(safeHref(PER().source.url))}" target="_blank" rel="noopener noreferrer"${asPrinted}>${esc(PER().source.title)}</a>`}; ${`<a href="${esc(safeHref(PER().laterSource.url))}" target="_blank" rel="noopener noreferrer"${asPrinted}>${esc(PER().laterSource.title)}</a>`}.</p></section>`}
+const PDEF=['2016','2021'];
+function periodsPage(){if(!PER())return missing();const opt=(sel,none)=>(none?`<option value="">${none}</option>`:'')+PER().terms.map(t=>`<option value="${esc(t.id)}"${t.id===sel?' selected':''}>${esc(termName(t))}</option>`).join('');
+ return headings('Then and now','Who was Chief Minister, and what happened to the state’s money. The same four measures for everyone. We chose these measures.')+
+ `<div class="termpick"><label>Period<select id="termA">${opt(PDEF[0])}</select></label><label>Compare with<select id="termB">${opt(PDEF[1],'Nothing, show one period')}</select></label></div><div id="termOut" aria-live="polite">${periodsBody(...PDEF)}</div>`}
+function attachPeriods(){const a=byId('termA'),b=byId('termB');if(!a)return;const was=picked(),draw=()=>{picked({termA:a.value,termB:b.value});byId('termOut').innerHTML=L(periodsBody(a.value,b.value))};
+ if(was.termA&&termOf(was.termA)&&(was.termA!==PDEF[0]||was.termB!==PDEF[1])){a.value=was.termA;b.value=was.termB&&termOf(was.termB)?was.termB:'';draw()}a.onchange=b.onchange=draw}

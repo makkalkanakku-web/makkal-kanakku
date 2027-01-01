@@ -1,0 +1,104 @@
+{
+ "id": "tourism-culture",
+ "nodes": [
+  {
+   "id": "tourism-culture",
+   "name": "Tourism and Culture Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-29",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    29
+   ],
+   "note": "2025-26 name: Tourism, Culture and Religious Endowments Department; 2026-27 name unconfirmed."
+  },
+  {
+   "id": "tourism-culture-029-01",
+   "name": "Tourism, Culture and Religious Endowments Department - Secretariat",
+   "kind": "office",
+   "parent": "tourism-culture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-29",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    29
+   ],
+   "hodCode": "029-01"
+  },
+  {
+   "id": "tourism-culture-029-02",
+   "name": "Directorate of Tourism",
+   "kind": "hod",
+   "parent": "tourism-culture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-29",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    29
+   ],
+   "hodCode": "029-02"
+  },
+  {
+   "id": "tourism-culture-029-03",
+   "name": "Directorate of Archaeology",
+   "kind": "hod",
+   "parent": "tourism-culture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-29",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    29
+   ],
+   "hodCode": "029-03"
+  },
+  {
+   "id": "tourism-culture-029-04",
+   "name": "Directorate of Government Museum",
+   "kind": "hod",
+   "parent": "tourism-culture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-29",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    29
+   ],
+   "hodCode": "029-04"
+  },
+  {
+   "id": "tourism-culture-029-05",
+   "name": "Directorate of Art and Culture",
+   "kind": "hod",
+   "parent": "tourism-culture",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-29",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    29
+   ],
+   "hodCode": "029-05"
+  },
+  {
+   "id": "tourism-culture-ttdc",
+   "name": "Tamil Nadu Tourism Development Corporation",
+   "kind": "psu",
+   "parent": "tourism-culture",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+dist/site/
+.impeccable/
+data/i18n/*.missing.json
+.env*
+.dev.vars*
+.wrangler/
+*.pem
+*.key
+*.db
+*.sqlite*
+answers-local/
+vendor-build/node_modules/

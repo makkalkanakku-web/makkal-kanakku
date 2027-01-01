@@ -1,0 +1,887 @@
+[
+  {
+    "id": "minister-12",
+    "name": "C. Joseph Vijay",
+    "office": "Chief Minister",
+    "area": "Tamil Nadu",
+    "district": "Chennai",
+    "asOf": "2026-10-15",
+    "standing": "Chief Minister confirmed by Lok Bhavan",
+    "sources": [
+      {
+        "title": "Lok Bhavan, Tamil Nadu",
+        "url": "https://lokbhavan.tn.gov.in/gallery/thiru-c-joseph-vijay-honble-chief-minister-of-tamil-nadu-called-on-thiru-rajendra-vishwanath-arlekar-honble-governor-of-tamil-nadu-at-lok-bhavan-chennai-on-15-10-2026/",
+        "locator": "Chief Minister meeting dated 15 October 2026"
+      },
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 12, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 12,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Home and police, general administration and civil services, special programmes and initiatives, rural poverty and indebtedness, youth, children, older adults and people with disabilities, municipal administration, urban services and water supply"
+  },
+  {
+    "id": "minister-171",
+    "name": "R. Vinoth",
+    "office": "Minister for Agriculture – Farmers Welfare",
+    "area": "Tamil Nadu",
+    "district": "Thanjavur",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 171, 10 October 2026"
+      },
+      {
+        "title": "Tamil Nadu Government Gazette, minister name correction",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/316A_Ex_I_2026.pdf",
+        "locator": "Public Department portfolio-order erratum"
+      }
+    ],
+    "constituencyNo": 171,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Agriculture, engineering, co-operatives, horticulture, sugar and wasteland development"
+  },
+  {
+    "id": "minister-112",
+    "name": "S. Kamali",
+    "office": "Minister for Animal Husbandry",
+    "area": "Tamil Nadu",
+    "district": "Tiruppur",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 112, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 112,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Animal husbandry"
+  },
+  {
+    "id": "minister-26",
+    "name": "Dr. R. Kumar",
+    "office": "Minister for Artificial Intelligence, Information Technology and Digital Services",
+    "area": "Tamil Nadu",
+    "district": "Chennai",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 26, 10 October 2026"
+      },
+      {
+        "title": "Tamil Nadu Government Gazette, minister name correction",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/316A_Ex_I_2026.pdf",
+        "locator": "Public Department portfolio-order erratum"
+      }
+    ],
+    "constituencyNo": 26,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Artificial intelligence, information technology and digital services"
+  },
+  {
+    "id": "minister-118",
+    "name": "V. Sampathkumar",
+    "office": "Minister for Backward Classes Welfare",
+    "area": "Tamil Nadu",
+    "district": "Coimbatore",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 118, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 118,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Welfare for backward classes and denotified communities"
+  },
+  {
+    "id": "minister-38",
+    "name": "V. Gandhiraj",
+    "office": "Minister for Co-operation",
+    "area": "Tamil Nadu",
+    "district": "Ranipet",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 38, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 38,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Co-operatives"
+  },
+  {
+    "id": "minister-92",
+    "name": "D. Logesh Tamilselvan",
+    "office": "Minister for Commercial Taxes and Registration",
+    "area": "Tamil Nadu",
+    "district": "Namakkal",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 92, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 92,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Commercial taxes, registration, stamp duties and debt relief"
+  },
+  {
+    "id": "minister-195",
+    "name": "C.T.R. Nirmal Kumar",
+    "office": "Minister for Energy Resources and Law",
+    "area": "Tamil Nadu",
+    "district": "Madurai",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 195, 10 October 2026"
+      },
+      {
+        "title": "Tamil Nadu Government Gazette, minister name correction",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/347_Ex_I_2026.pdf",
+        "locator": "Public Department portfolio-order erratum"
+      }
+    ],
+    "constituencyNo": 195,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Electricity and renewable energy, law, courts, prisons, anti-corruption, elections and passports"
+  },
+  {
+    "id": "minister-210",
+    "name": "Dr. V.K. Rajeev",
+    "office": "Minister for Environment and Climate Change",
+    "area": "Tamil Nadu",
+    "district": "Ramanathapuram",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 210, 10 October 2026"
+      },
+      {
+        "title": "Tamil Nadu Government Gazette, minister name correction",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/316A_Ex_I_2026.pdf",
+        "locator": "Public Department portfolio-order erratum"
+      }
+    ],
+    "constituencyNo": 210,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Environment, pollution control and climate change"
+  },
+  {
+    "id": "minister-11",
+    "name": "Dr. N. Marie Wilson",
+    "office": "Minister for Finance, Planning and Development",
+    "area": "Tamil Nadu",
+    "district": "Chennai",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 11, 10 October 2026"
+      },
+      {
+        "title": "Tamil Nadu Government Gazette, minister name correction",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/316A_Ex_I_2026.pdf",
+        "locator": "Public Department portfolio-order erratum"
+      }
+    ],
+    "constituencyNo": 11,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Finance, pensions, planning and development"
+  },
+  {
+    "id": "minister-214",
+    "name": "A. Srinath",
+    "office": "Minister for Fisheries – Fishermen Welfare",
+    "area": "Tamil Nadu",
+    "district": "Thoothukudi",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 214, 10 October 2026"
+      },
+      {
+        "title": "Tamil Nadu Government Gazette, minister name correction",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/316A_Ex_I_2026.pdf",
+        "locator": "Public Department portfolio-order erratum"
+      }
+    ],
+    "constituencyNo": 214,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Fisheries, fisher welfare and fisheries development corporation"
+  },
+  {
+    "id": "minister-25",
+    "name": "P. Venkataramanan",
+    "office": "Minister for Food and Civil Supplies",
+    "area": "Tamil Nadu",
+    "district": "Chennai",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 25, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 25,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Food and civil supplies, consumer protection and price control"
+  },
+  {
+    "id": "minister-37",
+    "name": "R.V. Ranjith Kumar",
+    "office": "Minister for Forests",
+    "area": "Tamil Nadu",
+    "district": "Kancheepuram",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 37, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 37,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Forests"
+  },
+  {
+    "id": "minister-98",
+    "name": "M. Vijay Balaji",
+    "office": "Minister for Handlooms, Textiles and Khadi",
+    "area": "Tamil Nadu",
+    "district": "Erode",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 98, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 98,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Handlooms, textiles, khadi and village industries"
+  },
+  {
+    "id": "minister-96",
+    "name": "Dr. K.G. Arunraj",
+    "office": "Minister for Health, Medical Education and Family Welfare",
+    "area": "Tamil Nadu",
+    "district": "Namakkal",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 96, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 96,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Health, medical education and family welfare"
+  },
+  {
+    "id": "minister-188",
+    "name": "P. Viswanathan",
+    "office": "Minister for Higher Education",
+    "area": "Tamil Nadu",
+    "district": "Madurai",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 188, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 188,
+    "party": "Indian National Congress",
+    "portfolio": "Higher and technical education, electronics, science and technology"
+  },
+  {
+    "id": "minister-139",
+    "name": "S. Ramesh",
+    "office": "Minister for Hindu Religious and Charitable Endowments",
+    "area": "Tamil Nadu",
+    "district": "Tiruchirappalli",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 139, 10 October 2026"
+      },
+      {
+        "title": "Tamil Nadu Government Gazette, minister name correction",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/438_Ex_I_2026.pdf",
+        "locator": "Public Department portfolio-order erratum"
+      }
+    ],
+    "constituencyNo": 139,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Hindu religious and charitable endowments"
+  },
+  {
+    "id": "minister-155",
+    "name": "B. Rajkumar",
+    "office": "Minister for Housing and Urban Development",
+    "area": "Tamil Nadu",
+    "district": "Cuddalore",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 155, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 155,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Housing, town planning and urban development, CMDA and Urban Habitat Development Board"
+  },
+  {
+    "id": "minister-31",
+    "name": "D. Sarathkumar",
+    "office": "Minister for Human Resources Management",
+    "area": "Tamil Nadu",
+    "district": "Chengalpattu",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 31, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 31,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Human resources management and ex-servicemen’s welfare"
+  },
+  {
+    "id": "minister-205",
+    "name": "S. Keerthana",
+    "office": "Minister for Industries",
+    "area": "Tamil Nadu",
+    "district": "Virudhunagar",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 205, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 205,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Industry and investment promotion"
+  },
+  {
+    "id": "minister-183",
+    "name": "J. Mohamed Farvas",
+    "office": "Minister for Labour Welfare and Skill Development",
+    "area": "Tamil Nadu",
+    "district": "Pudukkottai",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 183, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 183,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Labour, employment and skills, population and census, weights and measures, bonded labour welfare"
+  },
+  {
+    "id": "minister-217",
+    "name": "P. Mathan Raja",
+    "office": "Minister for Micro, Small and Medium Enterprises",
+    "area": "Tamil Nadu",
+    "district": "Thoothukudi",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 217, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 217,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Micro, small and medium enterprises, including cottage industries"
+  },
+  {
+    "id": "minister-97",
+    "name": "C. Vijayalakshmi",
+    "office": "Minister for Milk and Dairy Development",
+    "area": "Tamil Nadu",
+    "district": "Namakkal",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 97, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 97,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Milk and dairy development"
+  },
+  {
+    "id": "minister-172",
+    "name": "A.M. Shahjahan",
+    "office": "Minister for Minorities Welfare",
+    "area": "Tamil Nadu",
+    "district": "Thanjavur",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 172, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 172,
+    "party": "Indian Union Muslim League",
+    "portfolio": "Minority welfare and Wakf Board"
+  },
+  {
+    "id": "minister-184",
+    "name": "Dr. T.K. Prabhu",
+    "office": "Minister for Natural Resources",
+    "area": "Tamil Nadu",
+    "district": "Sivaganga",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 184, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 184,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Mining and minerals"
+  },
+  {
+    "id": "minister-29",
+    "name": "K. Thennarasu",
+    "office": "Minister for Non-Resident Tamils Welfare",
+    "area": "Tamil Nadu",
+    "district": "Kancheepuram",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 29, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 29,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Overseas Tamils, refugees and evacuees"
+  },
+  {
+    "id": "minister-122",
+    "name": "K. Vignesh",
+    "office": "Minister for Prohibition and Excise",
+    "area": "Tamil Nadu",
+    "district": "Coimbatore",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 122, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 122,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Prohibition and excise"
+  },
+  {
+    "id": "minister-14",
+    "name": "Aadhav Arjuna",
+    "office": "Minister for Public Works and Sports Development",
+    "area": "Tamil Nadu",
+    "district": "Chennai",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 14, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 14,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Public works, buildings, highways, minor ports and sports development"
+  },
+  {
+    "id": "minister-106",
+    "name": "K.A. Sengottaiyan",
+    "office": "Minister for Revenue and Disaster Management",
+    "area": "Tamil Nadu",
+    "district": "Erode",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 106, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 106,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Revenue and district administration, disaster management, land-gift programmes and legislative affairs"
+  },
+  {
+    "id": "minister-24",
+    "name": "N. Anand",
+    "office": "Minister for Rural Development and Water Resources",
+    "area": "Tamil Nadu",
+    "district": "Chennai",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 24, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 24,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Rural development, panchayats, irrigation projects"
+  },
+  {
+    "id": "minister-16",
+    "name": "Rajmohan",
+    "office": "Minister for School Education, Tamil Development, Information and Publicity",
+    "area": "Tamil Nadu",
+    "district": "Chennai",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 16, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 16,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "School education, archaeology, Tamil language and culture, publicity, film and government printing"
+  },
+  {
+    "id": "minister-72",
+    "name": "Vanni Arasu",
+    "office": "Minister for Social Justice",
+    "area": "Tamil Nadu",
+    "district": "Viluppuram",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 72, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 72,
+    "party": "Viduthalai Chiruthaigal Katchi",
+    "portfolio": "Adi Dravidar welfare and tribal welfare"
+  },
+  {
+    "id": "minister-202",
+    "name": "K. Jagadeshwari",
+    "office": "Minister for Social Welfare and Women Empowerment",
+    "area": "Tamil Nadu",
+    "district": "Virudhunagar",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 202, 10 October 2026"
+      },
+      {
+        "title": "Tamil Nadu Government Gazette, minister name correction",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/316A_Ex_I_2026.pdf",
+        "locator": "Public Department portfolio-order erratum"
+      }
+    ],
+    "constituencyNo": 202,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Social welfare, women’s welfare, care institutions and nutrition programmes"
+  },
+  {
+    "id": "minister-234",
+    "name": "S. Rajesh Kumar",
+    "office": "Minister for Tourism",
+    "area": "Tamil Nadu",
+    "district": "Kanniyakumari",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 234, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 234,
+    "party": "Indian National Congress",
+    "portfolio": "Tourism and tourism development corporation"
+  },
+  {
+    "id": "minister-90",
+    "name": "A. Vijay Tamilan Parthiban",
+    "office": "Minister for Transport",
+    "area": "Tamil Nadu",
+    "district": "Salem",
+    "asOf": "2026-10-10",
+    "standing": "Portfolio notified in Government Gazette; October Assembly roster transcribed by Tamil Nadu Data",
+    "sources": [
+      {
+        "title": "Tamil Nadu Government Gazette, Council of Ministers and allocated subjects",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+        "locator": "G.O. Ms. No. 366, seniority and portfolio table, 30 May 2026"
+      },
+      {
+        "title": "Tamil Nadu Data’s Assembly cabinet transcription",
+        "url": "https://www.tamilnadudata.org/government/ministers/",
+        "locator": "Cabinet portfolio and constituency 90, 10 October 2026"
+      }
+    ],
+    "constituencyNo": 90,
+    "party": "Tamilaga Vettri Kazhagam",
+    "portfolio": "Public and motor vehicle transport"
+  }
+]

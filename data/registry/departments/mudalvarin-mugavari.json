@@ -1,0 +1,15 @@
+{
+ "id": "mudalvarin-mugavari",
+ "nodes": [
+  {
+   "id": "mudalvarin-mugavari",
+   "name": "Mudalvarin Mugavari Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-portal-department-list-2024"
+   ],
+   "note": "No own demand found; funding demand unknown."
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "fy": "2025-26",
+ "unit": "Rs crore",
+ "columns": {
+  "accounts_2023_24": "Accounts 2023-24",
+  "be_2024_25": "Budget estimate 2024-25",
+  "re_2024_25": "Revised estimate 2024-25",
+  "be_2025_26": "Budget estimate 2025-26"
+ },
+ "note": "Budget estimates are plans, revised estimates are mid-year updates, accounts are what was actually recorded. This is the budget presented in March 2025; it is not the latest year.",
+ "source": "tn-budget-2025-26-pub60-revenue",
+ "heads": [
+  {
+   "code": "0005",
+   "name": "Central Goods And Services Tax (CGST)",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 13982.285,
+   "be_2024_25": 15211.49,
+   "re_2024_25": 15332.7945,
+   "be_2025_26": 16891.55
+  },
+  {
+   "code": "0006",
+   "name": "State Goods And Services Tax (SGST)",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 61960.2924,
+   "be_2024_25": 73788.19,
+   "re_2024_25": 76277.12,
+   "be_2025_26": 93619.74
+  },
+  {
+   "code": "0020",
+   "name": "Corporate Tax",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 13828.96,
+   "be_2024_25": 15624.72,
+   "re_2024_25": 14900.4001,
+   "be_2025_26": 16201.59
+  },
+  {
+   "code": "0021",
+   "name": "Taxes On Income Other Than Corporate Tax",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 15970.41,
+   "be_2024_25": 17216.61,
+   "re_2024_25": 18984.4952,
+   "be_2025_26": 21617.64
+  },
+  {
+   "code": "0022",
+   "name": "Taxes On Agricultural Income",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 0.1225,
+   "be_2024_25": 0.1598,
+   "re_2024_25": 0.0978,
+   "be_2025_26": 0.0998
+  },
+  {
+   "code": "0029",
+   "name": "Land Revenue",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 256.2854,
+   "be_2024_25": 370.1086,
+   "re_2024_25": 319.1077,
+   "be_2025_26": 235.1297
+  },
+  {
+   "code": "0030",
+   "name": "Stamps And Registration Fees",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 19013.3508,
+   "be_2024_25": 23369.87,
+   "re_2024_25": 22814.79,
+   "be_2025_26": 26109.8752
+  },
+  {
+   "code": "0032",
+   "name": "Taxes On Wealth",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": -0.5,
+   "re_2024_25": 0.0792,
+   "be_2025_26": 0.0
+  },
+  {
+   "code": "0035",
+   "name": "Taxes On Immovable Property Other Than Agricultural Land",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 10.0218,
+   "be_2024_25": 13.65,
+   "re_2024_25": 12.0,
+   "be_2025_26": 12.0
+  },
+  {
+   "code": "0037",
+   "name": "Customs",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 1614.53,
+   "be_2024_25": 1015.28,
+   "re_2024_25": 2673.6791,
+   "be_2025_26": 2670.61
+  },
+  {
+   "code": "0038",
+   "name": "Union Excise Duties",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 610.97,
+   "be_2024_25": 607.08,
+   "re_2024_25": 514.2859,
+   "be_2025_26": 554.82
+  },
+  {
+   "code": "0039",
+   "name": "State Excise",
+   "group": "Tax Revenue",
+   "page": 2,
+   "accounts_2023_24": 10774.2869,
+   "be_2024_25": 12247.43,
+   "re_2024_25": 11857.0,
+   "be_2025_26": 12944.0001
+  },
+  {
+   "code": "0040",
+   "name": "Taxes On Sales, Trades, Etc.",
+   "group": "Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 60199.7959,
+   "be_2024_25": 69587.8384,
+   "re_2024_25": 65485.7881,
+   "be_2025_26": 70309.8481
+  },
+  {
+   "code": "0041",
+   "name": "Taxes On Vehicles",
+   "group": "Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 9374.6262,
+   "be_2024_25": 11559.81,
+   "re_2024_25": 11998.0402,
+   "be_2025_26": 13440.736
+  },
+  {
+   "code": "0042",
+   "name": "Taxes On Goods And Passengers",
+   "group": "Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 6.8979,
+   "be_2024_25": 4.536,
+   "re_2024_25": 0.61,
+   "be_2025_26": 0.671
+  },
+  {
+   "code": "0043",
+   "name": "Taxes And Duties On Electricity",
+   "group": "Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 5679.8443,
+   "be_2024_25": 4231.0097,
+   "re_2024_25": 3987.7951,
+   "be_2025_26": 4222.3834
+  },
+  {
+   "code": "0044",
+   "name": "Service Tax",
+   "group": "Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 8.59,
+   "be_2024_25": 1.67,
+   "re_2024_25": 1.7881,
+   "be_2025_26": 1.67
+  },
+  {
+   "code": "0045",
+   "name": "Other Taxes And Duties On Commodities And Services",
+   "group": "Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 59.3968,
+   "be_2024_25": 78.992,
+   "re_2024_25": 84.438,
+   "be_2025_26": 83.7072
+  },
+  {
+   "code": "0046",
+   "name": "Currency, Coinage And Mint",
+   "group": "Non-Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.005,
+   "re_2024_25": 0.953,
+   "be_2025_26": 0.0
+  },
+  {
+   "code": "0049",
+   "name": "Interest Receipts",
+   "group": "Non-Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 9968.7582,
+   "be_2024_25": 9694.0732,
+   "re_2024_25": 13321.8295,
+   "be_2025_26": 10747.1953
+  },
+  {
+   "code": "0050",
+   "name": "Dividends And Profits",
+   "group": "Non-Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 700.3023,
+   "be_2024_25": 607.4448,
+   "re_2024_25": 396.602,
+   "be_2025_26": 453.7013
+  },
+  {
+   "code": "0051",
+   "name": "Public Service Commission",
+   "group": "Non-Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 26.8117,
+   "be_2024_25": 47.2044,
+   "re_2024_25": 16.046,
+   "be_2025_26": 17.65
+  },
+  {
+   "code": "0055",
+   "name": "Police",
+   "group": "Non-Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 320.1083,
+   "be_2024_25": 400.5037,
+   "re_2024_25": 285.3638,
+   "be_2025_26": 287.5231
+  },
+  {
+   "code": "0056",
+   "name": "Jails",
+   "group": "Non-Tax Revenue",
+   "page": 3,
+   "accounts_2023_24": 5.4846,
+   "be_2024_25": 4.708,
+   "re_2024_25": 4.7443,
+   "be_2025_26": 4.7443
+  },
+  {
+   "code": "0058",
+   "name": "Stationery And Printing",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 41.6953,
+   "be_2024_25": 32.8692,
+   "re_2024_25": 32.6046,
+   "be_2025_26": 32.2398
+  },
+  {
+   "code": "0059",
+   "name": "Public Works",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 30.537,
+   "be_2024_25": 32.0237,
+   "re_2024_25": 36.5154,
+   "be_2025_26": 33.3666
+  },
+  {
+   "code": "0070",
+   "name": "Other Administrative Services",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 1758.2907,
+   "be_2024_25": 6365.9261,
+   "re_2024_25": 3328.1331,
+   "be_2025_26": 1362.294
+  },
+  {
+   "code": "0071",
+   "name": "Contributions & Recoveries Towards Pension & Other",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 47.1558,
+   "be_2024_25": 42.1633,
+   "re_2024_25": 42.8748,
+   "be_2025_26": 42.2544
+  },
+  {
+   "code": "0075",
+   "name": "Miscellaneous General Services",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 2723.552,
+   "be_2024_25": 1364.1276,
+   "re_2024_25": 1900.931,
+   "be_2025_26": 1740.4251
+  },
+  {
+   "code": "0202",
+   "name": "Education, Sports, Art And Culture",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 1470.0022,
+   "be_2024_25": 2263.4414,
+   "re_2024_25": 565.2532,
+   "be_2025_26": 2315.9522
+  },
+  {
+   "code": "0210",
+   "name": "Medical And Public Health",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 2635.0512,
+   "be_2024_25": 2019.0126,
+   "re_2024_25": 2039.9341,
+   "be_2025_26": 2065.7681
+  },
+  {
+   "code": "0211",
+   "name": "Family Welfare",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 266.5842,
+   "be_2024_25": 253.256,
+   "re_2024_25": 267.8672,
+   "be_2025_26": 293.7735
+  },
+  {
+   "code": "0215",
+   "name": "Water Supply And Sanitation",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 91.4489,
+   "be_2024_25": 1.0517,
+   "re_2024_25": 20.031,
+   "be_2025_26": 16.2829
+  },
+  {
+   "code": "0216",
+   "name": "Housing",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 368.302,
+   "be_2024_25": 215.8477,
+   "re_2024_25": 268.8215,
+   "be_2025_26": 285.692
+  },
+  {
+   "code": "0217",
+   "name": "Urban Development",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 1469.3815,
+   "be_2024_25": 1954.9884,
+   "re_2024_25": 1776.6266,
+   "be_2025_26": 1852.976
+  },
+  {
+   "code": "0220",
+   "name": "Information And Publicity",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 8.8581,
+   "be_2024_25": 13.9599,
+   "re_2024_25": 13.97,
+   "be_2025_26": 14.1823
+  },
+  {
+   "code": "0230",
+   "name": "Labour And Employment",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 276.2732,
+   "be_2024_25": 175.1449,
+   "re_2024_25": 184.0492,
+   "be_2025_26": 187.2173
+  },
+  {
+   "code": "0235",
+   "name": "Social Security And Welfare",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 297.6572,
+   "be_2024_25": 113.558,
+   "re_2024_25": 134.317,
+   "be_2025_26": 117.6489
+  },
+  {
+   "code": "0250",
+   "name": "Other Social Services",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 296.2393,
+   "be_2024_25": 367.0771,
+   "re_2024_25": 360.5538,
+   "be_2025_26": 415.9882
+  },
+  {
+   "code": "0401",
+   "name": "Crop Husbandry",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 180.5716,
+   "be_2024_25": 180.1167,
+   "re_2024_25": 205.2815,
+   "be_2025_26": 216.1897
+  },
+  {
+   "code": "0403",
+   "name": "Animal Husbandry",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 15.3563,
+   "be_2024_25": 15.6733,
+   "re_2024_25": 31.5278,
+   "be_2025_26": 20.7357
+  },
+  {
+   "code": "0404",
+   "name": "Dairy Development",
+   "group": "Non-Tax Revenue",
+   "page": 4,
+   "accounts_2023_24": 9.3635,
+   "be_2024_25": 13.5513,
+   "re_2024_25": 9.8077,
+   "be_2025_26": 9.9109
+  },
+  {
+   "code": "0405",
+   "name": "Fisheries",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 24.1666,
+   "be_2024_25": 19.0968,
+   "re_2024_25": 19.7597,
+   "be_2025_26": 19.5231
+  },
+  {
+   "code": "0406",
+   "name": "Forestry And Wild Life",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 101.066,
+   "be_2024_25": 100.7747,
+   "re_2024_25": 82.1009,
+   "be_2025_26": 85.707
+  },
+  {
+   "code": "0407",
+   "name": "Plantations",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 0.0034,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.03,
+   "be_2025_26": 0.032
+  },
+  {
+   "code": "0408",
+   "name": "Food Storage And Warehousing",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 0.067,
+   "be_2024_25": 0.053,
+   "re_2024_25": 5.3855,
+   "be_2025_26": 5.053
+  },
+  {
+   "code": "0415",
+   "name": "Agricultural Research And Education",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 1.7707,
+   "be_2024_25": 0.001,
+   "re_2024_25": 0.003,
+   "be_2025_26": 0.0035
+  },
+  {
+   "code": "0425",
+   "name": "Co-Operation",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 32.254,
+   "be_2024_25": 249.9319,
+   "re_2024_25": 375.5051,
+   "be_2025_26": 383.8646
+  },
+  {
+   "code": "0435",
+   "name": "Other Agricultural Programmes",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 93.2633,
+   "be_2024_25": 89.6322,
+   "re_2024_25": 94.6765,
+   "be_2025_26": 95.628
+  },
+  {
+   "code": "0515",
+   "name": "Other Rural Development Programmes",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 226.525,
+   "be_2024_25": 12.4328,
+   "re_2024_25": 13.252,
+   "be_2025_26": 10.4478
+  },
+  {
+   "code": "0551",
+   "name": "Hill Areas",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 0.0093,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "code": "0701",
+   "name": "Major And Medium Irrigation",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 126.2395,
+   "be_2024_25": 141.3935,
+   "re_2024_25": 162.0298,
+   "be_2025_26": 156.962
+  },
+  {
+   "code": "0702",
+   "name": "Minor Irrigation",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 3.7114,
+   "be_2024_25": 3.4973,
+   "re_2024_25": 4.0268,
+   "be_2025_26": 3.0465
+  },
+  {
+   "code": "0801",
+   "name": "Power",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 1.6783,
+   "be_2024_25": 0.002,
+   "re_2024_25": 0.0021,
+   "be_2025_26": 0.0021
+  },
+  {
+   "code": "0802",
+   "name": "Petroleum",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 0.0136,
+   "be_2024_25": 0.01,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "code": "0810",
+   "name": "Non-Conventional Sources Of Energy",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 3.9181,
+   "be_2024_25": 0.1852,
+   "re_2024_25": 0.5507,
+   "be_2025_26": 0.5551
+  },
+  {
+   "code": "0851",
+   "name": "Village And Small Industries",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 68.8788,
+   "be_2024_25": 46.6888,
+   "re_2024_25": 97.7729,
+   "be_2025_26": 54.2066
+  },
+  {
+   "code": "0852",
+   "name": "Industries",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 93.8452,
+   "be_2024_25": 0.3981,
+   "re_2024_25": 1.0284,
+   "be_2025_26": 0.3537
+  },
+  {
+   "code": "0853",
+   "name": "Non-Ferrous Mining And Metallurgical Industries",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 1550.2434,
+   "be_2024_25": 3354.0283,
+   "re_2024_25": 1544.568,
+   "be_2025_26": 4979.8965
+  },
+  {
+   "code": "0875",
+   "name": "Other Industries",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 0.3485,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "code": "1051",
+   "name": "Ports And Light Houses",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 4.39,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "code": "1054",
+   "name": "Roads And Bridges",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 397.845,
+   "be_2024_25": 308.9972,
+   "re_2024_25": 341.2534,
+   "be_2025_26": 355.8361
+  },
+  {
+   "code": "1056",
+   "name": "Inland Water Transport",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 0.2946,
+   "be_2024_25": 0.8215,
+   "re_2024_25": 0.8215,
+   "be_2025_26": 0.8315
+  },
+  {
+   "code": "1452",
+   "name": "Tourism",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 0.9328,
+   "be_2024_25": 0.63,
+   "re_2024_25": 1.1155,
+   "be_2025_26": 0.63
+  },
+  {
+   "code": "1456",
+   "name": "Civil Supplies",
+   "group": "Non-Tax Revenue",
+   "page": 5,
+   "accounts_2023_24": 16.2349,
+   "be_2024_25": 15.9413,
+   "re_2024_25": 19.4829,
+   "be_2025_26": 15.9457
+  },
+  {
+   "code": "1475",
+   "name": "Other General Economic Services",
+   "group": "Non-Tax Revenue",
+   "page": 6,
+   "accounts_2023_24": 148.3513,
+   "be_2024_25": 205.5757,
+   "re_2024_25": 115.6911,
+   "be_2025_26": 116.3433
+  },
+  {
+   "code": "1601",
+   "name": "Grants-In-Aid From Central Government",
+   "group": "Grants-In-Aid And Contributions",
+   "page": 6,
+   "accounts_2023_24": 25342.1571,
+   "be_2024_25": 23354.2201,
+   "re_2024_25": 20538.4027,
+   "be_2025_26": 23834.1057
+  }
+ ]
+}

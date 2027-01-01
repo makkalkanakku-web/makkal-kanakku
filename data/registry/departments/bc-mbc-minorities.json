@@ -1,0 +1,163 @@
+{
+ "id": "bc-mbc-minorities",
+ "nodes": [
+  {
+   "id": "bc-mbc-minorities",
+   "name": "Backward Classes, Most Backward Classes and Minorities Welfare Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-09",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    9
+   ]
+  },
+  {
+   "id": "bc-mbc-minorities-009-01",
+   "name": "Backward Classes, Most Backward Classes and Minorities Welfare Department - Secretariat",
+   "kind": "office",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-09",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    9
+   ],
+   "hodCode": "009-01"
+  },
+  {
+   "id": "bc-mbc-minorities-009-02",
+   "name": "Directorate of Backward Classes Welfare",
+   "kind": "hod",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-09",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    9
+   ],
+   "hodCode": "009-02"
+  },
+  {
+   "id": "bc-mbc-minorities-009-03",
+   "name": "Directorate of Most Backward Classes & Denotified Communities Welfare",
+   "kind": "hod",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-09",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    9
+   ],
+   "hodCode": "009-03"
+  },
+  {
+   "id": "bc-mbc-minorities-009-04",
+   "name": "Backward Classes Commission",
+   "kind": "hod",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-09",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    9
+   ],
+   "hodCode": "009-04"
+  },
+  {
+   "id": "bc-mbc-minorities-009-05",
+   "name": "State Minorities Commission",
+   "kind": "hod",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-09",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    9
+   ],
+   "hodCode": "009-05"
+  },
+  {
+   "id": "bc-mbc-minorities-009-06",
+   "name": "Directorate of Minorities Welfare",
+   "kind": "hod",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-09"
+   ],
+   "demand": [
+    9
+   ],
+   "hodCode": "009-06"
+  },
+  {
+   "id": "bc-mbc-minorities-009-07",
+   "name": "Tamil Nadu Waqf Tribunal",
+   "kind": "hod",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-09"
+   ],
+   "demand": [
+    9
+   ],
+   "hodCode": "009-07"
+  },
+  {
+   "id": "bc-mbc-minorities-waqf-board",
+   "name": "Tamil Nadu Waqf Board",
+   "kind": "board",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-minorities-policy-note-2023-24"
+   ]
+  },
+  {
+   "id": "bc-mbc-minorities-tabcedco",
+   "name": "Tamil Nadu Backward Classes Economic Development Corporation",
+   "kind": "psu",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "bc-mbc-minorities-tamco",
+   "name": "Tamil Nadu Minorities Economic Development Corporation",
+   "kind": "psu",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TAMCO under BC, MBC & Minorities (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "bc-mbc-minorities-linguistic-minorities-corporation",
+   "name": "Tamilnadu Linguistic Minorities Social and Economic Development Corporation",
+   "kind": "psu",
+   "parent": "bc-mbc-minorities",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only (minorities development corporation); not in R1/R2 department lists"
+  }
+ ]
+}

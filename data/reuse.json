@@ -1,0 +1,45 @@
+{
+ "note": "What each publisher says about reuse, by web host. Read on 31 December 2026 with AI help; no person has checked it. A host that is not listed counts as not_checked. Details: docs/SOURCES_FULL.md.",
+ "order": ["permission_required", "unclear", "not_found", "not_checked", "free_with_conditions", "open_licence"],
+ "meaning": {
+  "permission_required": "The publisher asks for permission first",
+  "unclear": "We looked. The terms are not clear, limit copying, or the site did not answer",
+  "not_found": "We looked and found no reuse terms",
+  "not_checked": "Nobody has looked yet",
+  "free_with_conditions": "The publisher allows reuse if its conditions are kept, such as naming the source",
+  "open_licence": "An open licence covers it"
+ },
+ "hosts": {
+  "ejalshakti.gov.in": "permission_required",
+  "jaljeevanmission.gov.in": "permission_required",
+  "ncrb.mha.gov.in": "permission_required",
+  "lokbhavan.tn.gov.in": "permission_required",
+  "tiruvallur.nic.in": "permission_required",
+  "dindigul.nic.in": "permission_required",
+  "dipr.tn.gov.in": "unclear",
+  "indianexpress.com": "permission_required",
+  "ianslive.in": "permission_required",
+  "indiablooms.com": "permission_required",
+  "etvbharat.com": "permission_required",
+  "karuvoolam.tn.gov.in": "not_found",
+  "tamilnadudata.org": "not_found",
+  "images.assettype.com": "unclear",
+  "sansad.in": "not_found",
+  "mospi.gov.in": "not_found",
+  "morth.gov.in": "not_found",
+  "pib.gov.in": "unclear",
+  "cag.gov.in": "free_with_conditions",
+  "d1jmc0u14z2tmp.cloudfront.net": "free_with_conditions",
+  "tntrack.org": "free_with_conditions",
+  "en.wikipedia.org": "open_licence"
+ },
+ "publishers": {
+  "d1jmc0u14z2tmp.cloudfront.net": "Comptroller and Auditor General of India (file host)",
+  "d7i5wg8xwe4hf.cloudfront.net": "Owner of this file host not confirmed",
+  "images.assettype.com": "File host used by newspapers (DT Next, Daily Thanthi)"
+ },
+ "files": {
+  "detection.json": {"status": "permission_required", "from": ["ejalshakti.gov.in"], "why": "Holds tap-water figures from the Jal Jeevan Mission. Permission asked by email on 30 December 2026; no reply yet"},
+  "sectors.json": {"status": "permission_required", "from": ["jaljeevanmission.gov.in"], "why": "Holds one Jal Jeevan Mission tap figure, read through the Press Information Bureau. Permission asked by email on 30 December 2026; no reply yet"}
+ }
+}

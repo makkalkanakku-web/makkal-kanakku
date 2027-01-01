@@ -1,0 +1,264 @@
+section,serial,name_en,total,action,node_id,new_parent,new_kind,confidence,reason
+Secretariat Department,1(i),Adi-Dravidar and Tribal Welfare,160,match,social-justice-004-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(ii),Agriculture,232,match,agriculture-005-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(iii),"Animal Husbandry, Dairying and Fisheries",132,match,animal-husbandry-fisheries-006-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(iv),"Backward Classes, Most Backward Classes and Minorities Welfare",78,match,bc-mbc-minorities-009-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(v),Commercial Taxes and Registration,100,match,commercial-taxes-registration-endowments-010-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(vi),"Co-operation, Food and Consumer Protection",187,match,cooperation-food-012-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(vii),Department of Special Programme Implementation,58,match,special-programme-implementation-053-01,,,medium,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(viii),Energy,51,match,energy-014-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(ix),"Environment, Climate change and Forests",147,match,environment-forests-015-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(x),Finance,535,match,finance-016-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xi),"Handlooms, Handicrafts, Textiles and Khadi",54,match,handlooms-textiles-khadi-017-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xii),Health and Family Welfare,199,match,health-019-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xiii),Higher Education,98,match,higher-education-020-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xiv),Highways and Minor Ports,93,match,highways-minor-ports-021-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xv),"Home, Prohibition and Excise",512,match,home-prohibition-excise-022-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xvi),Housing and Urban Development,158,match,housing-urban-development-026-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xvii),Industries,134,match,industries-027-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xviii),Tourism and Culture,175,match,tourism-culture-029-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xix),Information Technology,139,match,it-digital-services-031-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xx),Labour and Employment,169,match,labour-skill-032-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxi),Law,232,match,law-033-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxii),Municipal Administration and Water Supply,227,match,municipal-water-supply-034-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxiii),Human Resources Management,530,match,human-resources-management-035-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxiv),"Planning , Development and Special Initiatives",148,match,planning-special-initiatives-036-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxv),Public,4065,match,public-038-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxvi),Public Works,209,match,public-works-039-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxvii),Revenue and Disaster Management,291,match,revenue-disaster-management-041-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxviii),Rural Development and Panchayat Raj,199,match,rural-development-panchayat-raj-042-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxix),School Education,146,match,school-education-043-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxx),"Micro, Small and Medium Enterprises",68,match,msme-044-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxxi),Social Welfare and Women Empowerment,115,match,social-welfare-women-045-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxxii),Tamil Development- Religious Endowments and Information,179,match,tamil-development-information-046-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxxiii),Transport,79,match,transport-048-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxxiv),Youth Welfare and Sports Development,24,match,youth-sports-049-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxxv),State Finance Commission,105,match,finance-state-finance-commission,,,medium,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxxvi),Water Resources,5,match,water-resources-040-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Secretariat Department,1(xxxvii),Natural Resources,15,match,natural-resources-055-01,,,high,Natural Resources Secretariat (055-01); new row in this edition
+Legislative Assembly Secretariat,1-A,Legislative Assembly Secretariat,525,match,legislature,,,medium,Same row as the 2024-25 edition; mapping carried over. Figures from the text layer (OCR missed this row); identical to the previous edition
+Head of Departments,2,Adi Dravidar Welfare,15805,match,social-justice-004-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,3,Administration of Justice (High Court and Judicial),16507,match,administration-of-justice-003-01,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,4,Administrative Tribunal (Tamil Nadu),130,match,human-resources-management-tn-administrative-tribunal,,,low,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,5,Agricultural Engineering,4015,match,agriculture-005-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,6,Agricultural Income Tax,152,match,commercial-taxes-registration-endowments-agricultural-income-tax,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,7,Agricultural Marketing & Agricultural Business,2218,match,agriculture-005-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,8,Agriculture,14382,match,agriculture-005-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,9,Archaeology,324,match,tourism-culture-029-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,10,Archives and Historical Research,315,match,higher-education-020-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,11,Art and Culture,632,match,tourism-culture-029-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,12,Audit for Milk Co-operatives,376,match,finance-016-11,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,13,Backward Classes and Minorities Welfare,5312,match,bc-mbc-minorities-009-02,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,14,Backward Classes Commission,72,match,bc-mbc-minorities-009-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,15,Civil Supplies and Consumer Protection,2957,match,cooperation-food-013-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,16,Council for Science and Technology,23,match,higher-education-020-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,17,Commercial Taxes,10963,match,commercial-taxes-registration-endowments-010-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,18,Co-operative Audit,2877,match,finance-016-07,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,19,Co-operative Socities,3516,match,cooperation-food-012-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,20,Registrar of Co-operative Societies - Housing,317,match,housing-urban-development-026-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,21,Commissionerate of Disciplinary Proceedings,124,match,human-resources-management-035-08,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,22,Economics and Statistics,1681,match,planning-special-initiatives-036-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,23,Collegiate Education,35362,match,higher-education-020-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,24,Elementary Education,189055,match,school-education-043-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,25,Government Examinations,714,match,school-education-043-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,26,Private Schools,109,match,school-education-043-10,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,27,National Cadet Corps,1190,match,youth-sports-049-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,28,Non-Formal and Adult Education,41,match,school-education-043-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,29,School Education,189447,match,school-education-043-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,30,"Teachers Education, Research & Training",1629,match,school-education-043-07,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,31,Teachers Recruitment Board,106,match,school-education-043-09,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,32,Technical Education,12612,match,higher-education-020-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,33,Physical Education & Sports University,13,match,youth-sports-049-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Education,34,Anna Institute of Management,57,match,human-resources-management-anna-institute-of-management,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,35,Chief Electrical Inspectorate,288,match,energy-014-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,36,Employment and Training,6858,match,labour-skill-032-03,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,37,Environment and Climate Change,35,match,environment-forests-015-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,38,Evaluation and Applied Research,106,match,planning-special-initiatives-036-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,39,Ex-servicemen Welfare,447,match,public-038-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,40,Energy Development Agency,99,match,energy-014-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,41,Industrial Safety and Health,958,match,labour-skill-032-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,42,Fire and Rescue Services,8407,match,home-prohibition-excise-023-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,43,Fisheries,1943,match,animal-husbandry-fisheries-007-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,44,Forests,9370,match,environment-forests-054-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,45,Geology and Mining,479,match,natural-resources-055-02,,,medium,Same row as the 2024-25 edition; mapping carried over. Open question: a second node of the same name exists under Industries (industries-027-04); see docs/OPEN_SOURCE_READINESS.md
+Head of Departments,46,Government Data Centre,201,match,finance-016-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,47,Government Museum,333,match,tourism-culture-029-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,48,Governor's Household,168,match,governor-council-of-ministers-002-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,49,Governor's Secretariat,52,match,governor-council-of-ministers-002-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,50,Handlooms and Textiles,758,match,handlooms-textiles-khadi-017-02,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,51,High Court,3378,match,administration-of-justice-high-court,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,52,Human Rights Commission,111,match,public-038-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Highways,53,Designs and Investigation,171,match,highways-minor-ports-021-08,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Highways,54,CE (General).Highways,18025,match,highways-minor-ports-021-03,,,low,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Highways,55,Highways Research Station,514,match,highways-minor-ports-021-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Highways,56,Highways-NABARD and Rural Roads,1363,match,highways-minor-ports-021-07,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Highways,57,National HIghways,3035,match,highways-minor-ports-021-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Highways,58,Highways-Projects,1722,match,highways-minor-ports-021-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Highways,59,Road Sector Project,340,match,highways-minor-ports-021-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,60,Hill Areas Development Programme,27,match,planning-special-initiatives-036-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,61,Hindu Religious and Charitable Endowments,3591,match,commercial-taxes-registration-endowments-047-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,62,Horticulture and Plantation Crops,3310,match,agriculture-005-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,63,Industries and Commerce,2433,match,industries-027-02,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,64,Information and Public Relations,1102,match,tamil-development-information-028-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,65,Judicial (Other than High Court),10218,match,administration-of-justice-subordinate-judiciary,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,66,Internal Audit and Statutory Boards Audit,902,match,finance-016-08,,,low,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,67,Commissionerate of Labour,2269,match,labour-skill-032-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,68,Labour-Special Industrial Tribunal,6,match,labour-skill-special-industrial-tribunal,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,69,Land Administration,5243,match,revenue-disaster-management-041-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,70,Land Reforms,550,match,revenue-disaster-management-041-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,71,Legal Studies,623,match,law-033-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,72,Local Fund Audit,1333,match,finance-016-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,73,Tamilnadu Health Systems Project,5776,match,health-019-10,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,74,Family Welfare,5692,match,health-019-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,75,Indian Medicine and Homeopathy,4225,match,health-019-07,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,76,Medical and Rural Health Services,20052,match,health-019-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,77,Medical and Rural Health Services (ESI),5434,match,labour-skill-032-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,78,Medical Education,50630,match,health-019-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,79,Public Health and Preventive Medicine (including PHC),41796,match,health-019-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,80,Reproductive and Child Health Project,245,match,health-019-09,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,81,State Drugs Control Administration,1429,match,health-019-06,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Medical,82,State Health Transport,666,match,health-019-08,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,83,Milk Production and Dairy Development,881,match,animal-husbandry-fisheries-008-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,84,Minorities Commission,22,match,bc-mbc-minorities-009-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,85,Most Backward Classes and Denotified Communities Welfare,3412,match,bc-mbc-minorities-009-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,86,Motor Vehicles Maintenance,1373,match,transport-048-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,87,Municipal Administration,3623,match,municipal-water-supply-034-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,88,Pension,88,match,finance-016-09,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,89,Planning Commission (State),208,match,planning-special-initiatives-036-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Police,90,Civil Defence,16,match,home-prohibition-excise-022-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Police,91,"Commissioner of Police, Chennai",22440,match,home-prohibition-excise-022-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Police,92,Director General of Police,124536,match,home-prohibition-excise-022-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Police,93,Forensic Science,606,match,home-prohibition-excise-022-09,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Police,94,Litigation,211,match,home-prohibition-excise-022-08,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Police,95,Police Training College,381,match,home-prohibition-excise-022-07,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Police,96,Prosecution (Directorate),694,match,home-prohibition-excise-022-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Police,97,Protection of Civil Rights (IGP),296,match,home-prohibition-excise-022-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,98,Prisions,5359,match,home-prohibition-excise-024-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,99,Prohibition and Excise,1374,match,home-prohibition-excise-037-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,100,Public Libraries,3416,match,school-education-043-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Public Works,101,Boilers (Chief Inspector),156,match,public-works-chief-inspector-of-boilers,,,low,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Public Works,102,Buildings (Public Works),5797,match,public-works-039-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Public Works,103,Ground Water,1214,match,water-resources-040-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Public Works,104,Institute of Water Studies,96,match,water-resources-040-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Public Works,105,Irrigation (Public Works),14723,match,water-resources-040-01,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments - Public Works,106,Krishna Water Supply Project,160,match,water-resources-krishna-water-supply-project,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,107,Raffles,69,match,finance-raffles,,,low,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,108,Registration,5961,match,commercial-taxes-registration-endowments-011-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,109,Rehabilitation and non-Residential Tamils,279,match,public-038-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,110,Rehabilitation of the Disabled,1511,match,differently-abled-052-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,111,Revenue Administration,63086,match,revenue-disaster-management-041-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,112,Rural Development,31881,match,rural-development-panchayat-raj-042-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,113,Sales Tax Appellate Tribunal,145,match,commercial-taxes-registration-endowments-010-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,114,Seed Certification,505,match,agriculture-005-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,115,Sericulture,1632,match,handlooms-textiles-khadi-018-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,116,Small Savings,246,match,finance-016-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,117,Social Defence,1024,match,social-welfare-women-045-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,118,Social Welfare,5950,match,social-welfare-women-045-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,119,State Consumer Disputes Redressal Commission,276,match,cooperation-food-013-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,120,"District Election Officer, Corporation of Chennai",458,match,public-district-election-officer-chennai,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,121,State Election Commission,62,match,rural-development-panchayat-raj-042-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,122,"State Guest Houses, Chennai & Udagamandalam",159,match,public-state-guest-houses,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,123,State Law Commission,76,match,law-033-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,124,State Legal Services Authority,246,match,administration-of-justice-003-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,125,Sports Development Authority of Tamilnadu,543,match,youth-sports-049-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,126,Stationery and Printing,5038,match,tamil-development-information-030-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,127,Science City in Chennai,11,match,higher-education-020-08,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,128,Directorate of Sugar,69,match,agriculture-005-10,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,129,Survey and Settlement,8891,match,revenue-disaster-management-041-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,130,Science and Technology Centre,93,match,higher-education-020-07,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,131,Tamil Development,429,match,tamil-development-information-046-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,132,Directorate of Tamil Etymological Dictionary Project,16,match,tamil-development-information-046-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,133,Official Language (Legislation) Commission,20,match,law-033-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,134,Tamilnadu House at New Delhi,111,match,public-038-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,135,Taxation Special Tribunal,81,match,commercial-taxes-registration-endowments-taxation-special-tribunal,,,medium,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,136,Tourism,326,match,tourism-culture-029-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,137,Town and Country Planning,780,match,housing-urban-development-026-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,138,Town Panchayat (Directorate),350,match,municipal-water-supply-034-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,139,Transport,3397,match,home-prohibition-excise-025-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,140,Treasuries and Accounts,5458,match,finance-016-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,141,Tribal Welfare,2108,match,social-justice-004-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,142,Uniformed Services Recruitment Board,31,match,home-prohibition-excise-022-10,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,143,Urban Land Ceiling and Urban Land Tax,412,match,revenue-disaster-management-041-07,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,144,Animal Husbandry,13497,match,animal-husbandry-fisheries-006-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,145,Vigilance and Anti-Corruption,903,match,human-resources-management-035-02,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,146,Vigilance Commission,56,match,human-resources-management-035-03,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,147,Directorate of Hndu Religious Institutons Audit,1,match,finance-016-12,,,high,Same row as the 2024-25 edition; mapping carried over
+Head of Departments,148,Tamil Nadu Online Gaming Authority,10,match,home-prohibition-excise-022-11,,,high,Same row as the 2024-25 edition; mapping carried over
+Other Government Employees,149,Tamil Nadu Public Service Commission,857,match,human-resources-management-035-04,,,high,"Same body as the 2024-25 edition (matched by name; serial numbers shifted, no row 150 printed)"
+Other Government Employees,151,Local Bodies Staff,99586,match,municipal-water-supply-local-bodies-staff,,,low,"Same body as the 2024-25 edition (matched by name; serial numbers shifted, no row 150 printed)"
+Other Government Employees,152,Noon Meal Employees including Integrated Child Development Services Scheme (ICDS),282501,match,social-welfare-women-noon-meal-icds-employees,,,medium,"Same body as the 2024-25 edition (matched by name; serial numbers shifted, no row 150 printed)"
+State Public Sector Undertakings - Agriculture and Allied Group,1,Tamil Nadu Forest Plantation Corporation,216,match,environment-forests-tafcorn,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Agriculture and Allied Group,2,Tamil Nadu Tea Plantation Corporation,3970,match,environment-forests-tantea,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Agriculture and Allied Group,3,Tamil Nadu Medicinal Plant Farms & Herbal Medicine Corporation,73,match,health-tampcol,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Agriculture and Allied Group,4,Arasu Rubber Corporation,70,match,environment-forests-arasu-rubber,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Construction Group,5,Tamil Nadu Adi Dravidar Housing and Development Corporation,192,match,social-justice-tahdco,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Construction Group,6,Tamil Nadu Police Housing Corporation,254,match,home-prohibition-excise-police-housing-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Construction Group,7,Tamil Nadu State Construction Corportaion Ltd,,match,public-works-state-construction-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Construction Group,8,Tamil Nadu Rural Housing Infrastructure Development Corporation,,match,rural-development-panchayat-raj-rural-housing-infrastructure-corporation,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Construction Group,9,Tamil Nadu Road Infrastructure Development Corporation,17,match,highways-minor-ports-road-infrastructure-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development (Industries & Finance) Group,10,State Industries Promotion Corporation of Tamil Nadu Limited,138,match,industries-sipcot,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development (Industries & Finance) Group,11,Tamil Nadu Power Finance and Infrastructure Development Corporation,21,match,energy-powerfin,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development (Industries & Finance) Group,12,Tamil Nadu Industrial Investment Corporation,251,match,industries-tiic,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development (Industries & Finance) Group,13,Tamil Nadu Industrial Development Corporation,28,match,industries-tidco,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development (Industries & Finance) Group,14,Tamil Nadu Urban Finance & Infrastructure Development Corporation,20,match,municipal-water-supply-tufidco,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development (Industries & Finance) Group,15,Tamil Nadu Transport Development Finance Corporation,13,match,transport-transport-development-finance-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development (Industries & Finance) Group,16,Tamil Nadu Small Industries Development Corporation,287,match,msme-sidco,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development (Industries & Finance) Group,17,Tamil Nadu Textiles Corporation (TNTC),14,match,handlooms-textiles-khadi-textiles-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development (Industries & Finance) Group,18,Tamil Nadu Handloom Development Corporation,2,match,handlooms-textiles-khadi-handloom-development-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development - Others Group,19,Tamil Nadu Tourism Development Corporation,152,match,tourism-culture-ttdc,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development - Others Group,20,Tamil Nadu Handicrafts Development Corporation,94,match,handlooms-textiles-khadi-poompuhar-handicrafts,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development - Others Group,21,Tamil Nadu Fisheries Development Corporation,68,match,animal-husbandry-fisheries-fisheries-development-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development - Others Group,22,Tamil Nadu Backward Classes Economic Development Corporation,12,match,bc-mbc-minorities-tabcedco,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development - Others Group,23,Tamil Nadu Corporation for Development of Women,290,match,rural-development-panchayat-raj-tncdw,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development - Others Group,24,Tamil Nadu Minorities Economic Development Corporation,11,match,bc-mbc-minorities-tamco,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development - Others Group,25,Tamil Nadu Skill Development Corporation,11,match,labour-skill-skill-development-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Development - Others Group,26,Tamilnadu Linguistic Minorities Social and Economic Development Corporation,,match,bc-mbc-minorities-linguistic-minorities-corporation,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Manufacturing Group,27,Tamil Nadu Small Industries Corporation,161,match,msme-tansi,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Manufacturing Group,28,Tamil Nadu Sugar Corporation,9,match,industries-sugar-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Manufacturing Group,29,Tamil Nadu Salt Corporation,37,match,industries-salt-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Manufacturing Group,30,Electronic Corporation of Tamil Nadu,73,match,it-digital-services-elcot,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Manufacturing Group,31,Tamilnadu Zari Ltd.,39,match,handlooms-textiles-khadi-tn-zari,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Manufacturing Group,32,Tamil Nadu Cements Corportation Ltd.,225,match,industries-tancem,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Manufacturing Group,33,Tamil Nadu News Print and Papers Ltd.,3150,match,industries-tnpl,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Manufacturing Group,34,Tamil Nadu Industrial Explosives Ltd.,,match,industries-industrial-explosives,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Mining Group,35,Tamil Nadu Minerals Ltd.,481,match,industries-tamin,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Mining Group,36,Tamil Nadu Magnesites Ltd.,216,match,industries-tn-magnesite,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,37,Tamil Nadu Warehousing Corporation,415,match,cooperation-food-warehousing-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,38,Overseas Manpower Corporation,5,match,labour-skill-overseas-manpower-corporation,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,39,Pallavan Transport Consultancy Services Ltd.,3,match,transport-pallavan-transport-consultancy,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,40,Tamil Nadu Ex-Servicemen's Corporation,86,match,public-texco,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,41,Tamil Nadu Medical Services Corporation,228,match,health-tnmsc,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,42,Tamil Nadu Arasu Cable TV Corporation,1193,match,it-digital-services-arasu-cable-tv,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,43,Tamilnadu Working Women Hostels Corporation,11,match,social-welfare-women-working-women-hostels-corporation,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,44,Tamil Nadu Water Resources Conservation and Rivers restoration Corp. Ltd.,21,match,water-resources-rivers-restoration-corporation,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,45,Tamil Nadu Wilderness Experiences Corporation private Limited,3,match,environment-forests-wilderness-experiences-corporation,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,46,Tamil Nadu Unmanned Aerial Vehicles Corporation Ltd.(TNUAVC),6,match,industries-tnuavc,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,47,Tamil Nadu Green Climate Company,14,match,environment-forests-green-climate-company,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,48,Tamil Nadu Startup and Innovation Mission,57,match,msme-startuptn,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,49,Tamil Nadu Food Processing and Agri export Promotion Corporation,17,match,agriculture-food-processing-agri-export-corporation,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,50,Tamil Nadu Coir Business Development Corporation,11,match,msme-coir-business-development-corporation,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,51,Namma School Foundaton,,match,school-education-namma-school-foundation,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Miscellaneous Group,52,Tamilnadu Fibernet Corporation,46,match,it-digital-services-fibernet,,,low,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Other Transport Group,53,Poompuhar Shipping Corporation,36,match,highways-minor-ports-poompuhar-shipping,,,medium,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Trading Group,54,Tamil Nadu Civil Supplies Corporation,7508,match,cooperation-food-tncsc,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Trading Group,55,Tamil Nadu State Marketing Corporation,699,match,home-prohibition-excise-tasmac,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Passenger Transport,56,Metropolitan Transport Corporation (Chennai)Ltd,18774,match,transport-mtc-chennai,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Passenger Transport,57,State Express Transport Corporation,4817,match,transport-setc,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Passenger Transport,58,Tamilnadu State Transport Corporation-Villupuram,18251,match,transport-tnstc-villupuram,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Passenger Transport,59,Tamilnadu State Transport Corporation-Kumbakonam,18078,match,transport-tnstc-kumbakonam,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Passenger Transport,60,Tamilnadu State Transport Corporation-Salem,10658,match,transport-tnstc-salem,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Passenger Transport,61,Tamilnadu State Transport Corporation-Coimbatore,14697,match,transport-tnstc-coimbatore,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Passenger Transport,62,Tamilnadu State Transport Corporation-Madurai,12687,match,transport-tnstc-madurai,,,high,Same row as the 2024-25 edition; mapping carried over
+State Public Sector Undertakings - Passenger Transport,63,Tamilnadu State Transport Corporation-Tirunelveli,9075,match,transport-tnstc-tirunelveli,,,high,Same row as the 2024-25 edition; mapping carried over
+Energy Group,64,Tamil Nadu Electricity Board (TANGEDCO & TANTRANSCO),77576,match,energy-tneb-ltd,,,high,Same row as the 2024-25 edition; mapping carried over
+Statutory Boards,65,Chennai Metropolitan Development Authority,392,match,housing-urban-development-026-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Statutory Boards,66,Tamil Nadu Housing Board,868,match,housing-urban-development-026-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Statutory Boards,67,Chennai Metropolitan Water Supply and Sewerage Board,2121,match,municipal-water-supply-034-05,,,high,Same row as the 2024-25 edition; mapping carried over
+Statutory Boards,68,Tamil Nadu Maritime Board,103,match,highways-minor-ports-021-09,,,high,Same row as the 2024-25 edition; mapping carried over
+Statutory Boards,69,Tamil Nadu Pollution Control Board,618,match,environment-forests-tnpcb,,,high,Same row as the 2024-25 edition; mapping carried over
+Statutory Boards,70,Tamil Nadu Water Supply and Drainage Board,2116,match,municipal-water-supply-034-04,,,high,Same row as the 2024-25 edition; mapping carried over
+Statutory Boards,71,Tamil Nadu Khadi and Village Industries Board,199,match,handlooms-textiles-khadi-018-01,,,high,Same row as the 2024-25 edition; mapping carried over
+Statutory Boards,72',Tamil Nadu Urban Habitat Development Board,634,match,housing-urban-development-026-06,,,high,Same row as the 2024-25 edition; mapping carried over
+Statutory Boards,73,Tamilnadu Textbook and Educational Services Corporation (TNTB & SC),171,new,school-education-tn-textbook-educational-services-corporation,school-education,board,medium,TN Textbook and Educational Services Corporation: School Education subject; new row in Statutory Boards
+Statutory Boards,74,Tamilnadu Champions Foundation (TNCF),,new,youth-sports-tamilnadu-champions-foundation,youth-sports,board,medium,Tamilnadu Champions Foundation: sports trust under Youth Welfare and Sports Development; new row
+Statutory Boards,75',Facilitating MSME of Tamilnadu (FAMETN),22,new,msme-facilitating-msme-of-tamilnadu,msme,board,high,FaMe TN: MSME Department body; new row

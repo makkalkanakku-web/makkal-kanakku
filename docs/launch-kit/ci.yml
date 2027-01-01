@@ -1,0 +1,145 @@
+# Never run on GitHub so far. In the public copy this file sits in docs/launch-kit/, where it does nothing until the owner moves it here.
+# A change can edit this very file, and GitHub then runs the edited one. So the owner reads every change under .github/ first,
+# and outside changes wait for a click before any check starts (a GitHub setting).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions: {}  # nothing, unless a job below asks for it
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Runs only the copy already accepted (base/). The proposed copy (head/) is read, never run.
+  # This is the only job that holds a GitHub key. Needs a base that already has --head-root in scripts/registry.py.
+  trusted:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - name: Get the copy to look at
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: head
+          persist-credentials: false
+
+      - name: Get the accepted copy
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      # Prints file names only. It does not read binary files or older history.
+      - name: Look for keys and passwords left in a file
+        run: |
+          code=0
+          grep -rIlE --exclude-dir=.git \
+              'BEGIN ([A-Z]+ )*PRIVATE KEY|AKIA[0-9A-Z]{16}|(^|[^A-Za-z0-9_-])(gh[opsur]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|npm_[A-Za-z0-9]{30,}|AIza[A-Za-z0-9_-]{30,}|xox[abprs]-[A-Za-z0-9-]{10,}|cfut_[A-Za-z0-9_-]{20,}|sk-[A-Za-z0-9_-]{20,})' head || code=$?
+          if [ "$code" = 0 ]; then
+            echo "::error::These files look like they hold a key. Remove it, and cancel the key where it was made."
+            exit 1
+          elif [ "$code" != 1 ]; then
+            echo "::error::The search for keys did not finish."
+            exit 1
+          fi
+
+      - name: First look at the change
+        if: github.event_name == 'pull_request'
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          printf '%s' "$BODY" > "$RUNNER_TEMP/body"
+          python3 -I base/scripts/pr_guard.py --base base --head head --body "$RUNNER_TEMP/body" | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
+
+      - name: No old figure was edited or removed
+        if: github.event_name == 'pull_request'
+        run: python3 -I base/scripts/registry.py append-only --base-root base --head-root head
+
+      - name: No old evidence was edited, and new evidence was approved
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I base/scripts/evidence.py --workspace head check-transition --base-root base --github-event "$GITHUB_EVENT_PATH"
+
+  # Runs the proposed code. It holds no key, and its machine is thrown away after. Because the code tests itself here,
+  # a pass means "it works", not "it is honest": a person still reads it.
+  proposed:
+    needs: trusted
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read  # only to fetch the files
+    steps:
+      - name: Get the change
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Get the accepted copy, to compare the assistant's answers
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node 22
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      - name: Every figure adds up
+        run: python3 scripts/check.py --fast
+
+      - name: Score the estimate models (a model from outside may run here, because there is nothing private on this machine)
+        run: python3 scripts/models.py score --i-read-this-code
+
+      - name: Build the site
+        run: python3 scripts/build.py
+
+      - name: The built files in dist/ are the ones that were sent
+        run: |
+          git diff --exit-code -- dist/
+          left="$(git status --porcelain -- dist/)"
+          if [ -n "$left" ]; then
+            echo "::error::The build made files under dist/ that were not sent:"
+            echo "$left"
+            exit 1
+          fi
+
+      - name: Python tests
+        run: python3 -m unittest discover -s tests
+
+      - name: Assistant tests
+        run: node tests/test_agent.js
+
+      - name: The assistant still answers what it could answer before
+        run: |
+          if [ -d base/data/assistant ]; then node scripts/assistant_eval.cjs --base-root base; else node scripts/assistant_eval.cjs; fi
+
+      - name: Departments page test
+        run: node tests/test_departments.js
+
+      - name: Answers service test
+        run: node tests/test_answers.js

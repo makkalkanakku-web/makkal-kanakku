@@ -1,0 +1,204 @@
+{
+ "id": "highways-minor-ports",
+ "nodes": [
+  {
+   "id": "highways-minor-ports",
+   "name": "Highways and Minor Ports Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    21
+   ]
+  },
+  {
+   "id": "highways-minor-ports-021-01",
+   "name": "Highways and Minor Ports Department - Secretariat",
+   "kind": "office",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-01"
+  },
+  {
+   "id": "highways-minor-ports-021-02",
+   "name": "Chief Engineer - National Highways",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-02"
+  },
+  {
+   "id": "highways-minor-ports-021-03",
+   "name": "Chief Engineer (Construction and Maintenance) - Highways",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-03"
+  },
+  {
+   "id": "highways-minor-ports-021-04",
+   "name": "Chief Engineer (Highways) - Projects",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-04"
+  },
+  {
+   "id": "highways-minor-ports-021-05",
+   "name": "Project Director - Tamilnadu Road Sector Project",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-05"
+  },
+  {
+   "id": "highways-minor-ports-021-06",
+   "name": "Highways Research Station",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-06"
+  },
+  {
+   "id": "highways-minor-ports-021-07",
+   "name": "Chief Engineer (Highways) - NABARD and Rural Roads",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-07"
+  },
+  {
+   "id": "highways-minor-ports-021-08",
+   "name": "Highways, Planning, Designs & Investigation",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-08"
+  },
+  {
+   "id": "highways-minor-ports-021-09",
+   "name": "Tamilnadu Maritime Board",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "unverified",
+   "sources": [
+    "tn-demand-book-2025-26-21",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-09",
+   "note": "detailed pages only; 2025-26 BE blank — no current provision"
+  },
+  {
+   "id": "highways-minor-ports-021-10",
+   "name": "Chief Engineer (Metro)",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-10"
+  },
+  {
+   "id": "highways-minor-ports-021-11",
+   "name": "Director General, Highways Department",
+   "kind": "hod",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-21"
+   ],
+   "demand": [
+    21
+   ],
+   "hodCode": "021-11"
+  },
+  {
+   "id": "highways-minor-ports-road-infrastructure-corporation",
+   "name": "Tamil Nadu Road Infrastructure Development Corporation",
+   "kind": "psu",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Road Infrastructure Dev Corp under Highways (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "highways-minor-ports-poompuhar-shipping",
+   "name": "Poompuhar Shipping Corporation",
+   "kind": "psu",
+   "parent": "highways-minor-ports",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Poompuhar Shipping under Highways & Minor Ports (R2 §1.2a pointer (unverified))"
+  }
+ ]
+}

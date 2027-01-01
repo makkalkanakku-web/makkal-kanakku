@@ -1,0 +1,217 @@
+[
+  {
+    "id": "grant-change-2026-11-30",
+    "kind": "finance-variance",
+    "title": "Grant receipts changed year-on-year",
+    "summary": "₹6,613.46 crore in April–November 2026 versus ₹11,205.90 crore in the equivalent prior period (40.98% lower).",
+    "period": "April–November 2026",
+    "office": "Finance Department, Government of Tamil Nadu",
+    "nextAction": "Request a grant-head reconciliation including release dates and any revised figures.",
+    "sources": [
+      {
+        "title": "Accounts at a Glance, November 2026",
+        "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/state_accounts_report/account-report-MKI-Nov-2026-06b2516ac8f98c1-55365590.pdf#page=14",
+        "locator": "PDF pp. 1–2, item 1(c). Trend on p. 14."
+      }
+    ],
+    "rule": "Compared with the same fiscal period; absolute change ≥ 20%.",
+    "numericChangePercent": -40.98233966035749
+  },
+  {
+    "id": "salaries-compilation-2026-11-30",
+    "kind": "data-gap",
+    "title": "Salaries and wages on revenue account · actual pending",
+    "summary": "The monthly source marks the newest month as under compilation.",
+    "period": "April–November 2026",
+    "office": "Principal Accountant General (Accounts & Entitlements), Tamil Nadu",
+    "nextAction": "Check the next official release for the compiled actual.",
+    "sources": [
+      {
+        "title": "Accounts at a Glance, November 2026",
+        "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/state_accounts_report/account-report-MKI-Nov-2026-06b2516ac8f98c1-55365590.pdf#page=23",
+        "locator": "PDF pp. 1–2, item 4(c). Trend on p. 23."
+      }
+    ]
+  },
+  {
+    "id": "subsidies-compilation-2026-11-30",
+    "kind": "data-gap",
+    "title": "Subsidies · actual pending",
+    "summary": "The monthly source marks the newest month as under compilation.",
+    "period": "April–November 2026",
+    "office": "Principal Accountant General (Accounts & Entitlements), Tamil Nadu",
+    "nextAction": "Check the next official release for the compiled actual.",
+    "sources": [
+      {
+        "title": "Accounts at a Glance, November 2026",
+        "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/state_accounts_report/account-report-MKI-Nov-2026-06b2516ac8f98c1-55365590.pdf#page=25",
+        "locator": "PDF pp. 1–2, item 4(e). Trend on p. 25."
+      }
+    ]
+  },
+  {
+    "id": "case-gap-basin-bridge-dpr",
+    "kind": "case-gap",
+    "title": "Basin Bridge widening study · evidence to request",
+    "summary": "Award and work order · Consultant hours and invoice · Accepted report and payment voucher",
+    "period": "October–November 2026",
+    "office": "Highways Department · Chennai City Roads Division II",
+    "nextAction": "Request the listed records from the implementing office and reconcile them using the case or tender ID.",
+    "sources": [
+      {
+        "title": "Tamil Nadu eProcurement · Basin Bridge DPR",
+        "url": "https://tntenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndViewTender&service=direct&sp=SrAuB5pOrH7WT2wltoVqTbA%3D%3D",
+        "locator": "Tender 2026_HWAY_716333_1 · Work Item Details, Critical Dates and Latest Corrigendum List"
+      }
+    ],
+    "recordId": "basin-bridge-dpr"
+  },
+  {
+    "id": "case-gap-kakkivadanpatti-drain",
+    "kind": "case-gap",
+    "title": "West Street village drainage · evidence to request",
+    "summary": "Sanction amount and award · Site measurement book · Completion certificate and resident confirmation",
+    "period": "November 2026",
+    "office": "Rural Development and Panchayat Raj · Vembakottai",
+    "nextAction": "Request the listed records from the implementing office and reconcile them using the case or tender ID.",
+    "sources": [
+      {
+        "title": "Tamil Nadu eProcurement · organisation register",
+        "url": "https://tntenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndTendersByOrganisation&service=direct",
+        "locator": "Tender 2026_RDTN_721951_3 · reference P6/4068/2025 dated 03.11.2026. Search the tender ID if the active list has changed."
+      }
+    ],
+    "recordId": "kakkivadanpatti-drain"
+  },
+  {
+    "id": "published-window-kakkivadanpatti-drain-2026-11-23T15:00:00+05:30",
+    "kind": "published-window",
+    "title": "West Street village drainage · Bid submission closes",
+    "summary": "The cited record schedules this milestone for 23 Nov 2026, 3:00 pm IST. Check for corrigenda and an updated status.",
+    "period": "November 2026",
+    "office": "Rural Development and Panchayat Raj · Vembakottai",
+    "nextAction": "Check the latest official notice before relying on the published schedule.",
+    "sources": [
+      {
+        "title": "Tamil Nadu eProcurement · organisation register",
+        "url": "https://tntenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndTendersByOrganisation&service=direct",
+        "locator": "Tender 2026_RDTN_721951_3 · reference P6/4068/2025 dated 03.11.2026. Search the tender ID if the active list has changed."
+      }
+    ],
+    "recordId": "kakkivadanpatti-drain",
+    "scheduledAt": "2026-11-23T15:00:00+05:30",
+    "asOf": "2026-11-19"
+  },
+  {
+    "id": "case-gap-jjm-fund-handoff",
+    "kind": "case-gap",
+    "title": "Rural water fund transfers · evidence to request",
+    "summary": "The cited page of the 2024–25 audit report, read and compared by a person · Transfer-wise sanction and receipt times · Explanation for any late transfer · District and work-level linkage",
+    "period": "Not confirmed · audit report for FY 2024–25",
+    "office": "Government of Tamil Nadu and Jal Jeevan Mission Single Nodal Agency",
+    "nextAction": "Request the listed records from the implementing office and reconcile them using the case or tender ID.",
+    "sources": [
+      {
+        "title": "CAG · Tamil Nadu State Finances Audit 2024–25",
+        "url": "https://www.digitalreports.cag.gov.in/sfar/tamilnadu/chapter/2",
+        "locator": "Section 2.6.1 · we have not read this page"
+      },
+      {
+        "title": "CAG · Tamil Nadu State Finances Audit Report 2023–24 (Report No. 2 of 2025), Executive Summary",
+        "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf",
+        "locator": "Executive summary · all schemes together, FY 2023–24. A different measure and year from this case."
+      }
+    ],
+    "recordId": "jjm-fund-handoff"
+  },
+  {
+    "id": "case-gap-housing-unspent",
+    "kind": "case-gap",
+    "title": "Rural housing funding balance · evidence to request",
+    "summary": "The cited page of the 2024–25 audit report, read and compared by a person · District-wise opening balances · Stage-wise instalments paid · Completion and occupancy records",
+    "period": "Not confirmed · audit report for FY 2024–25",
+    "office": "Rural Development and Panchayat Raj Department",
+    "nextAction": "Request the listed records from the implementing office and reconcile them using the case or tender ID.",
+    "sources": [
+      {
+        "title": "CAG · Tamil Nadu State Finances Audit 2024–25",
+        "url": "https://www.digitalreports.cag.gov.in/sfar/tamilnadu/chapter/2",
+        "locator": "Section 2.6.2 · we have not read this page"
+      },
+      {
+        "title": "CAG · Tamil Nadu State Finances Audit Report 2023–24 (Report No. 2 of 2025), Executive Summary",
+        "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf",
+        "locator": "Executive summary · all schemes together, FY 2023–24. A different measure and year from this case."
+      }
+    ],
+    "recordId": "housing-unspent"
+  },
+  {
+    "id": "case-gap-chennai-autism-centre",
+    "kind": "case-gap",
+    "title": "Autism centre: not confirmed · evidence to request",
+    "summary": "The cited page of the 2024–25 audit report, read and compared by a person · Start and sanction dates · Staff timesheets · Actual expenditure",
+    "period": "Not confirmed · audit report for FY 2024–25",
+    "office": "Department for the Welfare of Differently Abled Persons",
+    "nextAction": "Request the listed records from the implementing office and reconcile them using the case or tender ID.",
+    "sources": [
+      {
+        "title": "CAG · Tamil Nadu State Finances Audit 2024–25",
+        "url": "https://www.digitalreports.cag.gov.in/sfar/tamilnadu/chapter/2",
+        "locator": "Section 2.7.1 · we have not read this page"
+      }
+    ],
+    "recordId": "chennai-autism-centre"
+  },
+  {
+    "id": "case-gap-virudhunagar-gold-rings",
+    "kind": "case-gap",
+    "title": "Gold rings distributed to 3,098 children · evidence to request",
+    "summary": "The release’s public summary gives a district total. It does not give a facility breakdown, an eligible denominator, or a count of outstanding claims.",
+    "period": "Reported 9 October 2026",
+    "office": "Virudhunagar District Collectorate",
+    "nextAction": "Request the listed records from the implementing office and reconcile them using the case or tender ID.",
+    "sources": [
+      {
+        "title": "Virudhunagar district distribution release",
+        "url": "https://virudhunagar.nic.in/thaai-maaman-thanga-mothiram-scheme/",
+        "locator": "9 Oct 2026"
+      }
+    ],
+    "recordId": "virudhunagar-gold-rings"
+  },
+  {
+    "id": "case-gap-coimbatore-rathinapuri-breakfast",
+    "kind": "case-gap",
+    "title": "Students served breakfast at the expansion launch · evidence to request",
+    "summary": "The event release gives no meal count or routine attendance and meal records for the school.",
+    "period": "22 September 2026",
+    "office": "Coimbatore District Administration; Department of Social Welfare and Women Empowerment",
+    "nextAction": "Request the listed records from the implementing office and reconcile them using the case or tender ID.",
+    "sources": [
+      {
+        "title": "Coimbatore district launch release",
+        "url": "https://coimbatore.nic.in/honble-minister-participates-in-kamarajar-breakfast-scheme-expansion-programme-in-coimbatore/",
+        "locator": "Rathinapuri school, 22 Sep 2026"
+      }
+    ],
+    "recordId": "coimbatore-rathinapuri-breakfast"
+  },
+  {
+    "id": "case-gap-tiruvallur-vedanginallur-bus",
+    "kind": "case-gap",
+    "title": "District Collector flagged off Vettri Payanam · evidence to request",
+    "summary": "The release does not tabulate zero-fare tickets, list routes, or show operating frequency.",
+    "period": "2 October 2026; reported 5 October",
+    "office": "Tiruvallur District Collectorate; Transport Department",
+    "nextAction": "Request the listed records from the implementing office and reconcile them using the case or tender ID.",
+    "sources": [
+      {
+        "title": "Tiruvallur district local launch release",
+        "url": "https://tiruvallur.nic.in/pr-580_02102026/",
+        "locator": "PR No. 580, published 5 Oct 2026"
+      }
+    ],
+    "recordId": "tiruvallur-vedanginallur-bus"
+  }
+]

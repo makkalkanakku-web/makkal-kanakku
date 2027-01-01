@@ -1,0 +1,92 @@
+{
+ "id": "law",
+ "nodes": [
+  {
+   "id": "law",
+   "name": "Law Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-33",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    33
+   ]
+  },
+  {
+   "id": "law-033-01",
+   "name": "Law Department - Secretariat",
+   "kind": "office",
+   "parent": "law",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-33",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    33
+   ],
+   "hodCode": "033-01"
+  },
+  {
+   "id": "law-033-02",
+   "name": "Directorate of Legal Studies",
+   "kind": "hod",
+   "parent": "law",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-33",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    33
+   ],
+   "hodCode": "033-02"
+  },
+  {
+   "id": "law-033-03",
+   "name": "State Official Language (Legislation) Commission",
+   "kind": "hod",
+   "parent": "law",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-33",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    33
+   ],
+   "hodCode": "033-03"
+  },
+  {
+   "id": "law-033-04",
+   "name": "Tamilnadu Dr. Ambedkar Law University",
+   "kind": "hod",
+   "parent": "law",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-33"
+   ],
+   "demand": [
+    33
+   ],
+   "hodCode": "033-04"
+  },
+  {
+   "id": "law-033-05",
+   "name": "State Law Commission",
+   "kind": "hod",
+   "parent": "law",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-33",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    33
+   ],
+   "hodCode": "033-05"
+  }
+ ]
+}

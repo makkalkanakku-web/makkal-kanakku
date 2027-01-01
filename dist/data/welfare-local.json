@@ -1,0 +1,77 @@
+[
+  {
+    "id": "virudhunagar-gold-rings",
+    "schemeId": "gold-ring",
+    "district": "Virudhunagar",
+    "locality": "District-wide",
+    "title": "Gold rings distributed to 3,098 children",
+    "responsibleOffice": "Virudhunagar District Collectorate",
+    "period": "Reported 9 October 2026",
+    "basis": "District Collector’s public distribution count",
+    "amount": "3,098 children · one 1 g gold ring each",
+    "claim": "The District Collector reported that 3,098 children in Virudhunagar had received a one-gram gold ring under Thaai Maaman Thanga Mothiram.",
+    "events": [],
+    "interval": null,
+    "failure": false,
+    "gaps": [
+      "The release’s public summary gives a district total. It does not give a facility breakdown, an eligible denominator, or a count of outstanding claims."
+    ],
+    "sources": [
+      {
+        "title": "Virudhunagar district distribution release",
+        "url": "https://virudhunagar.nic.in/thaai-maaman-thanga-mothiram-scheme/",
+        "locator": "9 Oct 2026"
+      }
+    ]
+  },
+  {
+    "id": "coimbatore-rathinapuri-breakfast",
+    "schemeId": "kamarajar-breakfast",
+    "district": "Coimbatore",
+    "locality": "Rathinapuri Government Higher Secondary School",
+    "title": "Students served breakfast at the expansion launch",
+    "responsibleOffice": "Coimbatore District Administration; Department of Social Welfare and Women Empowerment",
+    "period": "22 September 2026",
+    "basis": "District press release on the school event",
+    "amount": "Meal count not published",
+    "claim": "The Coimbatore district release records that the Backward Classes Welfare Minister joined students for breakfast at Rathinapuri Government Higher Secondary School during the scheme expansion.",
+    "events": [],
+    "interval": null,
+    "failure": false,
+    "gaps": [
+      "The event release gives no meal count or routine attendance and meal records for the school."
+    ],
+    "sources": [
+      {
+        "title": "Coimbatore district launch release",
+        "url": "https://coimbatore.nic.in/honble-minister-participates-in-kamarajar-breakfast-scheme-expansion-programme-in-coimbatore/",
+        "locator": "Rathinapuri school, 22 Sep 2026"
+      }
+    ]
+  },
+  {
+    "id": "tiruvallur-vedanginallur-bus",
+    "schemeId": "vettri-payanam",
+    "district": "Tiruvallur",
+    "locality": "Vedanginallur new bus terminus",
+    "title": "District Collector flagged off Vettri Payanam",
+    "responsibleOffice": "Tiruvallur District Collectorate; Transport Department",
+    "period": "2 October 2026; reported 5 October",
+    "basis": "District press release on the local flag-off",
+    "amount": "Ridership not published",
+    "claim": "The District Collector flagged off Vettri Payanam at the new terminus in Vedanginallur, Tiruvallur district and taluk.",
+    "events": [],
+    "interval": null,
+    "failure": false,
+    "gaps": [
+      "The release does not tabulate zero-fare tickets, list routes, or show operating frequency."
+    ],
+    "sources": [
+      {
+        "title": "Tiruvallur district local launch release",
+        "url": "https://tiruvallur.nic.in/pr-580_02102026/",
+        "locator": "PR No. 580, published 5 Oct 2026"
+      }
+    ]
+  }
+]

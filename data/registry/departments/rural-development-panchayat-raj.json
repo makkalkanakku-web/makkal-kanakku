@@ -1,0 +1,115 @@
+{
+ "id": "rural-development-panchayat-raj",
+ "nodes": [
+  {
+   "id": "rural-development-panchayat-raj",
+   "name": "Rural Development and Panchayat Raj Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-42",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    42
+   ]
+  },
+  {
+   "id": "rural-development-panchayat-raj-042-01",
+   "name": "Rural Development and Panchayat Raj Department - Secretariat",
+   "kind": "office",
+   "parent": "rural-development-panchayat-raj",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-42",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    42
+   ],
+   "hodCode": "042-01"
+  },
+  {
+   "id": "rural-development-panchayat-raj-042-02",
+   "name": "Directorate of Rural Development and Panchayat Raj",
+   "kind": "hod",
+   "parent": "rural-development-panchayat-raj",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-42",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    42
+   ],
+   "hodCode": "042-02"
+  },
+  {
+   "id": "rural-development-panchayat-raj-042-03",
+   "name": "State Election Commission",
+   "kind": "hod",
+   "parent": "rural-development-panchayat-raj",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-42",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    42
+   ],
+   "hodCode": "042-03"
+  },
+  {
+   "id": "rural-development-panchayat-raj-district-panchayat",
+   "name": "District Panchayat / DRDA",
+   "kind": "field_level",
+   "parent": "rural-development-panchayat-raj-042-02",
+   "status": "needs_review",
+   "sources": [
+    "tn-rdpr-policy-note-2026-27"
+   ]
+  },
+  {
+   "id": "rural-development-panchayat-raj-panchayat-union",
+   "name": "Panchayat Union (block; Block Development Officer)",
+   "kind": "field_level",
+   "parent": "rural-development-panchayat-raj-district-panchayat",
+   "status": "needs_review",
+   "sources": [
+    "tn-rdpr-policy-note-2026-27"
+   ]
+  },
+  {
+   "id": "rural-development-panchayat-raj-village-panchayat",
+   "name": "Village Panchayat (President; Panchayat Secretary)",
+   "kind": "field_level",
+   "parent": "rural-development-panchayat-raj-panchayat-union",
+   "status": "needs_review",
+   "sources": [
+    "tn-rdpr-policy-note-2026-27"
+   ]
+  },
+  {
+   "id": "rural-development-panchayat-raj-rural-housing-infrastructure-corporation",
+   "name": "Tamil Nadu Rural Housing Infrastructure Development Corporation",
+   "kind": "psu",
+   "parent": "rural-development-panchayat-raj",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only (rural housing); R2 §1.2a gives no department"
+  },
+  {
+   "id": "rural-development-panchayat-raj-tncdw",
+   "name": "Tamil Nadu Corporation for Development of Women",
+   "kind": "psu",
+   "parent": "rural-development-panchayat-raj",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): R1 §5 lists TNCDW under both RD&PR and Social Welfare; RD&PR per R2 §1.2a"
+  }
+ ]
+}

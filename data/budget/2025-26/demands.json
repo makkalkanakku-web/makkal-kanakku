@@ -1,0 +1,5630 @@
+{
+ "fy": "2025-26",
+ "unit": "Rs crore",
+ "columns": {
+  "accounts_2023_24": "Accounts 2023-24",
+  "be_2024_25": "Budget estimate 2024-25",
+  "re_2024_25": "Revised estimate 2024-25",
+  "be_2025_26": "Budget estimate 2025-26"
+ },
+ "note": "Budget estimates are plans, revised estimates are mid-year updates, accounts are what was actually recorded. This is the budget presented in March 2025; it is not the latest year.",
+ "source": "tn-budget-2025-26-pub63-memorandum-2",
+ "demands": [
+  {
+   "no": "01",
+   "name": "State Legislature",
+   "page": 91,
+   "heads": [
+    {
+     "code": "2011",
+     "name": "Parliament/ State/ Union Territory Legislatures",
+     "page": 91,
+     "accounts_2023_24": 66.1587,
+     "be_2024_25": 73.5952,
+     "re_2024_25": 67.205,
+     "be_2025_26": 73.9593
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 91,
+     "accounts_2023_24": 11.3341,
+     "be_2024_25": 9.1897,
+     "re_2024_25": 10.3779,
+     "be_2025_26": 9.0533
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 91,
+     "accounts_2023_24": 2.8436,
+     "be_2024_25": 1.6311,
+     "re_2024_25": 1.7207,
+     "be_2025_26": 1.6736
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 91,
+     "accounts_2023_24": 0.7273,
+     "be_2024_25": 1.0,
+     "re_2024_25": 1.0,
+     "be_2025_26": 1.0
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 81.0637,
+    "be_2024_25": 85.416,
+    "re_2024_25": 80.3036,
+    "be_2025_26": 85.6862
+   },
+   "netPage": 91,
+   "gross": {
+    "accounts_2023_24": 81.1356,
+    "be_2024_25": 85.416,
+    "re_2024_25": 80.3036,
+    "be_2025_26": 85.6862
+   },
+   "grossPage": 91
+  },
+  {
+   "no": "02",
+   "name": "Governor And Council Of Ministers",
+   "page": 93,
+   "heads": [
+    {
+     "code": "2012",
+     "name": "President/ Vice- President/ Governor/ Administrator Of Union",
+     "page": 93,
+     "accounts_2023_24": 18.1825,
+     "be_2024_25": 17.3705,
+     "re_2024_25": 18.3734,
+     "be_2025_26": 18.8532
+    },
+    {
+     "code": "2013",
+     "name": "Council Of Ministers",
+     "page": 93,
+     "accounts_2023_24": 10.951,
+     "be_2024_25": 8.4633,
+     "re_2024_25": 11.849,
+     "be_2025_26": 7.7768
+    },
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 94,
+     "accounts_2023_24": 35.2075,
+     "be_2024_25": 39.1108,
+     "re_2024_25": 37.8227,
+     "be_2025_26": 41.9019
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 94,
+     "accounts_2023_24": 13.6338,
+     "be_2024_25": 10.6165,
+     "re_2024_25": 27.9961,
+     "be_2025_26": 13.4011
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 5.5469,
+    "be_2024_25": 1.6127,
+    "re_2024_25": 5.8323,
+    "be_2025_26": 1.6887
+   },
+   "other800Lines": 2,
+   "net": {
+    "accounts_2023_24": 77.9748,
+    "be_2024_25": 75.5611,
+    "re_2024_25": 96.0412,
+    "be_2025_26": 81.933
+   },
+   "netPage": 94,
+   "gross": {
+    "accounts_2023_24": 77.9869,
+    "be_2024_25": 75.5611,
+    "re_2024_25": 96.0412,
+    "be_2025_26": 81.933
+   },
+   "grossPage": 94
+  },
+  {
+   "no": "03",
+   "name": "Administration Of Justice",
+   "page": 95,
+   "heads": [
+    {
+     "code": "2014",
+     "name": "Administration Of Justice",
+     "page": 95,
+     "accounts_2023_24": 1998.5302,
+     "be_2024_25": 1822.6184,
+     "re_2024_25": 2494.4219,
+     "be_2025_26": 2147.607
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 95,
+     "accounts_2023_24": 46.4058,
+     "be_2024_25": 34.2817,
+     "re_2024_25": 41.2296,
+     "be_2025_26": 40.4499
+    },
+    {
+     "code": "2230",
+     "name": "Labour, Employment And Skill Development",
+     "page": 96,
+     "accounts_2023_24": 33.4507,
+     "be_2024_25": 34.2458,
+     "re_2024_25": 43.8296,
+     "be_2025_26": 37.844
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 96,
+     "accounts_2023_24": 13.0,
+     "be_2024_25": 13.0,
+     "re_2024_25": 21.0,
+     "be_2025_26": 14.5
+    },
+    {
+     "code": "3604",
+     "name": "Compensation And Assignments To Local Bodies And Panchayat",
+     "page": 96,
+     "accounts_2023_24": 0.1303,
+     "be_2024_25": 0.2,
+     "re_2024_25": 0.2,
+     "be_2025_26": 0.2
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 54.9072,
+    "be_2024_25": 43.5096,
+    "re_2024_25": 75.4396,
+    "be_2025_26": 0.001
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 2091.517,
+    "be_2024_25": 1904.3459,
+    "re_2024_25": 2600.6811,
+    "be_2025_26": 2240.6009
+   },
+   "netPage": 96,
+   "gross": {
+    "accounts_2023_24": 2132.5333,
+    "be_2024_25": 1917.4083,
+    "re_2024_25": 2603.7657,
+    "be_2025_26": 2240.6009
+   },
+   "grossPage": 96
+  },
+  {
+   "no": "04",
+   "name": "Adi-Dravidar And Tribal Welfare Department",
+   "page": 98,
+   "heads": [
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 98,
+     "accounts_2023_24": 4.7054,
+     "be_2024_25": 5.8716,
+     "re_2024_25": 5.6381,
+     "be_2025_26": 6.5684
+    },
+    {
+     "code": "2225",
+     "name": "Welfare Of Scheduled Caste, Scheduled Tribes, Other Backward",
+     "page": 99,
+     "accounts_2023_24": 2554.3557,
+     "be_2024_25": 2771.2579,
+     "re_2024_25": 2966.2063,
+     "be_2025_26": 2935.9318
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 99,
+     "accounts_2023_24": 83.0473,
+     "be_2024_25": 80.6151,
+     "re_2024_25": 95.6152,
+     "be_2025_26": 90.6152
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 100,
+     "accounts_2023_24": 12.7963,
+     "be_2024_25": 14.2843,
+     "re_2024_25": 14.09,
+     "be_2025_26": 14.8904
+    },
+    {
+     "code": "3604",
+     "name": "Compensation And Assignments To Local Bodies And Panchayat",
+     "page": 100,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0002,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "4225",
+     "name": "Capital Outlay On Welfare Of Scheduled Castes, Scheduled",
+     "page": 101,
+     "accounts_2023_24": 717.7977,
+     "be_2024_25": 833.5238,
+     "re_2024_25": 806.2453,
+     "be_2025_26": 875.1166
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 101,
+     "accounts_2023_24": 0.521,
+     "be_2024_25": 0.5,
+     "re_2024_25": 0.939,
+     "be_2025_26": 1.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 379.5831,
+    "be_2024_25": 249.8814,
+    "re_2024_25": 261.1515,
+    "be_2025_26": 299.6532
+   },
+   "other800Lines": 6,
+   "net": {
+    "accounts_2023_24": 3373.2234,
+    "be_2024_25": 3706.0529,
+    "re_2024_25": 3888.7339,
+    "be_2025_26": 3924.1224
+   },
+   "netPage": 101,
+   "gross": {
+    "accounts_2023_24": 3381.4346,
+    "be_2024_25": 3706.0529,
+    "re_2024_25": 3888.7339,
+    "be_2025_26": 3924.1224
+   },
+   "grossPage": 101
+  },
+  {
+   "no": "05",
+   "name": "Agriculture And Farmer'S Welfare Department",
+   "page": 103,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 103,
+     "accounts_2023_24": 3.8667,
+     "be_2024_25": 4.3405,
+     "re_2024_25": 4.3313,
+     "be_2025_26": 4.3405
+    },
+    {
+     "code": "2401",
+     "name": "Crop Husbandry",
+     "page": 104,
+     "accounts_2023_24": 10937.0995,
+     "be_2024_25": 13444.206,
+     "re_2024_25": 11965.7463,
+     "be_2025_26": 14008.519
+    },
+    {
+     "code": "2402",
+     "name": "Soil And Water Conservation",
+     "page": 104,
+     "accounts_2023_24": 94.335,
+     "be_2024_25": 90.2043,
+     "re_2024_25": 105.1467,
+     "be_2025_26": 106.3454
+    },
+    {
+     "code": "2408",
+     "name": "Food Storage And Warehousing",
+     "page": 105,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0002,
+     "re_2024_25": 0.0002,
+     "be_2025_26": 50.0002
+    },
+    {
+     "code": "2415",
+     "name": "Agricultural Research And Education",
+     "page": 105,
+     "accounts_2023_24": 648.3031,
+     "be_2024_25": 680.5529,
+     "re_2024_25": 706.6196,
+     "be_2025_26": 724.8884
+    },
+    {
+     "code": "2435",
+     "name": "Other Agricultural Programmes",
+     "page": 106,
+     "accounts_2023_24": 259.7227,
+     "be_2024_25": 273.6269,
+     "re_2024_25": 280.4075,
+     "be_2025_26": 274.0485
+    },
+    {
+     "code": "2501",
+     "name": "Special Programmes For Rural Development",
+     "page": 106,
+     "accounts_2023_24": 134.2367,
+     "be_2024_25": 86.0718,
+     "re_2024_25": 78.5002,
+     "be_2025_26": 30.5002
+    },
+    {
+     "code": "2551",
+     "name": "Hill Areas",
+     "page": 106,
+     "accounts_2023_24": 0.5654,
+     "be_2024_25": 0.6054,
+     "re_2024_25": 0.4766,
+     "be_2025_26": 0.6364
+    },
+    {
+     "code": "2702",
+     "name": "Minor Irrigation",
+     "page": 107,
+     "accounts_2023_24": 5.6806,
+     "be_2024_25": 6.1781,
+     "re_2024_25": 5.5322,
+     "be_2025_26": 6.627
+    },
+    {
+     "code": "2705",
+     "name": "Command Area Development",
+     "page": 107,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "2810",
+     "name": "New And Renewable Energy",
+     "page": 107,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "3054",
+     "name": "Roads And Bridges",
+     "page": 107,
+     "accounts_2023_24": 0.152,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 107,
+     "accounts_2023_24": 16.1504,
+     "be_2024_25": 18.4366,
+     "re_2024_25": 18.5636,
+     "be_2025_26": 20.0355
+    },
+    {
+     "code": "4401",
+     "name": "Capital Outlay On Crop Husbandry",
+     "page": 108,
+     "accounts_2023_24": 169.6652,
+     "be_2024_25": 111.926,
+     "re_2024_25": 63.3331,
+     "be_2025_26": 104.8254
+    },
+    {
+     "code": "4402",
+     "name": "Capital Outlay On Soil And Water Conservation",
+     "page": 108,
+     "accounts_2023_24": 21.4638,
+     "be_2024_25": 7.2267,
+     "re_2024_25": 9.3033,
+     "be_2025_26": 7.1828
+    },
+    {
+     "code": "4415",
+     "name": "Capital Outlay On Agricultural Research And Education",
+     "page": 108,
+     "accounts_2023_24": 10.0,
+     "be_2024_25": 15.0,
+     "re_2024_25": 31.5767,
+     "be_2025_26": 15.0
+    },
+    {
+     "code": "4435",
+     "name": "Capital Outlay On Other Agricultural Programmes",
+     "page": 109,
+     "accounts_2023_24": 27.2299,
+     "be_2024_25": 10.4886,
+     "re_2024_25": 25.5508,
+     "be_2025_26": 0.0003
+    },
+    {
+     "code": "6401",
+     "name": "Loans For Crop Husbandry",
+     "page": 109,
+     "accounts_2023_24": 125.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 120.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "6425",
+     "name": "Loans For Cooperation",
+     "page": 109,
+     "accounts_2023_24": 155.6134,
+     "be_2024_25": 0.0,
+     "re_2024_25": 109.7042,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "6435",
+     "name": "Loans For Other Agricultural Programmes",
+     "page": 109,
+     "accounts_2023_24": 37.4387,
+     "be_2024_25": 12.6715,
+     "re_2024_25": 12.6882,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 109,
+     "accounts_2023_24": 2.7733,
+     "be_2024_25": 1.0,
+     "re_2024_25": 2.1832,
+     "be_2025_26": 1.5
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 6993.2326,
+    "be_2024_25": 7286.5985,
+    "re_2024_25": 7285.1481,
+    "be_2025_26": 0.0012
+   },
+   "other800Lines": 6,
+   "net": {
+    "accounts_2023_24": 12649.2964,
+    "be_2024_25": 14762.5358,
+    "re_2024_25": 13539.6639,
+    "be_2025_26": 15354.4499
+   },
+   "netPage": 109,
+   "gross": {
+    "accounts_2023_24": 13879.8507,
+    "be_2024_25": 14762.5359,
+    "re_2024_25": 13612.4904,
+    "be_2025_26": 15354.4499
+   },
+   "grossPage": 110
+  },
+  {
+   "no": "06",
+   "name": "Animal Husbandry (Animal Husbandry, Dairying, Fisheries And Fishermen",
+   "page": 111,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 111,
+     "accounts_2023_24": 2.5,
+     "be_2024_25": 2.646,
+     "re_2024_25": 2.646,
+     "be_2025_26": 2.646
+    },
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 111,
+     "accounts_2023_24": 0.9731,
+     "be_2024_25": 1.0487,
+     "re_2024_25": 0.0004,
+     "be_2025_26": 1.0487
+    },
+    {
+     "code": "2403",
+     "name": "Animal Husbandry",
+     "page": 112,
+     "accounts_2023_24": 872.4256,
+     "be_2024_25": 1037.8817,
+     "re_2024_25": 1068.5364,
+     "be_2025_26": 1151.9742
+    },
+    {
+     "code": "2415",
+     "name": "Agricultural Research And Education",
+     "page": 112,
+     "accounts_2023_24": 343.1365,
+     "be_2024_25": 345.0978,
+     "re_2024_25": 301.5757,
+     "be_2025_26": 320.1856
+    },
+    {
+     "code": "2551",
+     "name": "Hill Areas",
+     "page": 113,
+     "accounts_2023_24": -0.1388,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 113,
+     "accounts_2023_24": 13.7278,
+     "be_2024_25": 10.9328,
+     "re_2024_25": 10.8173,
+     "be_2025_26": 12.0255
+    },
+    {
+     "code": "4403",
+     "name": "Capital Outlay On Animal Husbandry",
+     "page": 113,
+     "accounts_2023_24": 66.1691,
+     "be_2024_25": 47.6985,
+     "re_2024_25": 47.0954,
+     "be_2025_26": 31.2541
+    },
+    {
+     "code": "4415",
+     "name": "Capital Outlay On Agricultural Research And Education",
+     "page": 113,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 10.0
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 114,
+     "accounts_2023_24": 1.4592,
+     "be_2024_25": 0.5,
+     "re_2024_25": 1.5,
+     "be_2025_26": 1.5
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 1.8085,
+    "be_2024_25": 0.287,
+    "re_2024_25": 3.6434,
+    "be_2025_26": 0.0056
+   },
+   "other800Lines": 2,
+   "net": {
+    "accounts_2023_24": 1300.2525,
+    "be_2024_25": 1445.8055,
+    "re_2024_25": 1432.1712,
+    "be_2025_26": 1530.6341
+   },
+   "netPage": 114,
+   "gross": {
+    "accounts_2023_24": 1305.3633,
+    "be_2024_25": 1448.941,
+    "re_2024_25": 1432.1712,
+    "be_2025_26": 1530.6341
+   },
+   "grossPage": 114
+  },
+  {
+   "no": "07",
+   "name": "Fisheries And Fishermen Welfare (Animal Husbandry, Dairying, Fisheries",
+   "page": 115,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 115,
+     "accounts_2023_24": 0.1248,
+     "be_2024_25": 0.1313,
+     "re_2024_25": 0.1313,
+     "be_2025_26": 0.1313
+    },
+    {
+     "code": "2216",
+     "name": "Housing",
+     "page": 115,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 4.0,
+     "re_2024_25": 9.078,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "2225",
+     "name": "Welfare Of Scheduled Caste, Scheduled Tribes, Other Backward",
+     "page": 115,
+     "accounts_2023_24": 0.2734,
+     "be_2024_25": 0.0171,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0002
+    },
+    {
+     "code": "2405",
+     "name": "Fisheries",
+     "page": 116,
+     "accounts_2023_24": 532.8985,
+     "be_2024_25": 665.3128,
+     "re_2024_25": 746.7107,
+     "be_2025_26": 652.168
+    },
+    {
+     "code": "2415",
+     "name": "Agricultural Research And Education",
+     "page": 117,
+     "accounts_2023_24": 45.5716,
+     "be_2024_25": 45.2297,
+     "re_2024_25": 58.2808,
+     "be_2025_26": 49.3778
+    },
+    {
+     "code": "4405",
+     "name": "Capital Outlay On Fisheries",
+     "page": 117,
+     "accounts_2023_24": 641.6044,
+     "be_2024_25": 606.2775,
+     "re_2024_25": 910.9021,
+     "be_2025_26": 760.4129
+    },
+    {
+     "code": "4415",
+     "name": "Capital Outlay On Agricultural Research And Education",
+     "page": 117,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 10.0
+    },
+    {
+     "code": "4551",
+     "name": "Capital Outlay On Hill Areas",
+     "page": 117,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 79.4198,
+    "be_2024_25": 83.9107,
+    "re_2024_25": 78.4206,
+    "be_2025_26": 0.0011
+   },
+   "other800Lines": 3,
+   "net": {
+    "accounts_2023_24": 1220.4727,
+    "be_2024_25": 1320.9685,
+    "re_2024_25": 1725.103,
+    "be_2025_26": 1472.0903
+   },
+   "netPage": 117,
+   "gross": {
+    "accounts_2023_24": 1256.2468,
+    "be_2024_25": 1320.9689,
+    "re_2024_25": 1725.5695,
+    "be_2025_26": 1472.0904
+   },
+   "grossPage": 117
+  },
+  {
+   "no": "08",
+   "name": "Dairy Development (Animal Husbandry, Dairying, Fisheries And Fishermen",
+   "page": 119,
+   "heads": [
+    {
+     "code": "2404",
+     "name": "Dairy Development",
+     "page": 119,
+     "accounts_2023_24": 66.4718,
+     "be_2024_25": 39.9178,
+     "re_2024_25": 109.987,
+     "be_2025_26": 89.1781
+    },
+    {
+     "code": "4404",
+     "name": "Capital Outlay On Dairy Development",
+     "page": 119,
+     "accounts_2023_24": 289.305,
+     "be_2024_25": 542.0003,
+     "re_2024_25": 460.0002,
+     "be_2025_26": 580.0002
+    },
+    {
+     "code": "6404",
+     "name": "Loans For Dairy Development",
+     "page": 120,
+     "accounts_2023_24": 225.0,
+     "be_2024_25": 300.0,
+     "re_2024_25": 300.0001,
+     "be_2025_26": 300.0001
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 0.0,
+    "be_2024_25": 0.0003,
+    "re_2024_25": 0.0001,
+    "be_2025_26": 0.0001
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 580.7768,
+    "be_2024_25": 881.9181,
+    "re_2024_25": 869.9873,
+    "be_2025_26": 969.1784
+   },
+   "netPage": 120,
+   "gross": {
+    "accounts_2023_24": 590.4489,
+    "be_2024_25": 881.9183,
+    "re_2024_25": 869.9873,
+    "be_2025_26": 969.1784
+   },
+   "grossPage": 120
+  },
+  {
+   "no": "09",
+   "name": "Backward Classes, Most Backward Classes And Minorities",
+   "page": 121,
+   "heads": [
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 121,
+     "accounts_2023_24": 1.6299,
+     "be_2024_25": 0.8364,
+     "re_2024_25": 1.9349,
+     "be_2025_26": 1.025
+    },
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 121,
+     "accounts_2023_24": 3.5327,
+     "be_2024_25": 5.4,
+     "re_2024_25": 5.4,
+     "be_2025_26": 5.4
+    },
+    {
+     "code": "2225",
+     "name": "Welfare Of Scheduled Caste, Scheduled Tribes, Other Backward",
+     "page": 122,
+     "accounts_2023_24": 1365.6613,
+     "be_2024_25": 1277.8778,
+     "re_2024_25": 1350.2538,
+     "be_2025_26": 1415.3852
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 122,
+     "accounts_2023_24": 10.5958,
+     "be_2024_25": 9.4995,
+     "re_2024_25": 9.771,
+     "be_2025_26": 9.6201
+    },
+    {
+     "code": "2250",
+     "name": "Other Social Services",
+     "page": 122,
+     "accounts_2023_24": 26.3359,
+     "be_2024_25": 34.9091,
+     "re_2024_25": 40.4524,
+     "be_2025_26": 34.2111
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 123,
+     "accounts_2023_24": 6.6628,
+     "be_2024_25": 8.194,
+     "re_2024_25": 7.5636,
+     "be_2025_26": 8.1731
+    },
+    {
+     "code": "4225",
+     "name": "Capital Outlay On Welfare Of Scheduled Castes, Scheduled",
+     "page": 123,
+     "accounts_2023_24": 44.6986,
+     "be_2024_25": 92.1449,
+     "re_2024_25": 232.9011,
+     "be_2025_26": 88.2878
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 123,
+     "accounts_2023_24": 0.1,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.35,
+     "be_2025_26": 0.5
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 21.6076,
+    "be_2024_25": 21.161,
+    "re_2024_25": 23.6958,
+    "be_2025_26": 21.5762
+   },
+   "other800Lines": 6,
+   "net": {
+    "accounts_2023_24": 1459.217,
+    "be_2024_25": 1428.8617,
+    "re_2024_25": 1648.6268,
+    "be_2025_26": 1562.6023
+   },
+   "netPage": 123,
+   "gross": {
+    "accounts_2023_24": 1482.9557,
+    "be_2024_25": 1428.8617,
+    "re_2024_25": 1648.6268,
+    "be_2025_26": 1562.6023
+   },
+   "grossPage": 123
+  },
+  {
+   "no": "10",
+   "name": "Commercial Taxes (Commercial Taxes And Registration Department)",
+   "page": 125,
+   "heads": [
+    {
+     "code": "2040",
+     "name": "Taxes On Sales, Trade Etc.",
+     "page": 125,
+     "accounts_2023_24": 504.2215,
+     "be_2024_25": 535.0543,
+     "re_2024_25": 655.7586,
+     "be_2025_26": 595.4714
+    },
+    {
+     "code": "2043",
+     "name": "Collection Charges Under State Goods And Services Tax",
+     "page": 125,
+     "accounts_2023_24": -0.0013,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 125,
+     "accounts_2023_24": 7.3242,
+     "be_2024_25": 9.2298,
+     "re_2024_25": 8.669,
+     "be_2025_26": 9.8773
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 125,
+     "accounts_2023_24": 2.3729,
+     "be_2024_25": 2.5002,
+     "re_2024_25": 2.502,
+     "be_2025_26": 2.5002
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 126,
+     "accounts_2023_24": 0.0242,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "3604",
+     "name": "Compensation And Assignments To Local Bodies And Panchayat",
+     "page": 126,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 126,
+     "accounts_2023_24": 1.0322,
+     "be_2024_25": 0.5,
+     "re_2024_25": 0.85,
+     "be_2025_26": 1.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 6.1361,
+    "be_2024_25": 6.3196,
+    "re_2024_25": 5.6782,
+    "be_2025_26": 0.0001
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 514.9737,
+    "be_2024_25": 547.2845,
+    "re_2024_25": 667.7798,
+    "be_2025_26": 608.8491
+   },
+   "netPage": 126,
+   "gross": {
+    "accounts_2023_24": 515.0777,
+    "be_2024_25": 547.2845,
+    "re_2024_25": 667.7798,
+    "be_2025_26": 608.8491
+   },
+   "grossPage": 126
+  },
+  {
+   "no": "11",
+   "name": "Stamps And Registration (Commercial Taxes And Registration Department)",
+   "page": 127,
+   "heads": [
+    {
+     "code": "2030",
+     "name": "Stamps And Registration",
+     "page": 127,
+     "accounts_2023_24": 389.1772,
+     "be_2024_25": 475.4837,
+     "re_2024_25": 452.0099,
+     "be_2025_26": 493.9084
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 127,
+     "accounts_2023_24": 2.6849,
+     "be_2024_25": 3.99,
+     "re_2024_25": 3.99,
+     "be_2025_26": 3.99
+    },
+    {
+     "code": "3454",
+     "name": "Census Surveys And",
+     "page": 127,
+     "accounts_2023_24": 0.1844,
+     "be_2024_25": 0.2153,
+     "re_2024_25": 0.1781,
+     "be_2025_26": 0.1928
+    },
+    {
+     "code": "3475",
+     "name": "Other General Economic Services",
+     "page": 128,
+     "accounts_2023_24": 6.6218,
+     "be_2024_25": 8.8868,
+     "re_2024_25": 6.6247,
+     "be_2025_26": 8.1766
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 398.6683,
+    "be_2024_25": 488.5758,
+    "re_2024_25": 462.8027,
+    "be_2025_26": 506.2678
+   },
+   "netPage": 128,
+   "gross": {
+    "accounts_2023_24": 399.1084,
+    "be_2024_25": 488.5759,
+    "re_2024_25": 462.8027,
+    "be_2025_26": 506.2678
+   },
+   "grossPage": 128
+  },
+  {
+   "no": "12",
+   "name": "Co-Operation (Co-Operation, Food And Consumer Protection Department)",
+   "page": 129,
+   "heads": [
+    {
+     "code": "2210",
+     "name": "Medical And Public Health",
+     "page": 129,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 30.0,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 129,
+     "accounts_2023_24": 600.0,
+     "be_2024_25": 874.0,
+     "re_2024_25": 874.0,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "2401",
+     "name": "Crop Husbandry",
+     "page": 129,
+     "accounts_2023_24": 2.5374,
+     "be_2024_25": 0.2812,
+     "re_2024_25": 0.0007,
+     "be_2025_26": 35.2869
+    },
+    {
+     "code": "2425",
+     "name": "Co-Operation",
+     "page": 130,
+     "accounts_2023_24": 5121.2135,
+     "be_2024_25": 4751.3135,
+     "re_2024_25": 4242.6108,
+     "be_2025_26": 3404.2863
+    },
+    {
+     "code": "2435",
+     "name": "Other Agricultural Programmes",
+     "page": 130,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 130,
+     "accounts_2023_24": 12.4787,
+     "be_2024_25": 14.1449,
+     "re_2024_25": 14.4803,
+     "be_2025_26": 15.1876
+    },
+    {
+     "code": "4425",
+     "name": "Capital Outlay On Co- Operation",
+     "page": 130,
+     "accounts_2023_24": -0.1541,
+     "be_2024_25": 0.0006,
+     "re_2024_25": -0.1415,
+     "be_2025_26": 0.0006
+    },
+    {
+     "code": "6225",
+     "name": "Loans For Welfare Of Scheduled Castes, Scheduled Tribes, Other",
+     "page": 131,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "6425",
+     "name": "Loans For Cooperation",
+     "page": 131,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0002,
+     "re_2024_25": 0.0002,
+     "be_2025_26": 0.0002
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 131,
+     "accounts_2023_24": 2.3858,
+     "be_2024_25": 2.0,
+     "re_2024_25": 2.0,
+     "be_2025_26": 2.2
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 3865.4526,
+    "be_2024_25": 2986.518,
+    "re_2024_25": 2829.2813,
+    "be_2025_26": 1651.4209
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 5738.4613,
+    "be_2024_25": 5641.7406,
+    "re_2024_25": 5162.9507,
+    "be_2025_26": 3456.962
+   },
+   "netPage": 131,
+   "gross": {
+    "accounts_2023_24": 5965.1168,
+    "be_2024_25": 5641.7406,
+    "re_2024_25": 5163.9827,
+    "be_2025_26": 3456.962
+   },
+   "grossPage": 131
+  },
+  {
+   "no": "13",
+   "name": "Food And Consumer Protection (Co-Operation, Food And Consumer",
+   "page": 133,
+   "heads": [
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 133,
+     "accounts_2023_24": 27.8669,
+     "be_2024_25": 31.4166,
+     "re_2024_25": 31.0564,
+     "be_2025_26": 33.1214
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 133,
+     "accounts_2023_24": 0.3116,
+     "be_2024_25": 0.6565,
+     "re_2024_25": 0.6565,
+     "be_2025_26": 0.6565
+    },
+    {
+     "code": "3456",
+     "name": "Civil Supplies",
+     "page": 133,
+     "accounts_2023_24": 11208.297,
+     "be_2024_25": 11335.2161,
+     "re_2024_25": 12133.2566,
+     "be_2025_26": 14802.2983
+    },
+    {
+     "code": "4070",
+     "name": "Capital Outlay On Other Administrative Services",
+     "page": 134,
+     "accounts_2023_24": 0.1366,
+     "be_2024_25": 0.0002,
+     "re_2024_25": 0.0002,
+     "be_2025_26": 0.0002
+    },
+    {
+     "code": "4408",
+     "name": "Capital Outlay On Food Storage And Ware Housing",
+     "page": 134,
+     "accounts_2023_24": 103.4689,
+     "be_2024_25": 263.3838,
+     "re_2024_25": 121.1107,
+     "be_2025_26": 82.0602
+    },
+    {
+     "code": "6408",
+     "name": "Loans For Food Storage And Ware Housing",
+     "page": 134,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 132.6173,
+    "be_2024_25": 294.0572,
+    "re_2024_25": 151.9111,
+    "be_2025_26": 33.1216
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 11340.081,
+    "be_2024_25": 11630.6733,
+    "re_2024_25": 12286.0805,
+    "be_2025_26": 14918.1366
+   },
+   "netPage": 134,
+   "gross": {
+    "accounts_2023_24": 11793.7262,
+    "be_2024_25": 11630.6733,
+    "re_2024_25": 12288.0407,
+    "be_2025_26": 14918.1366
+   },
+   "grossPage": 134
+  },
+  {
+   "no": "14",
+   "name": "Energy Department",
+   "page": 136,
+   "heads": [
+    {
+     "code": "2045",
+     "name": "Other Taxes And Duties On Commodities And",
+     "page": 136,
+     "accounts_2023_24": 15.7274,
+     "be_2024_25": 13.9255,
+     "re_2024_25": 19.0065,
+     "be_2025_26": 18.8915
+    },
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 136,
+     "accounts_2023_24": 4.405,
+     "be_2024_25": 5.6094,
+     "re_2024_25": 5.602,
+     "be_2025_26": 5.7963
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 136,
+     "accounts_2023_24": 0.0292,
+     "be_2024_25": 0.03,
+     "re_2024_25": 0.03,
+     "be_2025_26": 0.03
+    },
+    {
+     "code": "2801",
+     "name": "Power",
+     "page": 136,
+     "accounts_2023_24": 24036.8752,
+     "be_2024_25": 21209.9156,
+     "re_2024_25": 22844.7756,
+     "be_2025_26": 15284.6893
+    },
+    {
+     "code": "2810",
+     "name": "New And Renewable Energy",
+     "page": 137,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0002,
+     "re_2024_25": 0.0002,
+     "be_2025_26": 0.0002
+    },
+    {
+     "code": "3425",
+     "name": "Other Scientific Research",
+     "page": 137,
+     "accounts_2023_24": 2.1838,
+     "be_2024_25": 2.4575,
+     "re_2024_25": 0.0007,
+     "be_2025_26": 0.0009
+    },
+    {
+     "code": "4801",
+     "name": "Capital Outlay On Power Projects",
+     "page": 137,
+     "accounts_2023_24": 129.31,
+     "be_2024_25": 394.3002,
+     "re_2024_25": 124.4202,
+     "be_2025_26": 5067.8001
+    },
+    {
+     "code": "5465",
+     "name": "Investments In General Financial And Trading Institutions",
+     "page": 138,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "6801",
+     "name": "Loans For Power Projects",
+     "page": 138,
+     "accounts_2023_24": 955.2199,
+     "be_2024_25": 683.1503,
+     "re_2024_25": 202.5902,
+     "be_2025_26": 800.0002
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 138,
+     "accounts_2023_24": 0.5562,
+     "be_2024_25": 0.25,
+     "re_2024_25": 0.25,
+     "be_2025_26": 0.6
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 40.4004,
+    "be_2024_25": 52.1753,
+    "re_2024_25": 32.2953,
+    "be_2025_26": 42.8003
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 25144.3067,
+    "be_2024_25": 22309.6388,
+    "re_2024_25": 23196.6755,
+    "be_2025_26": 21177.8085
+   },
+   "netPage": 138,
+   "gross": {
+    "accounts_2023_24": 25158.4347,
+    "be_2024_25": 22309.639,
+    "re_2024_25": 23196.6796,
+    "be_2025_26": 21177.8087
+   },
+   "grossPage": 138
+  },
+  {
+   "no": "15",
+   "name": "Environment And Climate Change (Environment, Climate Change And",
+   "page": 140,
+   "heads": [
+    {
+     "code": "3435",
+     "name": "Ecology And Environment",
+     "page": 140,
+     "accounts_2023_24": 34.7607,
+     "be_2024_25": 38.6596,
+     "re_2024_25": 59.7168,
+     "be_2025_26": 62.4911
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 141,
+     "accounts_2023_24": 13.0792,
+     "be_2024_25": 14.023,
+     "re_2024_25": 13.5305,
+     "be_2025_26": 15.96
+    },
+    {
+     "code": "5425",
+     "name": "Capital Outlay On Other Scientific And Environmental",
+     "page": 141,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 70.0001,
+     "re_2024_25": 70.0001,
+     "be_2025_26": 50.0001
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 141,
+     "accounts_2023_24": 6.5351,
+     "be_2024_25": 4.8386,
+     "re_2024_25": 11.57,
+     "be_2025_26": 7.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 5.4154,
+    "be_2024_25": 4.8601,
+    "re_2024_25": 5.7526,
+    "be_2025_26": 0.0
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 54.375,
+    "be_2024_25": 127.5213,
+    "re_2024_25": 154.8174,
+    "be_2025_26": 135.4512
+   },
+   "netPage": 141,
+   "gross": {
+    "accounts_2023_24": 59.7924,
+    "be_2024_25": 132.3813,
+    "re_2024_25": 160.5699,
+    "be_2025_26": 140.4208
+   },
+   "grossPage": 141
+  },
+  {
+   "no": "16",
+   "name": "Finance Department",
+   "page": 143,
+   "heads": [
+    {
+     "code": "2047",
+     "name": "Other Fiscal Services",
+     "page": 143,
+     "accounts_2023_24": 7.8792,
+     "be_2024_25": 8.523,
+     "re_2024_25": 8.2376,
+     "be_2025_26": 8.8641
+    },
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 143,
+     "accounts_2023_24": 55.8816,
+     "be_2024_25": 115.5024,
+     "re_2024_25": 121.517,
+     "be_2025_26": 319.5304
+    },
+    {
+     "code": "2054",
+     "name": "Treasury And Accounts Administration",
+     "page": 143,
+     "accounts_2023_24": 436.2498,
+     "be_2024_25": 467.4106,
+     "re_2024_25": 493.6892,
+     "be_2025_26": 509.8087
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 143,
+     "accounts_2023_24": 5.3788,
+     "be_2024_25": 3.7777,
+     "re_2024_25": 3.7777,
+     "be_2025_26": 3.7777
+    },
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 144,
+     "accounts_2023_24": 0.5,
+     "be_2024_25": 0.5003,
+     "re_2024_25": 0.5038,
+     "be_2025_26": 3.2904
+    },
+    {
+     "code": "2075",
+     "name": "Miscellaneous General Services",
+     "page": 144,
+     "accounts_2023_24": 1260.7903,
+     "be_2024_25": 611.5172,
+     "re_2024_25": 838.6415,
+     "be_2025_26": 473.4575
+    },
+    {
+     "code": "2217",
+     "name": "Urban Development",
+     "page": 144,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "2230",
+     "name": "Labour, Employment And Skill Development",
+     "page": 144,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 145,
+     "accounts_2023_24": 317.7492,
+     "be_2024_25": 327.0002,
+     "re_2024_25": 298.6503,
+     "be_2025_26": 673.0091
+    },
+    {
+     "code": "2250",
+     "name": "Other Social Services",
+     "page": 145,
+     "accounts_2023_24": 28.8687,
+     "be_2024_25": 31.5842,
+     "re_2024_25": 31.6603,
+     "be_2025_26": 33.9211
+    },
+    {
+     "code": "2404",
+     "name": "Dairy Development",
+     "page": 145,
+     "accounts_2023_24": 19.2256,
+     "be_2024_25": 21.0026,
+     "re_2024_25": 17.996,
+     "be_2025_26": 21.3098
+    },
+    {
+     "code": "2425",
+     "name": "Co-Operation",
+     "page": 145,
+     "accounts_2023_24": 111.1221,
+     "be_2024_25": 121.3689,
+     "re_2024_25": 137.6982,
+     "be_2025_26": 157.4439
+    },
+    {
+     "code": "3454",
+     "name": "Census Surveys And",
+     "page": 146,
+     "accounts_2023_24": 5.6401,
+     "be_2024_25": 5.9658,
+     "re_2024_25": 5.7829,
+     "be_2025_26": 6.168
+    },
+    {
+     "code": "3604",
+     "name": "Compensation And Assignments To Local Bodies And Panchayat",
+     "page": 146,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "4070",
+     "name": "Capital Outlay On Other Administrative Services",
+     "page": 146,
+     "accounts_2023_24": 151.604,
+     "be_2024_25": 150.2002,
+     "re_2024_25": 48.3953,
+     "be_2025_26": 4.9328
+    },
+    {
+     "code": "5465",
+     "name": "Investments In General Financial And Trading Institutions",
+     "page": 146,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "5475",
+     "name": "Capital Outlay On Other General Economic Services",
+     "page": 146,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "7999",
+     "name": "Appropriation To The Contingency Fund",
+     "page": 147,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 350.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 147,
+     "accounts_2023_24": 78.9461,
+     "be_2024_25": 107.3322,
+     "re_2024_25": 103.0823,
+     "be_2025_26": 104.0823
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 485.982,
+    "be_2024_25": 512.2178,
+    "re_2024_25": 420.5383,
+    "be_2025_26": 8.8917
+   },
+   "other800Lines": 6,
+   "net": {
+    "accounts_2023_24": 2479.8355,
+    "be_2024_25": 1971.6857,
+    "re_2024_25": 2459.6325,
+    "be_2025_26": 2319.5963
+   },
+   "netPage": 147,
+   "gross": {
+    "accounts_2023_24": 2480.23,
+    "be_2024_25": 1971.6857,
+    "re_2024_25": 2459.6499,
+    "be_2025_26": 2319.5963
+   },
+   "grossPage": 147
+  },
+  {
+   "no": "17",
+   "name": "Handlooms And Textiles (Handlooms, Handicrafts, Textiles And Khadi",
+   "page": 149,
+   "heads": [
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 149,
+     "accounts_2023_24": 505.7149,
+     "be_2024_25": 105.7907,
+     "re_2024_25": 507.954,
+     "be_2025_26": 673.9107
+    },
+    {
+     "code": "2851",
+     "name": "Village And Small Industries",
+     "page": 149,
+     "accounts_2023_24": 909.7525,
+     "be_2024_25": 993.7868,
+     "re_2024_25": 1000.7282,
+     "be_2025_26": 1070.3477
+    },
+    {
+     "code": "2852",
+     "name": "Industries",
+     "page": 149,
+     "accounts_2023_24": 18.6821,
+     "be_2024_25": 11.4624,
+     "re_2024_25": 18.8319,
+     "be_2025_26": 117.1576
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 150,
+     "accounts_2023_24": 5.114,
+     "be_2024_25": 5.9581,
+     "re_2024_25": 5.8835,
+     "be_2025_26": 6.3546
+    },
+    {
+     "code": "4851",
+     "name": "Capital Outlay On Village And Small Industries",
+     "page": 150,
+     "accounts_2023_24": 111.5,
+     "be_2024_25": 113.0,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 111.5
+    },
+    {
+     "code": "4860",
+     "name": "Capital Outlay On Consumer Industries",
+     "page": 150,
+     "accounts_2023_24": -0.0077,
+     "be_2024_25": 0.0001,
+     "re_2024_25": -0.0019,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "6860",
+     "name": "Loans For Consumer Industries",
+     "page": 150,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0004,
+     "re_2024_25": 0.0004,
+     "be_2025_26": 0.0004
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 150,
+     "accounts_2023_24": 0.37,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.5476,
+     "be_2025_26": 0.5
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 1551.1258,
+    "be_2024_25": 1229.9986,
+    "re_2024_25": 1533.9438,
+    "be_2025_26": 1979.7711
+   },
+   "netPage": 150,
+   "gross": {
+    "accounts_2023_24": 1553.7769,
+    "be_2024_25": 1229.9986,
+    "re_2024_25": 1534.3143,
+    "be_2025_26": 1979.7711
+   },
+   "grossPage": 150
+  },
+  {
+   "no": "18",
+   "name": "Khadi, Village Industries And Handicrafts (Handlooms, Handicrafts,",
+   "page": 152,
+   "heads": [
+    {
+     "code": "2551",
+     "name": "Hill Areas",
+     "page": 152,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0002,
+     "re_2024_25": 0.0002,
+     "be_2025_26": 0.0002
+    },
+    {
+     "code": "2851",
+     "name": "Village And Small Industries",
+     "page": 153,
+     "accounts_2023_24": 226.597,
+     "be_2024_25": 248.0495,
+     "re_2024_25": 278.6657,
+     "be_2025_26": 236.7946
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 226.597,
+    "be_2024_25": 248.0497,
+    "re_2024_25": 278.6659,
+    "be_2025_26": 236.7948
+   },
+   "netPage": 153,
+   "gross": {
+    "accounts_2023_24": 229.8249,
+    "be_2024_25": 250.0497,
+    "re_2024_25": 280.1814,
+    "be_2025_26": 238.2948
+   },
+   "grossPage": 153
+  },
+  {
+   "no": "19",
+   "name": "Health And Family Welfare Department",
+   "page": 154,
+   "heads": [
+    {
+     "code": "2012",
+     "name": "President/ Vice- President/ Governor/ Administrator Of Union",
+     "page": 154,
+     "accounts_2023_24": 0.4086,
+     "be_2024_25": 0.4337,
+     "re_2024_25": 0.4441,
+     "be_2025_26": 0.4629
+    },
+    {
+     "code": "2051",
+     "name": "Public Service Commission",
+     "page": 154,
+     "accounts_2023_24": 1.328,
+     "be_2024_25": 1.8692,
+     "re_2024_25": 1.6679,
+     "be_2025_26": 1.8691
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 154,
+     "accounts_2023_24": 161.0633,
+     "be_2024_25": 170.5405,
+     "re_2024_25": 170.5405,
+     "be_2025_26": 173.7525
+    },
+    {
+     "code": "2210",
+     "name": "Medical And Public Health",
+     "page": 157,
+     "accounts_2023_24": 12900.7077,
+     "be_2024_25": 14587.6526,
+     "re_2024_25": 14829.2785,
+     "be_2025_26": 15785.4984
+    },
+    {
+     "code": "2211",
+     "name": "Family Welfare",
+     "page": 158,
+     "accounts_2023_24": 2982.1459,
+     "be_2024_25": 3298.944,
+     "re_2024_25": 3892.5955,
+     "be_2025_26": 3415.3718
+    },
+    {
+     "code": "2215",
+     "name": "Water Supply And Sanitation",
+     "page": 158,
+     "accounts_2023_24": 7.5242,
+     "be_2024_25": 10.7791,
+     "re_2024_25": 8.4348,
+     "be_2025_26": 8.4818
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 159,
+     "accounts_2023_24": 506.2496,
+     "be_2024_25": 1001.5036,
+     "re_2024_25": 1108.6587,
+     "be_2025_26": 1221.1267
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 159,
+     "accounts_2023_24": 15.5006,
+     "be_2024_25": 16.4723,
+     "re_2024_25": 19.38,
+     "be_2025_26": 18.8497
+    },
+    {
+     "code": "2551",
+     "name": "Hill Areas",
+     "page": 159,
+     "accounts_2023_24": 0.8047,
+     "be_2024_25": 0.9413,
+     "re_2024_25": 0.6091,
+     "be_2025_26": 0.6144
+    },
+    {
+     "code": "4210",
+     "name": "Capital Outlay On Medical And Public Health",
+     "page": 160,
+     "accounts_2023_24": 418.764,
+     "be_2024_25": 507.3295,
+     "re_2024_25": 738.3243,
+     "be_2025_26": 661.7193
+    },
+    {
+     "code": "4211",
+     "name": "Capital Outlay On Family Welfare",
+     "page": 160,
+     "accounts_2023_24": 573.8577,
+     "be_2024_25": 600.0,
+     "re_2024_25": 1218.1171,
+     "be_2025_26": 615.6108
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 160,
+     "accounts_2023_24": 1.1131,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.7153,
+     "be_2025_26": 1.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 2906.4948,
+    "be_2024_25": 3054.4488,
+    "re_2024_25": 3054.2072,
+    "be_2025_26": 2924.1313
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 17569.4674,
+    "be_2024_25": 20196.4659,
+    "re_2024_25": 21988.7658,
+    "be_2025_26": 21904.3574
+   },
+   "netPage": 160,
+   "gross": {
+    "accounts_2023_24": 18077.4324,
+    "be_2024_25": 20197.8288,
+    "re_2024_25": 21990.1298,
+    "be_2025_26": 21905.7213
+   },
+   "grossPage": 160
+  },
+  {
+   "no": "20",
+   "name": "Higher Education Department",
+   "page": 162,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 162,
+     "accounts_2023_24": 54.9983,
+     "be_2024_25": 36.3924,
+     "re_2024_25": 36.3924,
+     "be_2025_26": 34.9824
+    },
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 163,
+     "accounts_2023_24": 4154.2278,
+     "be_2024_25": 5129.1305,
+     "re_2024_25": 4887.5191,
+     "be_2025_26": 5562.9121
+    },
+    {
+     "code": "2203",
+     "name": "Technical Education",
+     "page": 163,
+     "accounts_2023_24": 1590.743,
+     "be_2024_25": 2359.2692,
+     "re_2024_25": 1702.0206,
+     "be_2025_26": 2070.9467
+    },
+    {
+     "code": "2205",
+     "name": "Art And Culture",
+     "page": 163,
+     "accounts_2023_24": 13.8098,
+     "be_2024_25": 25.2948,
+     "re_2024_25": 18.251,
+     "be_2025_26": 25.2718
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 164,
+     "accounts_2023_24": 0.7428,
+     "be_2024_25": 0.5453,
+     "re_2024_25": 0.5453,
+     "be_2025_26": 0.5453
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 164,
+     "accounts_2023_24": 8.4269,
+     "be_2024_25": 8.2281,
+     "re_2024_25": 10.1884,
+     "be_2025_26": 10.5983
+    },
+    {
+     "code": "3425",
+     "name": "Other Scientific Research",
+     "page": 164,
+     "accounts_2023_24": 7.3449,
+     "be_2024_25": 7.7226,
+     "re_2024_25": 6.4305,
+     "be_2025_26": 6.9953
+    },
+    {
+     "code": "3454",
+     "name": "Census Surveys And",
+     "page": 164,
+     "accounts_2023_24": 0.9123,
+     "be_2024_25": 0.9255,
+     "re_2024_25": 1.2669,
+     "be_2025_26": 1.3486
+    },
+    {
+     "code": "4202",
+     "name": "Capital Outlay On Education, Sports, Art And Culture",
+     "page": 165,
+     "accounts_2023_24": 433.6181,
+     "be_2024_25": 644.2729,
+     "re_2024_25": 545.793,
+     "be_2025_26": 780.0007
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 165,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.5
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 3.204,
+    "be_2024_25": 3.6585,
+    "re_2024_25": 3.8095,
+    "be_2025_26": 3.5805
+   },
+   "other800Lines": 2,
+   "net": {
+    "accounts_2023_24": 6264.8239,
+    "be_2024_25": 8211.7814,
+    "re_2024_25": 7208.4073,
+    "be_2025_26": 8494.1012
+   },
+   "netPage": 165,
+   "gross": {
+    "accounts_2023_24": 6298.5712,
+    "be_2024_25": 8211.7814,
+    "re_2024_25": 7213.1951,
+    "be_2025_26": 8494.1012
+   },
+   "grossPage": 165
+  },
+  {
+   "no": "21",
+   "name": "Highways And Minor Ports Department",
+   "page": 167,
+   "heads": [
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 167,
+     "accounts_2023_24": 7.3359,
+     "be_2024_25": 8.841,
+     "re_2024_25": 8.9,
+     "be_2025_26": 9.3187
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 167,
+     "accounts_2023_24": 12.426,
+     "be_2024_25": 13.3116,
+     "re_2024_25": 13.3116,
+     "be_2025_26": 13.3116
+    },
+    {
+     "code": "3054",
+     "name": "Roads And Bridges",
+     "page": 168,
+     "accounts_2023_24": 1420.3349,
+     "be_2024_25": 1523.6039,
+     "re_2024_25": 1516.4564,
+     "be_2025_26": 1857.623
+    },
+    {
+     "code": "4059",
+     "name": "Capital Outlay On Public Works",
+     "page": 168,
+     "accounts_2023_24": 0.0197,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "5052",
+     "name": "Capital Outlay On Shipping",
+     "page": 168,
+     "accounts_2023_24": -0.5,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "5054",
+     "name": "Capital Outlay On Roads And Bridges",
+     "page": 169,
+     "accounts_2023_24": 16148.6587,
+     "be_2024_25": 17888.5493,
+     "re_2024_25": 17025.5264,
+     "be_2025_26": 18156.3947
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 169,
+     "accounts_2023_24": 0.5,
+     "be_2024_25": 0.5,
+     "re_2024_25": 0.95,
+     "be_2025_26": 1.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 2301.9154,
+    "be_2024_25": 2409.2114,
+    "re_2024_25": 2100.9346,
+    "be_2025_26": 2174.0918
+   },
+   "other800Lines": 7,
+   "net": {
+    "accounts_2023_24": 17588.7752,
+    "be_2024_25": 19434.8059,
+    "re_2024_25": 18565.1444,
+    "be_2025_26": 20037.6481
+   },
+   "netPage": 170,
+   "gross": {
+    "accounts_2023_24": 19131.7192,
+    "be_2024_25": 20042.8634,
+    "re_2024_25": 19231.9682,
+    "be_2025_26": 20721.6574
+   },
+   "grossPage": 170
+  },
+  {
+   "no": "22",
+   "name": "Police (Home, Prohibition And Excise Department)",
+   "page": 172,
+   "heads": [
+    {
+     "code": "2014",
+     "name": "Administration Of Justice",
+     "page": 172,
+     "accounts_2023_24": 85.6496,
+     "be_2024_25": 95.0199,
+     "re_2024_25": 118.4509,
+     "be_2025_26": 130.9389
+    },
+    {
+     "code": "2015",
+     "name": "Elections",
+     "page": 172,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 72.4511,
+     "re_2024_25": 239.5701,
+     "be_2025_26": 0.0002
+    },
+    {
+     "code": "2051",
+     "name": "Public Service Commission",
+     "page": 172,
+     "accounts_2023_24": 13.3361,
+     "be_2024_25": 16.8263,
+     "re_2024_25": 10.5205,
+     "be_2025_26": 18.0957
+    },
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 172,
+     "accounts_2023_24": 49.7913,
+     "be_2024_25": 48.4902,
+     "re_2024_25": 60.6272,
+     "be_2025_26": 65.195
+    },
+    {
+     "code": "2055",
+     "name": "Police",
+     "page": 173,
+     "accounts_2023_24": 10299.932,
+     "be_2024_25": 11551.9907,
+     "re_2024_25": 11117.0039,
+     "be_2025_26": 12305.5074
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 173,
+     "accounts_2023_24": 40.1435,
+     "be_2024_25": 47.3459,
+     "re_2024_25": 57.2021,
+     "be_2025_26": 50.42
+    },
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 173,
+     "accounts_2023_24": 51.9021,
+     "be_2024_25": 61.4025,
+     "re_2024_25": 59.185,
+     "be_2025_26": 62.1257
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 174,
+     "accounts_2023_24": 144.5879,
+     "be_2024_25": 192.1549,
+     "re_2024_25": 159.0839,
+     "be_2025_26": 262.1783
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 174,
+     "accounts_2023_24": 6.6009,
+     "be_2024_25": 7.624,
+     "re_2024_25": 10.3288,
+     "be_2025_26": 9.0676
+    },
+    {
+     "code": "4055",
+     "name": "Capital Outlay On Police",
+     "page": 175,
+     "accounts_2023_24": 190.0308,
+     "be_2024_25": 413.2543,
+     "re_2024_25": 185.1012,
+     "be_2025_26": 408.1853
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 175,
+     "accounts_2023_24": 3.877,
+     "be_2024_25": 22.0001,
+     "re_2024_25": 23.5032,
+     "be_2025_26": 23.5001
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 52.7766,
+    "be_2024_25": 0.0,
+    "re_2024_25": 1.9743,
+    "be_2025_26": 0.0
+   },
+   "other800Lines": 2,
+   "net": {
+    "accounts_2023_24": 10885.8512,
+    "be_2024_25": 12528.5599,
+    "re_2024_25": 12040.5768,
+    "be_2025_26": 13335.2142
+   },
+   "netPage": 175,
+   "gross": {
+    "accounts_2023_24": 10901.5053,
+    "be_2024_25": 12542.6853,
+    "re_2024_25": 12072.2564,
+    "be_2025_26": 13341.7254
+   },
+   "grossPage": 175
+  },
+  {
+   "no": "23",
+   "name": "Fire And Rescue Services (Home, Prohibition And Excise Department)",
+   "page": 176,
+   "heads": [
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 176,
+     "accounts_2023_24": 488.1424,
+     "be_2024_25": 488.9555,
+     "re_2024_25": 506.9892,
+     "be_2025_26": 522.096
+    },
+    {
+     "code": "4070",
+     "name": "Capital Outlay On Other Administrative Services",
+     "page": 176,
+     "accounts_2023_24": 27.4136,
+     "be_2024_25": 87.4488,
+     "re_2024_25": 73.4474,
+     "be_2025_26": 72.3358
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 176,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 27.4632,
+    "be_2024_25": 87.4988,
+    "re_2024_25": 73.5338,
+    "be_2025_26": 72.3358
+   },
+   "other800Lines": 2,
+   "net": {
+    "accounts_2023_24": 515.556,
+    "be_2024_25": 576.4044,
+    "re_2024_25": 580.4367,
+    "be_2025_26": 594.4319
+   },
+   "netPage": 176,
+   "gross": {
+    "accounts_2023_24": 515.6546,
+    "be_2024_25": 576.4044,
+    "re_2024_25": 580.4367,
+    "be_2025_26": 594.4319
+   },
+   "grossPage": 176
+  },
+  {
+   "no": "24",
+   "name": "Prisons And Correctional Services (Home, Prohibition And Excise",
+   "page": 178,
+   "heads": [
+    {
+     "code": "2056",
+     "name": "Jails",
+     "page": 178,
+     "accounts_2023_24": 459.2862,
+     "be_2024_25": 519.5964,
+     "re_2024_25": 513.7086,
+     "be_2025_26": 541.7204
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 178,
+     "accounts_2023_24": 0.0448,
+     "be_2024_25": 0.043,
+     "re_2024_25": 0.0448,
+     "be_2025_26": 0.0448
+    },
+    {
+     "code": "4070",
+     "name": "Capital Outlay On Other Administrative Services",
+     "page": 178,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.2,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 8.2856
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 0.6245,
+    "be_2024_25": 0.965,
+    "re_2024_25": 0.7651,
+    "be_2025_26": 8.3881
+   },
+   "other800Lines": 2,
+   "net": {
+    "accounts_2023_24": 459.331,
+    "be_2024_25": 519.8394,
+    "re_2024_25": 513.7535,
+    "be_2025_26": 550.0508
+   },
+   "netPage": 178,
+   "gross": {
+    "accounts_2023_24": 459.8679,
+    "be_2024_25": 520.4659,
+    "re_2024_25": 514.38,
+    "be_2025_26": 550.6773
+   },
+   "grossPage": 179
+  },
+  {
+   "no": "25",
+   "name": "Motor Vehicles Acts-Administration (Home, Prohibition And Excise",
+   "page": 180,
+   "heads": [
+    {
+     "code": "2041",
+     "name": "Taxes On Vehicles",
+     "page": 180,
+     "accounts_2023_24": 273.6669,
+     "be_2024_25": 291.4624,
+     "re_2024_25": 401.969,
+     "be_2025_26": 413.8332
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 180,
+     "accounts_2023_24": 1.2977,
+     "be_2024_25": 1.5226,
+     "re_2024_25": 1.5225,
+     "be_2025_26": 1.5226
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 180,
+     "accounts_2023_24": 199.9675,
+     "be_2024_25": 176.0,
+     "re_2024_25": 200.0,
+     "be_2025_26": 200.0
+    },
+    {
+     "code": "3435",
+     "name": "Ecology And Environment",
+     "page": 181,
+     "accounts_2023_24": 1.5815,
+     "be_2024_25": 1.6759,
+     "re_2024_25": 1.3291,
+     "be_2025_26": 1.5203
+    },
+    {
+     "code": "5055",
+     "name": "Capital Outlay On Road Transport",
+     "page": 181,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 368.0406,
+    "be_2024_25": 292.6072,
+    "re_2024_25": 316.6033,
+    "be_2025_26": 315.9505
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 476.5136,
+    "be_2024_25": 470.661,
+    "re_2024_25": 604.8207,
+    "be_2025_26": 616.8762
+   },
+   "netPage": 181,
+   "gross": {
+    "accounts_2023_24": 596.4333,
+    "be_2024_25": 535.661,
+    "re_2024_25": 669.8207,
+    "be_2025_26": 681.8762
+   },
+   "grossPage": 181
+  },
+  {
+   "no": "26",
+   "name": "Housing And Urban Development Department",
+   "page": 182,
+   "heads": [
+    {
+     "code": "2216",
+     "name": "Housing",
+     "page": 183,
+     "accounts_2023_24": 2379.3906,
+     "be_2024_25": 2601.8498,
+     "re_2024_25": 1307.9878,
+     "be_2025_26": 1608.653
+    },
+    {
+     "code": "2217",
+     "name": "Urban Development",
+     "page": 184,
+     "accounts_2023_24": 544.2324,
+     "be_2024_25": 552.0771,
+     "re_2024_25": 416.9798,
+     "be_2025_26": 1094.7504
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 184,
+     "accounts_2023_24": 12.2927,
+     "be_2024_25": 13.8068,
+     "re_2024_25": 15.7662,
+     "be_2025_26": 15.1772
+    },
+    {
+     "code": "3055",
+     "name": "Road Transport",
+     "page": 184,
+     "accounts_2023_24": 7.28,
+     "be_2024_25": 7.2801,
+     "re_2024_25": 7.2801,
+     "be_2025_26": 7.2801
+    },
+    {
+     "code": "4216",
+     "name": "Capital Outlay On Housing",
+     "page": 184,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 6.0956,
+     "re_2024_25": 6.0955,
+     "be_2025_26": 0.0004
+    },
+    {
+     "code": "4217",
+     "name": "Capital Outlay On Urban Development",
+     "page": 185,
+     "accounts_2023_24": 3400.0,
+     "be_2024_25": 1.0402,
+     "re_2024_25": 0.0004,
+     "be_2025_26": 7.4001
+    },
+    {
+     "code": "6216",
+     "name": "Loans For Housing",
+     "page": 185,
+     "accounts_2023_24": 0.3,
+     "be_2024_25": 20.5002,
+     "re_2024_25": 49.1902,
+     "be_2025_26": 13.85
+    },
+    {
+     "code": "6217",
+     "name": "Loans For Urban Development",
+     "page": 185,
+     "accounts_2023_24": 5600.0,
+     "be_2024_25": 12000.0002,
+     "re_2024_25": 8876.6801,
+     "be_2025_26": 4400.0002
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 185,
+     "accounts_2023_24": 217.7863,
+     "be_2024_25": 241.2,
+     "re_2024_25": 241.2,
+     "be_2025_26": 246.5
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 248.5907,
+    "be_2024_25": 355.1971,
+    "re_2024_25": 277.9559,
+    "be_2025_26": 19.2905
+   },
+   "other800Lines": 6,
+   "net": {
+    "accounts_2023_24": 12161.282,
+    "be_2024_25": 15443.85,
+    "re_2024_25": 10921.1801,
+    "be_2025_26": 7393.6114
+   },
+   "netPage": 185,
+   "gross": {
+    "accounts_2023_24": 12452.2864,
+    "be_2024_25": 15875.3635,
+    "re_2024_25": 11523.522,
+    "be_2025_26": 7718.1514
+   },
+   "grossPage": 185
+  },
+  {
+   "no": "27",
+   "name": "Industries, Investment Promotion And Commerce Department",
+   "page": 187,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 187,
+     "accounts_2023_24": 0.3673,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "2851",
+     "name": "Village And Small Industries",
+     "page": 187,
+     "accounts_2023_24": 39.6934,
+     "be_2024_25": 20.0001,
+     "re_2024_25": 20.0001,
+     "be_2025_26": 20.0001
+    },
+    {
+     "code": "2852",
+     "name": "Industries",
+     "page": 187,
+     "accounts_2023_24": 743.9893,
+     "be_2024_25": 1773.5265,
+     "re_2024_25": 922.3094,
+     "be_2025_26": 2164.9738
+    },
+    {
+     "code": "2853",
+     "name": "Non Ferrous Mining And Metallurgical Industries",
+     "page": 188,
+     "accounts_2023_24": 25.3046,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 188,
+     "accounts_2023_24": 9.8091,
+     "be_2024_25": 11.9909,
+     "re_2024_25": 10.2681,
+     "be_2025_26": 10.7017
+    },
+    {
+     "code": "4059",
+     "name": "Capital Outlay On Public Works",
+     "page": 188,
+     "accounts_2023_24": 10.4914,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "4875",
+     "name": "Capital Outlay On Other Industries",
+     "page": 188,
+     "accounts_2023_24": 100.0,
+     "be_2024_25": 0.0003,
+     "re_2024_25": 0.0003,
+     "be_2025_26": 0.0003
+    },
+    {
+     "code": "5053",
+     "name": "Capital Outlay On Civil Aviation",
+     "page": 188,
+     "accounts_2023_24": 313.8051,
+     "be_2024_25": 538.8603,
+     "re_2024_25": 24.3212,
+     "be_2025_26": 1037.944
+    },
+    {
+     "code": "5054",
+     "name": "Capital Outlay On Roads And Bridges",
+     "page": 189,
+     "accounts_2023_24": 3.2308,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "6860",
+     "name": "Loans For Consumer Industries",
+     "page": 189,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 200.0004,
+     "re_2024_25": 200.0004,
+     "be_2025_26": 400.0004
+    },
+    {
+     "code": "6875",
+     "name": "Loans For Other Industries",
+     "page": 189,
+     "accounts_2023_24": 241.5419,
+     "be_2024_25": 380.0001,
+     "re_2024_25": 215.0,
+     "be_2025_26": 280.0
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 189,
+     "accounts_2023_24": 0.7902,
+     "be_2024_25": 0.2664,
+     "re_2024_25": 0.7333,
+     "be_2025_26": 1.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 633.6974,
+    "be_2024_25": 1534.025,
+    "re_2024_25": 776.5251,
+    "be_2025_26": 2024.906
+   },
+   "other800Lines": 3,
+   "net": {
+    "accounts_2023_24": 1489.0231,
+    "be_2024_25": 2924.6451,
+    "re_2024_25": 1392.6329,
+    "be_2025_26": 3914.6203
+   },
+   "netPage": 189,
+   "gross": {
+    "accounts_2023_24": 1489.0496,
+    "be_2024_25": 2924.6452,
+    "re_2024_25": 1392.6335,
+    "be_2025_26": 3914.6204
+   },
+   "grossPage": 189
+  },
+  {
+   "no": "28",
+   "name": "Information And Publicity (Tamil Development And Information",
+   "page": 191,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 191,
+     "accounts_2023_24": 3.3829,
+     "be_2024_25": 2.435,
+     "re_2024_25": 2.731,
+     "be_2025_26": 2.435
+    },
+    {
+     "code": "2205",
+     "name": "Art And Culture",
+     "page": 191,
+     "accounts_2023_24": 0.1197,
+     "be_2024_25": 0.1183,
+     "re_2024_25": 0.1302,
+     "be_2025_26": 0.135
+    },
+    {
+     "code": "2220",
+     "name": "Information And Publicity",
+     "page": 191,
+     "accounts_2023_24": 151.8737,
+     "be_2024_25": 142.931,
+     "re_2024_25": 234.5301,
+     "be_2025_26": 218.5985
+    },
+    {
+     "code": "2230",
+     "name": "Labour, Employment And Skill Development",
+     "page": 191,
+     "accounts_2023_24": 0.5869,
+     "be_2024_25": 0.45,
+     "re_2024_25": 0.4142,
+     "be_2025_26": 0.45
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 192,
+     "accounts_2023_24": 2.8956,
+     "be_2024_25": 4.9393,
+     "re_2024_25": 5.2167,
+     "be_2025_26": 5.6521
+    },
+    {
+     "code": "2250",
+     "name": "Other Social Services",
+     "page": 192,
+     "accounts_2023_24": 0.1682,
+     "be_2024_25": 0.1539,
+     "re_2024_25": 0.1862,
+     "be_2025_26": 0.198
+    },
+    {
+     "code": "4202",
+     "name": "Capital Outlay On Education, Sports, Art And Culture",
+     "page": 192,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "4220",
+     "name": "Capital Outlay On Information And Publicity",
+     "page": 192,
+     "accounts_2023_24": 0.0555,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0051,
+     "be_2025_26": 0.0001
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 159.0825,
+    "be_2024_25": 151.0277,
+    "re_2024_25": 243.2136,
+    "be_2025_26": 227.4688
+   },
+   "netPage": 192,
+   "gross": {
+    "accounts_2023_24": 159.0916,
+    "be_2024_25": 151.0277,
+    "re_2024_25": 243.5534,
+    "be_2025_26": 227.4688
+   },
+   "grossPage": 192
+  },
+  {
+   "no": "29",
+   "name": "Tourism - Art And Culture (Tourism, Culture And Religious Endowments",
+   "page": 194,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 194,
+     "accounts_2023_24": 2.6624,
+     "be_2024_25": 2.5521,
+     "re_2024_25": 4.7629,
+     "be_2025_26": 2.5521
+    },
+    {
+     "code": "2205",
+     "name": "Art And Culture",
+     "page": 194,
+     "accounts_2023_24": 139.1801,
+     "be_2024_25": 153.4496,
+     "re_2024_25": 160.3968,
+     "be_2025_26": 158.7969
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 194,
+     "accounts_2023_24": 8.8174,
+     "be_2024_25": 9.3951,
+     "re_2024_25": 9.9199,
+     "be_2025_26": 10.6345
+    },
+    {
+     "code": "3452",
+     "name": "Tourism",
+     "page": 195,
+     "accounts_2023_24": 37.0394,
+     "be_2024_25": 38.2016,
+     "re_2024_25": 51.23,
+     "be_2025_26": 40.0083
+    },
+    {
+     "code": "4202",
+     "name": "Capital Outlay On Education, Sports, Art And Culture",
+     "page": 195,
+     "accounts_2023_24": 42.03,
+     "be_2024_25": 49.7151,
+     "re_2024_25": 61.1957,
+     "be_2025_26": 77.7088
+    },
+    {
+     "code": "5054",
+     "name": "Capital Outlay On Roads And Bridges",
+     "page": 195,
+     "accounts_2023_24": -3.9377,
+     "be_2024_25": 0.0,
+     "re_2024_25": -0.4738,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "5452",
+     "name": "Capital Outlay On Tourism",
+     "page": 196,
+     "accounts_2023_24": 81.3884,
+     "be_2024_25": 113.8206,
+     "re_2024_25": 175.4285,
+     "be_2025_26": 232.4601
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 196,
+     "accounts_2023_24": 1.2358,
+     "be_2024_25": 1.5,
+     "re_2024_25": 2.0,
+     "be_2025_26": 2.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 3.2901,
+    "be_2024_25": 8.733,
+    "re_2024_25": 11.3182,
+    "be_2025_26": 1.7661
+   },
+   "other800Lines": 3,
+   "net": {
+    "accounts_2023_24": 308.4158,
+    "be_2024_25": 368.6341,
+    "re_2024_25": 464.46,
+    "be_2025_26": 524.1607
+   },
+   "netPage": 196,
+   "gross": {
+    "accounts_2023_24": 321.0072,
+    "be_2024_25": 378.6341,
+    "re_2024_25": 476.2622,
+    "be_2025_26": 524.1608
+   },
+   "grossPage": 196
+  },
+  {
+   "no": "30",
+   "name": "Stationery And Printing (Tamil Development And Information Department)",
+   "page": 198,
+   "heads": [
+    {
+     "code": "2058",
+     "name": "Stationery And Printing",
+     "page": 198,
+     "accounts_2023_24": 159.8394,
+     "be_2024_25": 186.9146,
+     "re_2024_25": 183.442,
+     "be_2025_26": 190.5092
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 198,
+     "accounts_2023_24": 0.487,
+     "be_2024_25": 0.25,
+     "re_2024_25": 0.25,
+     "be_2025_26": 0.25
+    },
+    {
+     "code": "4058",
+     "name": "Capital Outlay On Stationery And Printing",
+     "page": 198,
+     "accounts_2023_24": 23.2725,
+     "be_2024_25": 18.4954,
+     "re_2024_25": 33.0317,
+     "be_2025_26": 0.0005
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 2.7843,
+    "be_2024_25": 0.0,
+    "re_2024_25": 0.0,
+    "be_2025_26": 0.0
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 183.5989,
+    "be_2024_25": 205.66,
+    "re_2024_25": 216.7237,
+    "be_2025_26": 190.7597
+   },
+   "netPage": 198,
+   "gross": {
+    "accounts_2023_24": 183.5989,
+    "be_2024_25": 205.66,
+    "re_2024_25": 217.0225,
+    "be_2025_26": 190.7597
+   },
+   "grossPage": 198
+  },
+  {
+   "no": "31",
+   "name": "Information Technology And Digital Services Department",
+   "page": 200,
+   "heads": [
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 200,
+     "accounts_2023_24": 3.8195,
+     "be_2024_25": 8.2508,
+     "re_2024_25": 8.2508,
+     "be_2025_26": 6.8708
+    },
+    {
+     "code": "2220",
+     "name": "Information And Publicity",
+     "page": 200,
+     "accounts_2023_24": 7.4133,
+     "be_2024_25": 7.7339,
+     "re_2024_25": 7.7475,
+     "be_2025_26": 8.8359
+    },
+    {
+     "code": "2852",
+     "name": "Industries",
+     "page": 200,
+     "accounts_2023_24": 67.4862,
+     "be_2024_25": 99.0292,
+     "re_2024_25": 104.1057,
+     "be_2025_26": 109.7679
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 201,
+     "accounts_2023_24": 3.7817,
+     "be_2024_25": 4.9048,
+     "re_2024_25": 10.7308,
+     "be_2025_26": 4.7649
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 201,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.4,
+     "re_2024_25": 0.4,
+     "be_2025_26": 0.5
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 47.017,
+    "be_2024_25": 44.0278,
+    "re_2024_25": 57.2545,
+    "be_2025_26": 75.7009
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 82.5007,
+    "be_2024_25": 120.3187,
+    "re_2024_25": 131.2348,
+    "be_2025_26": 130.7395
+   },
+   "netPage": 201,
+   "gross": {
+    "accounts_2023_24": 87.6125,
+    "be_2024_25": 120.3188,
+    "re_2024_25": 141.2348,
+    "be_2025_26": 130.7396
+   },
+   "grossPage": 201
+  },
+  {
+   "no": "32",
+   "name": "Labour Welfare And Skill Development Department",
+   "page": 203,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 203,
+     "accounts_2023_24": 7.4929,
+     "be_2024_25": 12.284,
+     "re_2024_25": 12.2783,
+     "be_2025_26": 0.9819
+    },
+    {
+     "code": "2210",
+     "name": "Medical And Public Health",
+     "page": 203,
+     "accounts_2023_24": 673.5185,
+     "be_2024_25": 689.1486,
+     "re_2024_25": 748.9113,
+     "be_2025_26": 824.5052
+    },
+    {
+     "code": "2225",
+     "name": "Welfare Of Scheduled Caste, Scheduled Tribes, Other Backward",
+     "page": 204,
+     "accounts_2023_24": 8.8993,
+     "be_2024_25": 11.6212,
+     "re_2024_25": 10.4977,
+     "be_2025_26": 10.9863
+    },
+    {
+     "code": "2230",
+     "name": "Labour, Employment And Skill Development",
+     "page": 205,
+     "accounts_2023_24": 814.3558,
+     "be_2024_25": 865.8674,
+     "re_2024_25": 868.7528,
+     "be_2025_26": 935.016
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 206,
+     "accounts_2023_24": 27.2034,
+     "be_2024_25": 40.2125,
+     "re_2024_25": 16.0438,
+     "be_2025_26": 17.1894
+    },
+    {
+     "code": "2250",
+     "name": "Other Social Services",
+     "page": 206,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0003,
+     "re_2024_25": 0.0003,
+     "be_2025_26": 0.0003
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 206,
+     "accounts_2023_24": 12.708,
+     "be_2024_25": 14.4756,
+     "re_2024_25": 14.1808,
+     "be_2025_26": 16.2349
+    },
+    {
+     "code": "3475",
+     "name": "Other General Economic Services",
+     "page": 206,
+     "accounts_2023_24": 15.2348,
+     "be_2024_25": 16.3036,
+     "re_2024_25": 17.3332,
+     "be_2025_26": 18.1146
+    },
+    {
+     "code": "4250",
+     "name": "Capital Outlay On Other Social Services",
+     "page": 206,
+     "accounts_2023_24": 122.6061,
+     "be_2024_25": 102.0802,
+     "re_2024_25": 89.9192,
+     "be_2025_26": 149.7804
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 207,
+     "accounts_2023_24": 2.6475,
+     "be_2024_25": 2.0,
+     "re_2024_25": 2.0,
+     "be_2025_26": 2.2
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 34.5171,
+    "be_2024_25": 31.7802,
+    "re_2024_25": 15.9248,
+    "be_2025_26": 16.8942
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 1684.6663,
+    "be_2024_25": 1753.9934,
+    "re_2024_25": 1779.9174,
+    "be_2025_26": 1975.009
+   },
+   "netPage": 207,
+   "gross": {
+    "accounts_2023_24": 1686.466,
+    "be_2024_25": 1753.9935,
+    "re_2024_25": 1779.9174,
+    "be_2025_26": 1975.009
+   },
+   "grossPage": 207
+  },
+  {
+   "no": "33",
+   "name": "Law Department",
+   "page": 208,
+   "heads": [
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 208,
+     "accounts_2023_24": 24.4164,
+     "be_2024_25": 23.5112,
+     "re_2024_25": 23.7766,
+     "be_2025_26": 27.3404
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 208,
+     "accounts_2023_24": 1.2264,
+     "be_2024_25": 1.0002,
+     "re_2024_25": 1.0002,
+     "be_2025_26": 1.0002
+    },
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 208,
+     "accounts_2023_24": 65.145,
+     "be_2024_25": 61.5522,
+     "re_2024_25": 62.38,
+     "be_2025_26": 66.7245
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 208,
+     "accounts_2023_24": 3.9981,
+     "be_2024_25": 5.5,
+     "re_2024_25": 5.5,
+     "be_2025_26": 5.5
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 209,
+     "accounts_2023_24": 1.9492,
+     "be_2024_25": 0.4,
+     "re_2024_25": 2.3712,
+     "be_2025_26": 2.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 3.9981,
+    "be_2024_25": 5.5,
+    "re_2024_25": 5.5,
+    "be_2025_26": 5.5
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 96.7351,
+    "be_2024_25": 91.9636,
+    "re_2024_25": 95.028,
+    "be_2025_26": 102.5651
+   },
+   "netPage": 209,
+   "gross": {
+    "accounts_2023_24": 96.7351,
+    "be_2024_25": 91.9636,
+    "re_2024_25": 95.028,
+    "be_2025_26": 102.5651
+   },
+   "grossPage": 209
+  },
+  {
+   "no": "34",
+   "name": "Municipal Administration And Water Supply Department",
+   "page": 210,
+   "heads": [
+    {
+     "code": "2215",
+     "name": "Water Supply And Sanitation",
+     "page": 210,
+     "accounts_2023_24": 89.319,
+     "be_2024_25": 310.204,
+     "re_2024_25": 193.5727,
+     "be_2025_26": 192.7591
+    },
+    {
+     "code": "2217",
+     "name": "Urban Development",
+     "page": 212,
+     "accounts_2023_24": 657.9538,
+     "be_2024_25": 1445.0036,
+     "re_2024_25": 375.1715,
+     "be_2025_26": 873.2516
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 212,
+     "accounts_2023_24": 14.1761,
+     "be_2024_25": 16.5521,
+     "re_2024_25": 15.8245,
+     "be_2025_26": 16.8493
+    },
+    {
+     "code": "2515",
+     "name": "Other Rural Development Programmes",
+     "page": 212,
+     "accounts_2023_24": 17.9628,
+     "be_2024_25": 117.249,
+     "re_2024_25": 116.892,
+     "be_2025_26": 168.838
+    },
+    {
+     "code": "2551",
+     "name": "Hill Areas",
+     "page": 212,
+     "accounts_2023_24": -0.0006,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "3475",
+     "name": "Other General Economic Services",
+     "page": 213,
+     "accounts_2023_24": 69.1455,
+     "be_2024_25": 142.0781,
+     "re_2024_25": 145.2855,
+     "be_2025_26": 142.2112
+    },
+    {
+     "code": "3604",
+     "name": "Compensation And Assignments To Local Bodies And Panchayat",
+     "page": 213,
+     "accounts_2023_24": 11392.0673,
+     "be_2024_25": 11788.0823,
+     "re_2024_25": 11761.3435,
+     "be_2025_26": 12987.1246
+    },
+    {
+     "code": "4215",
+     "name": "Capital Outlay On Water Supply And Sanitation",
+     "page": 214,
+     "accounts_2023_24": 4486.7694,
+     "be_2024_25": 6145.3303,
+     "re_2024_25": 6717.2456,
+     "be_2025_26": 4230.8345
+    },
+    {
+     "code": "4217",
+     "name": "Capital Outlay On Urban Development",
+     "page": 215,
+     "accounts_2023_24": 3014.5009,
+     "be_2024_25": 4026.8105,
+     "re_2024_25": 4810.6862,
+     "be_2025_26": 5960.9436
+    },
+    {
+     "code": "4515",
+     "name": "Capital Outlay On Other Rural Development",
+     "page": 215,
+     "accounts_2023_24": 279.4,
+     "be_2024_25": 200.0001,
+     "re_2024_25": 269.1206,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "5054",
+     "name": "Capital Outlay On Roads And Bridges",
+     "page": 215,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 300.0
+    },
+    {
+     "code": "6215",
+     "name": "Loans For Water Supply And Sanitation",
+     "page": 215,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "6217",
+     "name": "Loans For Urban Development",
+     "page": 215,
+     "accounts_2023_24": 675.28,
+     "be_2024_25": 1258.0,
+     "re_2024_25": 778.8036,
+     "be_2025_26": 1403.8179
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 216,
+     "accounts_2023_24": 0.34,
+     "be_2024_25": 1.0,
+     "re_2024_25": 1.405,
+     "be_2025_26": 1.0
+    },
+    {
+     "code": "7615",
+     "name": "Miscellaneous Loans",
+     "page": 216,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 3159.9859,
+    "be_2024_25": 4257.4788,
+    "re_2024_25": 3748.6955,
+    "be_2025_26": 4284.7608
+   },
+   "other800Lines": 9,
+   "net": {
+    "accounts_2023_24": 20696.9142,
+    "be_2024_25": 25450.3102,
+    "re_2024_25": 25185.3508,
+    "be_2025_26": 26277.6299
+   },
+   "netPage": 216,
+   "gross": {
+    "accounts_2023_24": 22087.991,
+    "be_2024_25": 25857.9545,
+    "re_2024_25": 25747.8609,
+    "be_2025_26": 26677.6299
+   },
+   "grossPage": 216
+  },
+  {
+   "no": "35",
+   "name": "Human Resources Management Department",
+   "page": 218,
+   "heads": [
+    {
+     "code": "2051",
+     "name": "Public Service Commission",
+     "page": 218,
+     "accounts_2023_24": 94.2386,
+     "be_2024_25": 127.5818,
+     "re_2024_25": 145.1312,
+     "be_2025_26": 137.8908
+    },
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 218,
+     "accounts_2023_24": 34.7305,
+     "be_2024_25": 38.5043,
+     "re_2024_25": 38.8455,
+     "be_2025_26": 40.8378
+    },
+    {
+     "code": "2053",
+     "name": "District Administration",
+     "page": 218,
+     "accounts_2023_24": 5.1262,
+     "be_2024_25": 6.058,
+     "re_2024_25": 5.9025,
+     "be_2025_26": 9.0265
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 218,
+     "accounts_2023_24": 0.3286,
+     "be_2024_25": 0.3473,
+     "re_2024_25": 0.3473,
+     "be_2025_26": 0.3473
+    },
+    {
+     "code": "2062",
+     "name": "Vigilance",
+     "page": 219,
+     "accounts_2023_24": 102.8133,
+     "be_2024_25": 112.5634,
+     "re_2024_25": 110.4381,
+     "be_2025_26": 116.6081
+    },
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 219,
+     "accounts_2023_24": 20.0089,
+     "be_2024_25": 19.4691,
+     "re_2024_25": 20.3771,
+     "be_2025_26": 21.5783
+    },
+    {
+     "code": "2075",
+     "name": "Miscellaneous General Services",
+     "page": 219,
+     "accounts_2023_24": 0.0024,
+     "be_2024_25": 0.0128,
+     "re_2024_25": 0.0128,
+     "be_2025_26": 0.0128
+    },
+    {
+     "code": "2225",
+     "name": "Welfare Of Scheduled Caste, Scheduled Tribes, Other Backward",
+     "page": 219,
+     "accounts_2023_24": 4.1999,
+     "be_2024_25": 4.0405,
+     "re_2024_25": 8.4617,
+     "be_2025_26": 6.0327
+    },
+    {
+     "code": "4070",
+     "name": "Capital Outlay On Other Administrative Services",
+     "page": 220,
+     "accounts_2023_24": 2.5367,
+     "be_2024_25": 0.0005,
+     "re_2024_25": 2.853,
+     "be_2025_26": 0.0004
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 220,
+     "accounts_2023_24": 2.7736,
+     "be_2024_25": 3.0,
+     "re_2024_25": 4.3029,
+     "be_2025_26": 3.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 6.1403,
+    "be_2024_25": 3.9139,
+    "re_2024_25": 10.2078,
+    "be_2025_26": 4.8662
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 266.7587,
+    "be_2024_25": 311.5777,
+    "re_2024_25": 336.6721,
+    "be_2025_26": 335.3347
+   },
+   "netPage": 220,
+   "gross": {
+    "accounts_2023_24": 266.9513,
+    "be_2024_25": 311.5777,
+    "re_2024_25": 336.6721,
+    "be_2025_26": 335.3347
+   },
+   "grossPage": 220
+  },
+  {
+   "no": "36",
+   "name": "Planning, Development And Special Initiatives Department",
+   "page": 222,
+   "heads": [
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 222,
+     "accounts_2023_24": 8.7921,
+     "be_2024_25": 10.355,
+     "re_2024_25": 9.4586,
+     "be_2025_26": 10.8524
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 222,
+     "accounts_2023_24": 0.1343,
+     "be_2024_25": 0.1389,
+     "re_2024_25": 0.1389,
+     "be_2025_26": 0.1389
+    },
+    {
+     "code": "2220",
+     "name": "Information And Publicity",
+     "page": 222,
+     "accounts_2023_24": 0.022,
+     "be_2024_25": 0.05,
+     "re_2024_25": 0.025,
+     "be_2025_26": 0.025
+    },
+    {
+     "code": "2401",
+     "name": "Crop Husbandry",
+     "page": 222,
+     "accounts_2023_24": 9.638,
+     "be_2024_25": 10.5566,
+     "re_2024_25": 11.2422,
+     "be_2025_26": 9.6724
+    },
+    {
+     "code": "2515",
+     "name": "Other Rural Development Programmes",
+     "page": 222,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "2551",
+     "name": "Hill Areas",
+     "page": 223,
+     "accounts_2023_24": 1.9273,
+     "be_2024_25": 5.0657,
+     "re_2024_25": 2.0328,
+     "be_2025_26": 2.2618
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 223,
+     "accounts_2023_24": 18.8535,
+     "be_2024_25": 19.906,
+     "re_2024_25": 20.9023,
+     "be_2025_26": 22.8869
+    },
+    {
+     "code": "3454",
+     "name": "Census Surveys And",
+     "page": 223,
+     "accounts_2023_24": 91.4325,
+     "be_2024_25": 101.3981,
+     "re_2024_25": 108.5688,
+     "be_2025_26": 118.9231
+    },
+    {
+     "code": "3475",
+     "name": "Other General Economic Services",
+     "page": 224,
+     "accounts_2023_24": 24.5509,
+     "be_2024_25": 183.2904,
+     "re_2024_25": 135.7421,
+     "be_2025_26": 184.5983
+    },
+    {
+     "code": "4551",
+     "name": "Capital Outlay On Hill Areas",
+     "page": 224,
+     "accounts_2023_24": 74.2465,
+     "be_2024_25": 50.0,
+     "re_2024_25": 74.25,
+     "be_2025_26": 74.25
+    },
+    {
+     "code": "5475",
+     "name": "Capital Outlay On Other General Economic Services",
+     "page": 224,
+     "accounts_2023_24": 48.1961,
+     "be_2024_25": 25.0001,
+     "re_2024_25": 1.4001,
+     "be_2025_26": 25.0001
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 224,
+     "accounts_2023_24": 1.0265,
+     "be_2024_25": 1.0,
+     "re_2024_25": 1.0,
+     "be_2025_26": 1.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 89.673,
+    "be_2024_25": 137.5329,
+    "re_2024_25": 152.1247,
+    "be_2025_26": 139.85
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 278.8197,
+    "be_2024_25": 406.7609,
+    "re_2024_25": 364.7609,
+    "be_2025_26": 449.609
+   },
+   "netPage": 224,
+   "gross": {
+    "accounts_2023_24": 280.8336,
+    "be_2024_25": 412.3018,
+    "re_2024_25": 365.2274,
+    "be_2025_26": 450.0299
+   },
+   "grossPage": 224
+  },
+  {
+   "no": "37",
+   "name": "Prohibition And Excise (Home, Prohibition And Excise Department)",
+   "page": 226,
+   "heads": [
+    {
+     "code": "2039",
+     "name": "State Excise",
+     "page": 226,
+     "accounts_2023_24": 185.9232,
+     "be_2024_25": 202.0556,
+     "re_2024_25": 199.2936,
+     "be_2025_26": 213.0449
+    },
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 226,
+     "accounts_2023_24": 1.0476,
+     "be_2024_25": 1.1472,
+     "re_2024_25": 1.0159,
+     "be_2025_26": 3.6321
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 226,
+     "accounts_2023_24": 6.3514,
+     "be_2024_25": 9.0,
+     "re_2024_25": 10.0,
+     "be_2025_26": 10.0
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 193.3222,
+    "be_2024_25": 212.2028,
+    "re_2024_25": 210.3095,
+    "be_2025_26": 226.677
+   },
+   "netPage": 226,
+   "gross": {
+    "accounts_2023_24": 193.3491,
+    "be_2024_25": 212.2028,
+    "re_2024_25": 210.3095,
+    "be_2025_26": 226.677
+   },
+   "grossPage": 226
+  },
+  {
+   "no": "38",
+   "name": "Public Department",
+   "page": 228,
+   "heads": [
+    {
+     "code": "2014",
+     "name": "Administration Of Justice",
+     "page": 228,
+     "accounts_2023_24": 1.5983,
+     "be_2024_25": 1.4168,
+     "re_2024_25": 1.7242,
+     "be_2025_26": 1.5884
+    },
+    {
+     "code": "2015",
+     "name": "Elections",
+     "page": 228,
+     "accounts_2023_24": 285.7691,
+     "be_2024_25": 1009.8446,
+     "re_2024_25": 1027.6083,
+     "be_2025_26": 354.7755
+    },
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 228,
+     "accounts_2023_24": 71.445,
+     "be_2024_25": 71.5532,
+     "re_2024_25": 79.6556,
+     "be_2025_26": 79.2811
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 228,
+     "accounts_2023_24": 29.1652,
+     "be_2024_25": 12.2248,
+     "re_2024_25": 12.2248,
+     "be_2025_26": 12.2248
+    },
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 229,
+     "accounts_2023_24": 41.595,
+     "be_2024_25": 48.9712,
+     "re_2024_25": 48.3535,
+     "be_2025_26": 47.2943
+    },
+    {
+     "code": "2075",
+     "name": "Miscellaneous General Services",
+     "page": 229,
+     "accounts_2023_24": 9.1609,
+     "be_2024_25": 15.4409,
+     "re_2024_25": 22.8032,
+     "be_2025_26": 15.4259
+    },
+    {
+     "code": "2216",
+     "name": "Housing",
+     "page": 229,
+     "accounts_2023_24": 0.35,
+     "be_2024_25": 0.4199,
+     "re_2024_25": 0.4199,
+     "be_2025_26": 0.4199
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 230,
+     "accounts_2023_24": 207.4822,
+     "be_2024_25": 205.0423,
+     "re_2024_25": 216.3138,
+     "be_2025_26": 209.2637
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 230,
+     "accounts_2023_24": 1.9994,
+     "be_2024_25": 1.9928,
+     "re_2024_25": 2.0817,
+     "be_2025_26": 2.0254
+    },
+    {
+     "code": "4070",
+     "name": "Capital Outlay On Other Administrative Services",
+     "page": 230,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 2.5,
+     "be_2025_26": 1.58
+    },
+    {
+     "code": "4235",
+     "name": "Capital Outlay On Social Security And Welfare",
+     "page": 231,
+     "accounts_2023_24": 165.2664,
+     "be_2024_25": 111.3,
+     "re_2024_25": 83.2652,
+     "be_2025_26": 84.8742
+    },
+    {
+     "code": "4425",
+     "name": "Capital Outlay On Co- Operation",
+     "page": 231,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 231,
+     "accounts_2023_24": 14.4832,
+     "be_2024_25": 8.0,
+     "re_2024_25": 13.0,
+     "be_2025_26": 15.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 26.7134,
+    "be_2024_25": 29.5958,
+    "re_2024_25": 48.4495,
+    "be_2025_26": 23.4441
+   },
+   "other800Lines": 5,
+   "net": {
+    "accounts_2023_24": 828.3147,
+    "be_2024_25": 1486.2066,
+    "re_2024_25": 1509.9503,
+    "be_2025_26": 823.7533
+   },
+   "netPage": 231,
+   "gross": {
+    "accounts_2023_24": 828.634,
+    "be_2024_25": 1486.2066,
+    "re_2024_25": 1509.9503,
+    "be_2025_26": 823.7533
+   },
+   "grossPage": 231
+  },
+  {
+   "no": "39",
+   "name": "Buildings (Public Works Department)",
+   "page": 233,
+   "heads": [
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 233,
+     "accounts_2023_24": 6.3772,
+     "be_2024_25": 7.0596,
+     "re_2024_25": 7.9,
+     "be_2025_26": 7.5848
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 233,
+     "accounts_2023_24": -1.1547,
+     "be_2024_25": 232.2272,
+     "re_2024_25": 252.2769,
+     "be_2025_26": 206.777
+    },
+    {
+     "code": "2216",
+     "name": "Housing",
+     "page": 233,
+     "accounts_2023_24": 58.9026,
+     "be_2024_25": 62.1727,
+     "re_2024_25": 61.6908,
+     "be_2025_26": 100.298
+    },
+    {
+     "code": "2551",
+     "name": "Hill Areas",
+     "page": 233,
+     "accounts_2023_24": 0.1769,
+     "be_2024_25": 0.18,
+     "re_2024_25": 0.18,
+     "be_2025_26": 0.3624
+    },
+    {
+     "code": "4059",
+     "name": "Capital Outlay On Public Works",
+     "page": 234,
+     "accounts_2023_24": 485.6751,
+     "be_2024_25": 864.3632,
+     "re_2024_25": 792.5616,
+     "be_2025_26": 1495.4522
+    },
+    {
+     "code": "4202",
+     "name": "Capital Outlay On Education, Sports, Art And Culture",
+     "page": 234,
+     "accounts_2023_24": 178.2611,
+     "be_2024_25": 145.6247,
+     "re_2024_25": 155.2737,
+     "be_2025_26": 99.114
+    },
+    {
+     "code": "4210",
+     "name": "Capital Outlay On Medical And Public Health",
+     "page": 234,
+     "accounts_2023_24": 223.398,
+     "be_2024_25": 46.7449,
+     "re_2024_25": 67.1097,
+     "be_2025_26": 44.9368
+    },
+    {
+     "code": "4215",
+     "name": "Capital Outlay On Water Supply And Sanitation",
+     "page": 235,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 10.3365,
+     "re_2024_25": 11.4444,
+     "be_2025_26": 11.7684
+    },
+    {
+     "code": "4216",
+     "name": "Capital Outlay On Housing",
+     "page": 235,
+     "accounts_2023_24": 92.7989,
+     "be_2024_25": 190.1116,
+     "re_2024_25": 170.4628,
+     "be_2025_26": 263.6891
+    },
+    {
+     "code": "4220",
+     "name": "Capital Outlay On Information And Publicity",
+     "page": 235,
+     "accounts_2023_24": 147.3477,
+     "be_2024_25": 86.3185,
+     "re_2024_25": 123.8519,
+     "be_2025_26": 55.4166
+    },
+    {
+     "code": "4225",
+     "name": "Capital Outlay On Welfare Of Scheduled Castes, Scheduled",
+     "page": 235,
+     "accounts_2023_24": 7.3381,
+     "be_2024_25": 4.0798,
+     "re_2024_25": 4.5171,
+     "be_2025_26": 4.6449
+    },
+    {
+     "code": "4235",
+     "name": "Capital Outlay On Social Security And Welfare",
+     "page": 236,
+     "accounts_2023_24": 2.953,
+     "be_2024_25": 1.2142,
+     "re_2024_25": 1.3443,
+     "be_2025_26": 1.3824
+    },
+    {
+     "code": "4403",
+     "name": "Capital Outlay On Animal Husbandry",
+     "page": 236,
+     "accounts_2023_24": 8.6686,
+     "be_2024_25": 11.5523,
+     "re_2024_25": 12.7906,
+     "be_2025_26": 13.1526
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 236,
+     "accounts_2023_24": 0.4331,
+     "be_2024_25": 0.5,
+     "re_2024_25": 0.5,
+     "be_2025_26": 0.8
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 274.7672,
+    "be_2024_25": 133.0923,
+    "re_2024_25": 147.3579,
+    "be_2025_26": 151.5291
+   },
+   "other800Lines": 9,
+   "net": {
+    "accounts_2023_24": 1211.1756,
+    "be_2024_25": 1662.4852,
+    "re_2024_25": 1661.9038,
+    "be_2025_26": 2305.3792
+   },
+   "netPage": 236,
+   "gross": {
+    "accounts_2023_24": 1570.22,
+    "be_2024_25": 1795.5776,
+    "re_2024_25": 1809.3863,
+    "be_2025_26": 2456.9083
+   },
+   "grossPage": 236
+  },
+  {
+   "no": "40",
+   "name": "Water Resources Department",
+   "page": 238,
+   "heads": [
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 238,
+     "accounts_2023_24": 16.2493,
+     "be_2024_25": 18.1816,
+     "re_2024_25": 18.2865,
+     "be_2025_26": 18.6723
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 238,
+     "accounts_2023_24": 8.0923,
+     "be_2024_25": 6.7683,
+     "re_2024_25": 4.6143,
+     "be_2025_26": 4.9242
+    },
+    {
+     "code": "2215",
+     "name": "Water Supply And Sanitation",
+     "page": 238,
+     "accounts_2023_24": 10.6656,
+     "be_2024_25": 114.8571,
+     "re_2024_25": 111.1825,
+     "be_2025_26": 112.5002
+    },
+    {
+     "code": "2216",
+     "name": "Housing",
+     "page": 238,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 11.864,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 12.864
+    },
+    {
+     "code": "2700",
+     "name": "Major Irrigation",
+     "page": 239,
+     "accounts_2023_24": 747.1164,
+     "be_2024_25": 736.1588,
+     "re_2024_25": 834.5376,
+     "be_2025_26": 931.4398
+    },
+    {
+     "code": "2701",
+     "name": "Medium Irrigation",
+     "page": 240,
+     "accounts_2023_24": 1906.9782,
+     "be_2024_25": 2772.595,
+     "re_2024_25": 2331.9908,
+     "be_2025_26": 3421.6248
+    },
+    {
+     "code": "2702",
+     "name": "Minor Irrigation",
+     "page": 240,
+     "accounts_2023_24": 135.4082,
+     "be_2024_25": 152.2432,
+     "re_2024_25": 152.1905,
+     "be_2025_26": 161.7582
+    },
+    {
+     "code": "2711",
+     "name": "Flood Control And Drainage",
+     "page": 241,
+     "accounts_2023_24": 209.084,
+     "be_2024_25": 271.6134,
+     "re_2024_25": 225.608,
+     "be_2025_26": 243.4239
+    },
+    {
+     "code": "3056",
+     "name": "Inland Water Transport",
+     "page": 241,
+     "accounts_2023_24": 1.1143,
+     "be_2024_25": 0.8123,
+     "re_2024_25": 1.2033,
+     "be_2025_26": 1.2766
+    },
+    {
+     "code": "4215",
+     "name": "Capital Outlay On Water Supply And Sanitation",
+     "page": 241,
+     "accounts_2023_24": 6.4905,
+     "be_2024_25": 1.5271,
+     "re_2024_25": 8.9446,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "4700",
+     "name": "Capital Outlay On Major Irrigation",
+     "page": 242,
+     "accounts_2023_24": 2862.9334,
+     "be_2024_25": 2557.2047,
+     "re_2024_25": 1978.1195,
+     "be_2025_26": 2564.8635
+    },
+    {
+     "code": "4701",
+     "name": "Capital Outlay On Medium Irrigation",
+     "page": 243,
+     "accounts_2023_24": 374.8324,
+     "be_2024_25": 545.7385,
+     "re_2024_25": 401.9641,
+     "be_2025_26": 928.499
+    },
+    {
+     "code": "4702",
+     "name": "Capital Outlay On Minor Irrigation",
+     "page": 243,
+     "accounts_2023_24": 246.2154,
+     "be_2024_25": 250.4148,
+     "re_2024_25": 209.7034,
+     "be_2025_26": 164.4197
+    },
+    {
+     "code": "4711",
+     "name": "Capital Outlay On Flood Control Projects",
+     "page": 243,
+     "accounts_2023_24": 349.9524,
+     "be_2024_25": 706.077,
+     "re_2024_25": 955.201,
+     "be_2025_26": 697.0703
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 243,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.4,
+     "re_2024_25": 0.4627,
+     "be_2025_26": 1.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 3960.0087,
+    "be_2024_25": 4053.6066,
+    "re_2024_25": 3429.3291,
+    "be_2025_26": 4102.529
+   },
+   "other800Lines": 28,
+   "net": {
+    "accounts_2023_24": 6875.1324,
+    "be_2024_25": 8146.4558,
+    "re_2024_25": 7234.0089,
+    "be_2025_26": 9264.3365
+   },
+   "netPage": 244,
+   "gross": {
+    "accounts_2023_24": 7065.7337,
+    "be_2024_25": 8398.0417,
+    "re_2024_25": 7442.8083,
+    "be_2025_26": 9459.7468
+   },
+   "grossPage": 244
+  },
+  {
+   "no": "41",
+   "name": "Revenue And Disaster Management Department",
+   "page": 246,
+   "heads": [
+    {
+     "code": "2029",
+     "name": "Land Revenue",
+     "page": 246,
+     "accounts_2023_24": 405.2933,
+     "be_2024_25": 410.4842,
+     "re_2024_25": 436.8319,
+     "be_2025_26": 433.3616
+    },
+    {
+     "code": "2035",
+     "name": "Collection Of Other Taxes On Property And Capital Transactions",
+     "page": 246,
+     "accounts_2023_24": 12.1185,
+     "be_2024_25": 14.3113,
+     "re_2024_25": 13.5576,
+     "be_2025_26": 14.3954
+    },
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 246,
+     "accounts_2023_24": 23.8905,
+     "be_2024_25": 27.2031,
+     "re_2024_25": 27.2022,
+     "be_2025_26": 28.8287
+    },
+    {
+     "code": "2053",
+     "name": "District Administration",
+     "page": 247,
+     "accounts_2023_24": 1886.9174,
+     "be_2024_25": 2001.0633,
+     "re_2024_25": 2028.8788,
+     "be_2025_26": 2524.1583
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 247,
+     "accounts_2023_24": 96.2187,
+     "be_2024_25": 97.4503,
+     "re_2024_25": 98.2481,
+     "be_2025_26": 96.1792
+    },
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 247,
+     "accounts_2023_24": 19.559,
+     "be_2024_25": 2.9837,
+     "re_2024_25": 12.9839,
+     "be_2025_26": 1.5234
+    },
+    {
+     "code": "2075",
+     "name": "Miscellaneous General Services",
+     "page": 247,
+     "accounts_2023_24": 0.7665,
+     "be_2024_25": 2.3155,
+     "re_2024_25": 20.4569,
+     "be_2025_26": 1.0464
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 248,
+     "accounts_2023_24": 5219.7765,
+     "be_2024_25": 5816.5207,
+     "re_2024_25": 5788.1066,
+     "be_2025_26": 5518.8529
+    },
+    {
+     "code": "2515",
+     "name": "Other Rural Development Programmes",
+     "page": 248,
+     "accounts_2023_24": 0.2245,
+     "be_2024_25": 0.1945,
+     "re_2024_25": 0.2883,
+     "be_2025_26": 0.3473
+    },
+    {
+     "code": "3454",
+     "name": "Census Surveys And",
+     "page": 248,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0002,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0002
+    },
+    {
+     "code": "3475",
+     "name": "Other General Economic Services",
+     "page": 249,
+     "accounts_2023_24": 8.9339,
+     "be_2024_25": 9.6217,
+     "re_2024_25": 10.962,
+     "be_2025_26": 10.506
+    },
+    {
+     "code": "3604",
+     "name": "Compensation And Assignments To Local Bodies And Panchayat",
+     "page": 249,
+     "accounts_2023_24": 0.5,
+     "be_2024_25": 0.3819,
+     "re_2024_25": 0.2445,
+     "be_2025_26": 0.3459
+    },
+    {
+     "code": "4070",
+     "name": "Capital Outlay On Other Administrative Services",
+     "page": 249,
+     "accounts_2023_24": 58.8736,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 3.6341,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "5053",
+     "name": "Capital Outlay On Civil Aviation",
+     "page": 249,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "5475",
+     "name": "Capital Outlay On Other General Economic Services",
+     "page": 249,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.007,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 250,
+     "accounts_2023_24": 1.41,
+     "be_2024_25": 0.5,
+     "re_2024_25": 0.946,
+     "be_2025_26": 1.5
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 77.9226,
+    "be_2024_25": 2.3259,
+    "re_2024_25": 35.6186,
+    "be_2025_26": 1.0541
+   },
+   "other800Lines": 5,
+   "net": {
+    "accounts_2023_24": 7734.4824,
+    "be_2024_25": 8383.0376,
+    "re_2024_25": 8442.3411,
+    "be_2025_26": 8631.0456
+   },
+   "netPage": 250,
+   "gross": {
+    "accounts_2023_24": 7979.9217,
+    "be_2024_25": 8383.0376,
+    "re_2024_25": 8442.3413,
+    "be_2025_26": 8631.0458
+   },
+   "grossPage": 250
+  },
+  {
+   "no": "42",
+   "name": "Rural Development And Panchayat Raj Department",
+   "page": 251,
+   "heads": [
+    {
+     "code": "2015",
+     "name": "Elections",
+     "page": 251,
+     "accounts_2023_24": 2.808,
+     "be_2024_25": 371.9231,
+     "re_2024_25": 6.7621,
+     "be_2025_26": 126.5727
+    },
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 251,
+     "accounts_2023_24": 5.1209,
+     "be_2024_25": 5.6926,
+     "re_2024_25": 5.9136,
+     "be_2025_26": 5.8852
+    },
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 251,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "2215",
+     "name": "Water Supply And Sanitation",
+     "page": 252,
+     "accounts_2023_24": 392.4666,
+     "be_2024_25": 400.0001,
+     "re_2024_25": 240.0,
+     "be_2025_26": 409.0
+    },
+    {
+     "code": "2216",
+     "name": "Housing",
+     "page": 252,
+     "accounts_2023_24": 172.9615,
+     "be_2024_25": 1572.2885,
+     "re_2024_25": 3172.2879,
+     "be_2025_26": 1943.3456
+    },
+    {
+     "code": "2225",
+     "name": "Welfare Of Scheduled Caste, Scheduled Tribes, Other Backward",
+     "page": 252,
+     "accounts_2023_24": 30.5863,
+     "be_2024_25": 0.0,
+     "re_2024_25": -0.1139,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 253,
+     "accounts_2023_24": 46.6068,
+     "be_2024_25": 103.1803,
+     "re_2024_25": 106.3855,
+     "be_2025_26": 166.7701
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 253,
+     "accounts_2023_24": 1.2997,
+     "be_2024_25": 1.7317,
+     "re_2024_25": 1.7116,
+     "be_2025_26": 1.8105
+    },
+    {
+     "code": "2501",
+     "name": "Special Programmes For Rural Development",
+     "page": 253,
+     "accounts_2023_24": 638.1787,
+     "be_2024_25": 762.596,
+     "re_2024_25": 1100.8445,
+     "be_2025_26": 1155.0959
+    },
+    {
+     "code": "2505",
+     "name": "Rural Employment",
+     "page": 254,
+     "accounts_2023_24": 4044.2249,
+     "be_2024_25": 3964.9163,
+     "re_2024_25": 3681.2235,
+     "be_2025_26": 3890.6309
+    },
+    {
+     "code": "2515",
+     "name": "Other Rural Development Programmes",
+     "page": 255,
+     "accounts_2023_24": 1927.4226,
+     "be_2024_25": 1687.2074,
+     "re_2024_25": 2434.7205,
+     "be_2025_26": 3088.9072
+    },
+    {
+     "code": "2810",
+     "name": "New And Renewable Energy",
+     "page": 255,
+     "accounts_2023_24": 0.3126,
+     "be_2024_25": 1.33,
+     "re_2024_25": 1.0765,
+     "be_2025_26": 1.0258
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 255,
+     "accounts_2023_24": 11.174,
+     "be_2024_25": 12.5239,
+     "re_2024_25": 13.0479,
+     "be_2025_26": 13.7057
+    },
+    {
+     "code": "3454",
+     "name": "Census Surveys And",
+     "page": 255,
+     "accounts_2023_24": 0.7657,
+     "be_2024_25": 0.0,
+     "re_2024_25": -0.0016,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "3604",
+     "name": "Compensation And Assignments To Local Bodies And Panchayat",
+     "page": 256,
+     "accounts_2023_24": 12171.0118,
+     "be_2024_25": 13027.9664,
+     "re_2024_25": 12340.5243,
+     "be_2025_26": 13864.1726
+    },
+    {
+     "code": "4202",
+     "name": "Capital Outlay On Education, Sports, Art And Culture",
+     "page": 256,
+     "accounts_2023_24": 2.262,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "4215",
+     "name": "Capital Outlay On Water Supply And Sanitation",
+     "page": 256,
+     "accounts_2023_24": -0.7241,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "4216",
+     "name": "Capital Outlay On Housing",
+     "page": 257,
+     "accounts_2023_24": -80.1488,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "4235",
+     "name": "Capital Outlay On Social Security And Welfare",
+     "page": 257,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.1,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "4515",
+     "name": "Capital Outlay On Other Rural Development",
+     "page": 257,
+     "accounts_2023_24": 1879.2903,
+     "be_2024_25": 5223.05,
+     "re_2024_25": 3720.9504,
+     "be_2025_26": 4796.5779
+    },
+    {
+     "code": "4702",
+     "name": "Capital Outlay On Minor Irrigation",
+     "page": 257,
+     "accounts_2023_24": -87.5095,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 257,
+     "accounts_2023_24": 0.82,
+     "be_2024_25": 0.5,
+     "re_2024_25": 1.65,
+     "be_2025_26": 1.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 576.4765,
+    "be_2024_25": 2033.8482,
+    "re_2024_25": 3518.2638,
+    "be_2025_26": 1237.5601
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 21158.93,
+    "be_2024_25": 27134.9065,
+    "re_2024_25": 26827.0828,
+    "be_2025_26": 29464.5001
+   },
+   "netPage": 257,
+   "gross": {
+    "accounts_2023_24": 21728.8835,
+    "be_2024_25": 27922.3486,
+    "re_2024_25": 26989.2278,
+    "be_2025_26": 29464.5002
+   },
+   "grossPage": 257
+  },
+  {
+   "no": "43",
+   "name": "School Education Department",
+   "page": 259,
+   "heads": [
+    {
+     "code": "2051",
+     "name": "Public Service Commission",
+     "page": 259,
+     "accounts_2023_24": 22.0542,
+     "be_2024_25": 47.5745,
+     "re_2024_25": 35.1347,
+     "be_2025_26": 51.4159
+    },
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 259,
+     "accounts_2023_24": 165.748,
+     "be_2024_25": 201.05,
+     "re_2024_25": 101.05,
+     "be_2025_26": 201.05
+    },
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 261,
+     "accounts_2023_24": 37905.2832,
+     "be_2024_25": 42399.6055,
+     "re_2024_25": 38145.468,
+     "be_2025_26": 44422.6607
+    },
+    {
+     "code": "2204",
+     "name": "Sports And Youth Services",
+     "page": 261,
+     "accounts_2023_24": 5.2548,
+     "be_2024_25": 5.6156,
+     "re_2024_25": 11.1499,
+     "be_2025_26": 0.3319
+    },
+    {
+     "code": "2205",
+     "name": "Art And Culture",
+     "page": 261,
+     "accounts_2023_24": 261.4739,
+     "be_2024_25": 410.1221,
+     "re_2024_25": 407.3236,
+     "be_2025_26": 518.9927
+    },
+    {
+     "code": "2225",
+     "name": "Welfare Of Scheduled Caste, Scheduled Tribes, Other Backward",
+     "page": 262,
+     "accounts_2023_24": 287.4897,
+     "be_2024_25": 356.7276,
+     "re_2024_25": 345.4842,
+     "be_2025_26": 364.0951
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 262,
+     "accounts_2023_24": 2.87,
+     "be_2024_25": 2.03,
+     "re_2024_25": 3.412,
+     "be_2025_26": 3.712
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 262,
+     "accounts_2023_24": 12.6449,
+     "be_2024_25": 12.3894,
+     "re_2024_25": 16.0417,
+     "be_2025_26": 15.8168
+    },
+    {
+     "code": "4202",
+     "name": "Capital Outlay On Education, Sports, Art And Culture",
+     "page": 262,
+     "accounts_2023_24": 352.1236,
+     "be_2024_25": 516.7631,
+     "re_2024_25": 1259.5919,
+     "be_2025_26": 1109.7028
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 263,
+     "accounts_2023_24": 0.5673,
+     "be_2024_25": 0.5,
+     "re_2024_25": 1.0,
+     "be_2025_26": 1.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 1174.6221,
+    "be_2024_25": 1275.863,
+    "re_2024_25": 1212.2864,
+    "be_2025_26": 1374.2165
+   },
+   "other800Lines": 2,
+   "net": {
+    "accounts_2023_24": 39015.5096,
+    "be_2024_25": 43952.3778,
+    "re_2024_25": 40325.656,
+    "be_2025_26": 46688.7779
+   },
+   "netPage": 263,
+   "gross": {
+    "accounts_2023_24": 39033.1281,
+    "be_2024_25": 44042.0815,
+    "re_2024_25": 40412.8845,
+    "be_2025_26": 46766.6849
+   },
+   "grossPage": 263
+  },
+  {
+   "no": "44",
+   "name": "Micro, Small And Medium Enterprises Department",
+   "page": 264,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 264,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 1.0,
+     "re_2024_25": 1.2547,
+     "be_2025_26": 1.2122
+    },
+    {
+     "code": "2851",
+     "name": "Village And Small Industries",
+     "page": 264,
+     "accounts_2023_24": 1242.145,
+     "be_2024_25": 1441.0921,
+     "re_2024_25": 1491.2044,
+     "be_2025_26": 1855.4012
+    },
+    {
+     "code": "2852",
+     "name": "Industries",
+     "page": 265,
+     "accounts_2023_24": 26.216,
+     "be_2024_25": 68.2884,
+     "re_2024_25": 18.4505,
+     "be_2025_26": 44.2458
+    },
+    {
+     "code": "3402",
+     "name": "Space Research",
+     "page": 265,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 10.0
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 265,
+     "accounts_2023_24": 5.0781,
+     "be_2024_25": 6.2813,
+     "re_2024_25": 6.6127,
+     "be_2025_26": 6.865
+    },
+    {
+     "code": "4059",
+     "name": "Capital Outlay On Public Works",
+     "page": 265,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.7,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "4408",
+     "name": "Capital Outlay On Food Storage And Ware Housing",
+     "page": 265,
+     "accounts_2023_24": 5.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": -2.55,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "4851",
+     "name": "Capital Outlay On Village And Small Industries",
+     "page": 266,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0003,
+     "re_2024_25": 0.0003,
+     "be_2025_26": 0.0003
+    },
+    {
+     "code": "6851",
+     "name": "Loans For Village And Small Industries",
+     "page": 266,
+     "accounts_2023_24": 68.9605,
+     "be_2024_25": 40.0,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 266,
+     "accounts_2023_24": 0.4,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.6,
+     "be_2025_26": 0.5
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 135.0793,
+    "be_2024_25": 0.0,
+    "re_2024_25": 0.0002,
+    "be_2025_26": 0.0002
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 1347.7996,
+    "be_2024_25": 1556.6622,
+    "re_2024_25": 1516.2727,
+    "be_2025_26": 1918.2246
+   },
+   "netPage": 266,
+   "gross": {
+    "accounts_2023_24": 1351.8945,
+    "be_2024_25": 1556.6622,
+    "re_2024_25": 1520.7493,
+    "be_2025_26": 1918.2246
+   },
+   "grossPage": 266
+  },
+  {
+   "no": "45",
+   "name": "Social Welfare And Women Empowerment Department",
+   "page": 267,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 267,
+     "accounts_2023_24": 2.6916,
+     "be_2024_25": 2.8038,
+     "re_2024_25": 5.8037,
+     "be_2025_26": 2.8038
+    },
+    {
+     "code": "2225",
+     "name": "Welfare Of Scheduled Caste, Scheduled Tribes, Other Backward",
+     "page": 267,
+     "accounts_2023_24": 0.0033,
+     "be_2024_25": 0.0042,
+     "re_2024_25": 0.0002,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 268,
+     "accounts_2023_24": 1088.5149,
+     "be_2024_25": 1298.7052,
+     "re_2024_25": 1300.5509,
+     "be_2025_26": 1524.5987
+    },
+    {
+     "code": "2236",
+     "name": "Nutrition",
+     "page": 269,
+     "accounts_2023_24": 4871.5793,
+     "be_2024_25": 5934.5958,
+     "re_2024_25": 6333.6434,
+     "be_2025_26": 6732.4483
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 269,
+     "accounts_2023_24": 9.0043,
+     "be_2024_25": 10.0714,
+     "re_2024_25": 9.9402,
+     "be_2025_26": 10.5608
+    },
+    {
+     "code": "4235",
+     "name": "Capital Outlay On Social Security And Welfare",
+     "page": 269,
+     "accounts_2023_24": 18.9204,
+     "be_2024_25": 14.9734,
+     "re_2024_25": 47.1835,
+     "be_2025_26": 28.3504
+    },
+    {
+     "code": "4236",
+     "name": "Capital Outlay On Nutrition",
+     "page": 269,
+     "accounts_2023_24": 21.161,
+     "be_2024_25": 51.6002,
+     "re_2024_25": 125.1911,
+     "be_2025_26": 55.6409
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 270,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.9,
+     "re_2024_25": 0.9,
+     "be_2025_26": 0.9
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 22.0055,
+    "be_2024_25": 52.1483,
+    "re_2024_25": 125.8088,
+    "be_2025_26": 59.3088
+   },
+   "other800Lines": 3,
+   "net": {
+    "accounts_2023_24": 6011.8748,
+    "be_2024_25": 7313.654,
+    "re_2024_25": 7823.213,
+    "be_2025_26": 8355.303
+   },
+   "netPage": 270,
+   "gross": {
+    "accounts_2023_24": 6786.1491,
+    "be_2024_25": 7829.9259,
+    "re_2024_25": 8233.818,
+    "be_2025_26": 8596.7548
+   },
+   "grossPage": 270
+  },
+  {
+   "no": "46",
+   "name": "Tamil Development (Tamil Development And Information Department)",
+   "page": 272,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 272,
+     "accounts_2023_24": 0.0937,
+     "be_2024_25": 0.0945,
+     "re_2024_25": 0.0945,
+     "be_2025_26": 0.0945
+    },
+    {
+     "code": "2075",
+     "name": "Miscellaneous General Services",
+     "page": 272,
+     "accounts_2023_24": 8.4206,
+     "be_2024_25": 10.5,
+     "re_2024_25": 8.9692,
+     "be_2025_26": 10.0
+    },
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 272,
+     "accounts_2023_24": 95.1362,
+     "be_2024_25": 93.0326,
+     "re_2024_25": 107.7813,
+     "be_2025_26": 104.8724
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 273,
+     "accounts_2023_24": 11.4295,
+     "be_2024_25": 12.9466,
+     "re_2024_25": 13.2616,
+     "be_2025_26": 14.0616
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 273,
+     "accounts_2023_24": 0.77,
+     "be_2024_25": 0.5,
+     "re_2024_25": 0.5,
+     "be_2025_26": 1.0
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 115.85,
+    "be_2024_25": 117.0737,
+    "re_2024_25": 130.6066,
+    "be_2025_26": 130.0285
+   },
+   "netPage": 273,
+   "gross": {
+    "accounts_2023_24": 116.3357,
+    "be_2024_25": 117.0737,
+    "re_2024_25": 131.5397,
+    "be_2025_26": 130.0285
+   },
+   "grossPage": 273
+  },
+  {
+   "no": "47",
+   "name": "Hindu Religious And Charitable Endowments (Tourism, Culture And",
+   "page": 274,
+   "heads": [
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 274,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.2,
+     "re_2024_25": 0.0633,
+     "be_2025_26": 0.2
+    },
+    {
+     "code": "2250",
+     "name": "Other Social Services",
+     "page": 274,
+     "accounts_2023_24": 433.7869,
+     "be_2024_25": 488.0806,
+     "re_2024_25": 456.5346,
+     "be_2025_26": 514.9357
+    },
+    {
+     "code": "4250",
+     "name": "Capital Outlay On Other Social Services",
+     "page": 274,
+     "accounts_2023_24": 3.65,
+     "be_2024_25": 15.0,
+     "re_2024_25": 109.8405,
+     "be_2025_26": 18.4501
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 3.65,
+    "be_2024_25": 15.0,
+    "re_2024_25": 109.8405,
+    "be_2025_26": 0.0
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 437.4369,
+    "be_2024_25": 503.2806,
+    "re_2024_25": 566.4384,
+    "be_2025_26": 533.5858
+   },
+   "netPage": 274,
+   "gross": {
+    "accounts_2023_24": 592.3639,
+    "be_2024_25": 644.0016,
+    "re_2024_25": 718.0976,
+    "be_2025_26": 694.7015
+   },
+   "grossPage": 275
+  },
+  {
+   "no": "48",
+   "name": "Transport Department",
+   "page": 276,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 276,
+     "accounts_2023_24": 1.4992,
+     "be_2024_25": 2.0,
+     "re_2024_25": 2.0,
+     "be_2025_26": 2.0
+    },
+    {
+     "code": "2070",
+     "name": "Other Administrative Services",
+     "page": 276,
+     "accounts_2023_24": 72.097,
+     "be_2024_25": 74.3695,
+     "re_2024_25": 74.2192,
+     "be_2025_26": 79.1389
+    },
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 276,
+     "accounts_2023_24": 1500.0,
+     "be_2024_25": 1521.0,
+     "re_2024_25": 1521.0,
+     "be_2025_26": 1782.0
+    },
+    {
+     "code": "2205",
+     "name": "Art And Culture",
+     "page": 276,
+     "accounts_2023_24": 0.2934,
+     "be_2024_25": 1.9404,
+     "re_2024_25": 2.3907,
+     "be_2025_26": 2.9787
+    },
+    {
+     "code": "2210",
+     "name": "Medical And Public Health",
+     "page": 276,
+     "accounts_2023_24": 0.5985,
+     "be_2024_25": 0.6,
+     "re_2024_25": 0.81,
+     "be_2025_26": 0.81
+    },
+    {
+     "code": "2217",
+     "name": "Urban Development",
+     "page": 277,
+     "accounts_2023_24": 144.26,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 277,
+     "accounts_2023_24": 3023.4172,
+     "be_2024_25": 3074.2899,
+     "re_2024_25": 3078.8598,
+     "be_2025_26": 3647.5599
+    },
+    {
+     "code": "3055",
+     "name": "Road Transport",
+     "page": 277,
+     "accounts_2023_24": 1874.6148,
+     "be_2024_25": 2704.2804,
+     "re_2024_25": 2324.6726,
+     "be_2025_26": 3039.2503
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 278,
+     "accounts_2023_24": 6.7255,
+     "be_2024_25": 7.6128,
+     "re_2024_25": 7.6528,
+     "be_2025_26": 8.0345
+    },
+    {
+     "code": "4070",
+     "name": "Capital Outlay On Other Administrative Services",
+     "page": 278,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.5
+    },
+    {
+     "code": "5055",
+     "name": "Capital Outlay On Road Transport",
+     "page": 278,
+     "accounts_2023_24": 668.7082,
+     "be_2024_25": 1165.0002,
+     "re_2024_25": 1092.0636,
+     "be_2025_26": 3571.2102
+    },
+    {
+     "code": "7055",
+     "name": "Loans For Road Transport",
+     "page": 278,
+     "accounts_2023_24": 412.4273,
+     "be_2024_25": 1235.0009,
+     "re_2024_25": 770.5932,
+     "be_2025_26": 830.0009
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 279,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.8,
+     "re_2024_25": 0.85,
+     "be_2025_26": 0.8
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 1536.1886,
+    "be_2024_25": 2060.0202,
+    "re_2024_25": 1709.6399,
+    "be_2025_26": 2321.64
+   },
+   "other800Lines": 6,
+   "net": {
+    "accounts_2023_24": 7704.6411,
+    "be_2024_25": 9786.8941,
+    "re_2024_25": 8875.1119,
+    "be_2025_26": 12964.2834
+   },
+   "netPage": 279,
+   "gross": {
+    "accounts_2023_24": 7704.7438,
+    "be_2024_25": 9786.8943,
+    "re_2024_25": 8875.1309,
+    "be_2025_26": 12964.2834
+   },
+   "grossPage": 279
+  },
+  {
+   "no": "49",
+   "name": "Youth Welfare And Sports Development Department",
+   "page": 281,
+   "heads": [
+    {
+     "code": "2204",
+     "name": "Sports And Youth Services",
+     "page": 281,
+     "accounts_2023_24": 474.0215,
+     "be_2024_25": 435.1759,
+     "re_2024_25": 472.2542,
+     "be_2025_26": 565.9498
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 281,
+     "accounts_2023_24": 2.9301,
+     "be_2024_25": 3.2918,
+     "re_2024_25": 4.0113,
+     "be_2025_26": 4.5705
+    },
+    {
+     "code": "4202",
+     "name": "Capital Outlay On Education, Sports, Art And Culture",
+     "page": 281,
+     "accounts_2023_24": 1.2554,
+     "be_2024_25": 0.8,
+     "re_2024_25": 0.2343,
+     "be_2025_26": 1.0
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 281,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.5,
+     "re_2024_25": 0.8968,
+     "be_2025_26": 0.5
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 478.207,
+    "be_2024_25": 439.7677,
+    "re_2024_25": 477.3966,
+    "be_2025_26": 572.0203
+   },
+   "netPage": 281,
+   "gross": {
+    "accounts_2023_24": 522.443,
+    "be_2024_25": 439.7677,
+    "re_2024_25": 477.3966,
+    "be_2025_26": 572.0203
+   },
+   "grossPage": 281
+  },
+  {
+   "no": "50",
+   "name": "Pension And Other Retirement Benefits",
+   "page": 283,
+   "heads": [
+    {
+     "code": "2071",
+     "name": "Pension And Other Retirement Benefits",
+     "page": 283,
+     "accounts_2023_24": 37696.8086,
+     "be_2024_25": 42509.2503,
+     "re_2024_25": 41437.4476,
+     "be_2025_26": 46214.0869
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 410.5728,
+    "be_2024_25": 468.7537,
+    "re_2024_25": 389.3709,
+    "be_2025_26": 357.2496
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 37696.8086,
+    "be_2024_25": 42509.2503,
+    "re_2024_25": 41437.4476,
+    "be_2025_26": 46214.0869
+   },
+   "netPage": 284,
+   "gross": {
+    "accounts_2023_24": 37712.1661,
+    "be_2024_25": 42509.2503,
+    "re_2024_25": 41437.4476,
+    "be_2025_26": 46214.0869
+   },
+   "grossPage": 284
+  },
+  {
+   "no": "51",
+   "name": "Relief On Account Of Natural Calamities",
+   "page": 285,
+   "heads": [
+    {
+     "code": "2245",
+     "name": "Relief On Account Of Natural Calamities",
+     "page": 288,
+     "accounts_2023_24": 2177.7173,
+     "be_2024_25": 0.019,
+     "re_2024_25": 798.8156,
+     "be_2025_26": 1715.569
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 418.7237,
+    "be_2024_25": 0.0065,
+    "re_2024_25": 460.8149,
+    "be_2025_26": 0.0063
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 2177.7173,
+    "be_2024_25": 0.019,
+    "re_2024_25": 798.8156,
+    "be_2025_26": 1715.569
+   },
+   "netPage": 288,
+   "gross": {
+    "accounts_2023_24": 4610.6279,
+    "be_2024_25": 1575.019,
+    "re_2024_25": 3190.713,
+    "be_2025_26": 1715.5692
+   },
+   "grossPage": 288
+  },
+  {
+   "no": "52",
+   "name": "Department For The Welfare Of Differently Abled Persons",
+   "page": 289,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 289,
+     "accounts_2023_24": 2.1206,
+     "be_2024_25": 2.4806,
+     "re_2024_25": 2.4806,
+     "be_2025_26": 5.3
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 289,
+     "accounts_2023_24": 945.389,
+     "be_2024_25": 1353.0648,
+     "re_2024_25": 1162.9996,
+     "be_2025_26": 1401.8011
+    },
+    {
+     "code": "2251",
+     "name": "Secretariat - Social Services",
+     "page": 289,
+     "accounts_2023_24": 3.2339,
+     "be_2024_25": 3.7137,
+     "re_2024_25": 3.8453,
+     "be_2025_26": 3.8151
+    },
+    {
+     "code": "4235",
+     "name": "Capital Outlay On Social Security And Welfare",
+     "page": 290,
+     "accounts_2023_24": 1.0,
+     "be_2024_25": 17.0032,
+     "re_2024_25": 11.1358,
+     "be_2025_26": 10.5003
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 290,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.7,
+     "be_2025_26": 0.0001
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 951.7435,
+    "be_2024_25": 1376.2624,
+    "re_2024_25": 1181.1613,
+    "be_2025_26": 1421.4166
+   },
+   "netPage": 290,
+   "gross": {
+    "accounts_2023_24": 952.9227,
+    "be_2024_25": 1389.1645,
+    "re_2024_25": 1194.0634,
+    "be_2025_26": 1432.7766
+   },
+   "grossPage": 290
+  },
+  {
+   "no": "53",
+   "name": "Department Of Special Programme Implementation",
+   "page": 291,
+   "heads": [
+    {
+     "code": "2052",
+     "name": "Secretariat - General Services",
+     "page": 291,
+     "accounts_2023_24": 6.2169,
+     "be_2024_25": 5.0453,
+     "re_2024_25": 11.9274,
+     "be_2025_26": 9.0448
+    },
+    {
+     "code": "2202",
+     "name": "General Education",
+     "page": 291,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 360.0,
+     "re_2024_25": 249.6902,
+     "be_2025_26": 420.0
+    },
+    {
+     "code": "2230",
+     "name": "Labour, Employment And Skill Development",
+     "page": 291,
+     "accounts_2023_24": 171.9219,
+     "be_2024_25": 285.0009,
+     "re_2024_25": 170.0009,
+     "be_2025_26": 2250.0009
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 292,
+     "accounts_2023_24": 7937.3712,
+     "be_2024_25": 13722.4719,
+     "re_2024_25": 13809.7998,
+     "be_2025_26": 13808.674
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 292,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.2149,
+     "be_2025_26": 0.0
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 153.2219,
+    "be_2024_25": 243.6,
+    "re_2024_25": 159.0,
+    "be_2025_26": 2228.0
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 8115.51,
+    "be_2024_25": 14372.5182,
+    "re_2024_25": 14241.6332,
+    "be_2025_26": 16487.7197
+   },
+   "netPage": 292,
+   "gross": {
+    "accounts_2023_24": 8115.51,
+    "be_2024_25": 14372.5182,
+    "re_2024_25": 14241.6332,
+    "be_2025_26": 16487.7197
+   },
+   "grossPage": 292
+  },
+  {
+   "no": "54",
+   "name": "Forests (Environment, Climate Change And Forests Department)",
+   "page": 293,
+   "heads": [
+    {
+     "code": "2059",
+     "name": "Public Works",
+     "page": 293,
+     "accounts_2023_24": 0.6577,
+     "be_2024_25": 0.6615,
+     "re_2024_25": 0.6615,
+     "be_2025_26": 0.6615
+    },
+    {
+     "code": "2225",
+     "name": "Welfare Of Scheduled Caste, Scheduled Tribes, Other Backward",
+     "page": 293,
+     "accounts_2023_24": 10.6884,
+     "be_2024_25": 13.9844,
+     "re_2024_25": 10.9242,
+     "be_2025_26": 9.4726
+    },
+    {
+     "code": "2235",
+     "name": "Social Security And Welfare",
+     "page": 293,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0416,
+     "re_2024_25": 0.0543,
+     "be_2025_26": 0.0545
+    },
+    {
+     "code": "2402",
+     "name": "Soil And Water Conservation",
+     "page": 293,
+     "accounts_2023_24": 8.2048,
+     "be_2024_25": 9.1424,
+     "re_2024_25": 8.7877,
+     "be_2025_26": 12.3366
+    },
+    {
+     "code": "2406",
+     "name": "Forestry And Wild Life",
+     "page": 294,
+     "accounts_2023_24": 579.6512,
+     "be_2024_25": 616.5702,
+     "re_2024_25": 660.698,
+     "be_2025_26": 665.0275
+    },
+    {
+     "code": "2415",
+     "name": "Agricultural Research And Education",
+     "page": 295,
+     "accounts_2023_24": 7.0116,
+     "be_2024_25": 7.4574,
+     "re_2024_25": 6.926,
+     "be_2025_26": 7.5543
+    },
+    {
+     "code": "2501",
+     "name": "Special Programmes For Rural Development",
+     "page": 295,
+     "accounts_2023_24": 1.0586,
+     "be_2024_25": 1.7837,
+     "re_2024_25": 0.8426,
+     "be_2025_26": 0.9044
+    },
+    {
+     "code": "2551",
+     "name": "Hill Areas",
+     "page": 295,
+     "accounts_2023_24": 15.7465,
+     "be_2024_25": 1.5217,
+     "re_2024_25": 2.1956,
+     "be_2025_26": 1.8005
+    },
+    {
+     "code": "3054",
+     "name": "Roads And Bridges",
+     "page": 295,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    },
+    {
+     "code": "4406",
+     "name": "Capital Outlay On Forestry And Wild Life",
+     "page": 296,
+     "accounts_2023_24": 230.0126,
+     "be_2024_25": 456.7724,
+     "re_2024_25": 404.5738,
+     "be_2025_26": 610.925
+    },
+    {
+     "code": "5452",
+     "name": "Capital Outlay On Tourism",
+     "page": 296,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0,
+     "be_2025_26": 0.0
+    },
+    {
+     "code": "6407",
+     "name": "Loans For Plantations",
+     "page": 296,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0001,
+     "re_2024_25": 0.0001,
+     "be_2025_26": 0.0001
+    }
+   ],
+   "other800": {
+    "accounts_2023_24": 200.2449,
+    "be_2024_25": 239.9093,
+    "re_2024_25": 243.0125,
+    "be_2025_26": 4.9216
+   },
+   "other800Lines": 4,
+   "net": {
+    "accounts_2023_24": 853.0314,
+    "be_2024_25": 1107.9356,
+    "re_2024_25": 1095.6639,
+    "be_2025_26": 1308.7371
+   },
+   "netPage": 296,
+   "gross": {
+    "accounts_2023_24": 866.8167,
+    "be_2024_25": 1119.7664,
+    "re_2024_25": 1169.7812,
+    "be_2025_26": 1344.3727
+   },
+   "grossPage": 296
+  },
+  {
+   "no": "55",
+   "name": "Natural Resources Department",
+   "page": 298,
+   "heads": [
+    {
+     "code": "2853",
+     "name": "Non Ferrous Mining And Metallurgical Industries",
+     "page": 298,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 53.2504,
+     "re_2024_25": 35.8259,
+     "be_2025_26": 30.3876
+    },
+    {
+     "code": "3451",
+     "name": "Secretariat - Economic Services",
+     "page": 298,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 4.4273,
+     "re_2024_25": 5.7838,
+     "be_2025_26": 4.2601
+    },
+    {
+     "code": "4059",
+     "name": "Capital Outlay On Public Works",
+     "page": 298,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 12.2493,
+     "re_2024_25": 12.2494,
+     "be_2025_26": 0.0086
+    },
+    {
+     "code": "7610",
+     "name": "Loans To Government Servants Etc.",
+     "page": 298,
+     "accounts_2023_24": 0.0,
+     "be_2024_25": 0.0,
+     "re_2024_25": 0.25,
+     "be_2025_26": 0.5
+    }
+   ],
+   "net": {
+    "accounts_2023_24": 0.0,
+    "be_2024_25": 69.927,
+    "re_2024_25": 54.1091,
+    "be_2025_26": 35.1563
+   },
+   "netPage": 298,
+   "gross": {
+    "accounts_2023_24": 0.0,
+    "be_2024_25": 69.927,
+    "re_2024_25": 54.1092,
+    "be_2025_26": 35.1563
+   },
+   "grossPage": 298
+  },
+  {
+   "no": "DC",
+   "name": "Debt Charges (interest and debt servicing)",
+   "page": 300,
+   "heads": [
+    {
+     "code": "2048",
+     "name": "Appropriation For Reduction Or Avoidance Of Debt",
+     "page": 300,
+     "accounts_2023_24": 1283.1592,
+     "be_2024_25": 1178.3935,
+     "re_2024_25": 274.689,
+     "be_2025_26": 1735.72
+    },
+    {
+     "code": "2049",
+     "name": "Interest Payments",
+     "page": 301,
+     "accounts_2023_24": 53565.6929,
+     "be_2024_25": 62455.8741,
+     "re_2024_25": 60357.2123,
+     "be_2025_26": 69113.6072
+    }
+   ],
+   "charged": true,
+   "other800": {
+    "accounts_2023_24": 0.0,
+    "be_2024_25": 0.0001,
+    "re_2024_25": 0.0001,
+    "be_2025_26": 0.0001
+   },
+   "other800Lines": 1,
+   "net": {
+    "accounts_2023_24": 54848.8521,
+    "be_2024_25": 63634.2676,
+    "re_2024_25": 60631.9013,
+    "be_2025_26": 70849.3272
+   },
+   "netPage": 301,
+   "gross": {
+    "accounts_2023_24": 54856.0219,
+    "be_2024_25": 63634.2676,
+    "re_2024_25": 60631.9013,
+    "be_2025_26": 70849.3272
+   },
+   "grossPage": 301
+  },
+  {
+   "no": "PD",
+   "name": "Public Debt Repayment",
+   "page": 303,
+   "heads": [
+    {
+     "code": "6003",
+     "name": "Internal Debt Of The State Government",
+     "page": 303,
+     "accounts_2023_24": 41643.2007,
+     "be_2024_25": 38508.8867,
+     "re_2024_25": 38486.2121,
+     "be_2025_26": 44514.1431
+    },
+    {
+     "code": "6004",
+     "name": "Loans And Advances From The Central Government",
+     "page": 304,
+     "accounts_2023_24": 1921.5864,
+     "be_2024_25": 2669.3706,
+     "re_2024_25": 2206.4598,
+     "be_2025_26": 2525.4375
+    }
+   ],
+   "charged": true,
+   "net": {
+    "accounts_2023_24": 43564.7871,
+    "be_2024_25": 41178.2573,
+    "re_2024_25": 40692.6719,
+    "be_2025_26": 47039.5806
+   },
+   "netPage": 304,
+   "gross": {
+    "accounts_2023_24": 43564.7871,
+    "be_2024_25": 41178.2573,
+    "re_2024_25": 40692.6719,
+    "be_2025_26": 47039.5806
+   },
+   "grossPage": 304
+  }
+ ]
+}

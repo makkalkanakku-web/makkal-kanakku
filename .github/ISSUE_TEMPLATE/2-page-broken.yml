@@ -1,0 +1,7 @@
+name: A page is broken
+description: Something does not open, or looks wrong on your phone.
+title: "[Page] "
+body:
+  - {type: input, id: page, attributes: {label: "Which page?", description: "Paste the link."}, validations: {required: true}}
+  - {type: textarea, id: what, attributes: {label: "What happened, and what did you expect?", description: "Do not add personal details. Check screenshots for names and numbers."}, validations: {required: true}}
+  - {type: input, id: device, attributes: {label: "Which phone or computer, and which browser?"}}

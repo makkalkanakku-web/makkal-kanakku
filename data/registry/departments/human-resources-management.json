@@ -1,0 +1,171 @@
+{
+ "id": "human-resources-management",
+ "nodes": [
+  {
+   "id": "human-resources-management",
+   "name": "Human Resources Management Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    35
+   ]
+  },
+  {
+   "id": "human-resources-management-035-01",
+   "name": "Human Resources Management Department - Secretariat",
+   "kind": "office",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    35
+   ],
+   "hodCode": "035-01"
+  },
+  {
+   "id": "human-resources-management-035-02",
+   "name": "Directorate of Vigilance and Anti Corruption",
+   "kind": "hod",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    35
+   ],
+   "hodCode": "035-02"
+  },
+  {
+   "id": "human-resources-management-035-03",
+   "name": "State Vigilance Commission",
+   "kind": "hod",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    35
+   ],
+   "hodCode": "035-03"
+  },
+  {
+   "id": "human-resources-management-035-04",
+   "name": "Tamilnadu Public Service Commission",
+   "kind": "hod",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    35
+   ],
+   "hodCode": "035-04"
+  },
+  {
+   "id": "human-resources-management-035-06",
+   "name": "Director General of Training",
+   "kind": "hod",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35"
+   ],
+   "demand": [
+    35
+   ],
+   "hodCode": "035-06"
+  },
+  {
+   "id": "human-resources-management-035-07",
+   "name": "Tamilnadu Civil Service Training Institute",
+   "kind": "hod",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35"
+   ],
+   "demand": [
+    35
+   ],
+   "hodCode": "035-07"
+  },
+  {
+   "id": "human-resources-management-035-08",
+   "name": "Commissionerate of Disciplinary Proceedings",
+   "kind": "hod",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    35
+   ],
+   "hodCode": "035-08"
+  },
+  {
+   "id": "human-resources-management-035-09",
+   "name": "Tamil Nadu State Information Commission",
+   "kind": "hod",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35"
+   ],
+   "demand": [
+    35
+   ],
+   "hodCode": "035-09"
+  },
+  {
+   "id": "human-resources-management-035-10",
+   "name": "Tamil Nadu Lokayukta",
+   "kind": "hod",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-35"
+   ],
+   "demand": [
+    35
+   ],
+   "hodCode": "035-10"
+  },
+  {
+   "id": "human-resources-management-tn-administrative-tribunal",
+   "name": "Administrative Tribunal (Tamil Nadu)",
+   "kind": "office",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only: service-matters tribunal, a P&AR (now HRM) subject; no node in 2025-26 books, may be residual posts"
+  },
+  {
+   "id": "human-resources-management-anna-institute-of-management",
+   "name": "Anna Institute of Management",
+   "kind": "office",
+   "parent": "human-resources-management",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Name-based: R1 §5 lists Anna Administrative Staff College under HRM; link to Anna Institute of Management assumed from name; may overlap 035-06, verify"
+  }
+ ]
+}

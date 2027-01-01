@@ -1,0 +1,101 @@
+{
+ "id": "cooperation-food",
+ "nodes": [
+  {
+   "id": "cooperation-food",
+   "name": "Co-operation, Food and Consumer Protection Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-12",
+    "tn-demand-book-2025-26-13",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "cooperation-food-012-01",
+   "name": "Co-operation, Food and Consumer Protection Department - Secretariat",
+   "kind": "office",
+   "parent": "cooperation-food",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-12",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    12
+   ],
+   "hodCode": "012-01"
+  },
+  {
+   "id": "cooperation-food-012-02",
+   "name": "Registrar of Co-operative Societies",
+   "kind": "hod",
+   "parent": "cooperation-food",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-12",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    12
+   ],
+   "hodCode": "012-02"
+  },
+  {
+   "id": "cooperation-food-013-01",
+   "name": "Commissionerate of Civil Supplies and Consumer Protection",
+   "kind": "hod",
+   "parent": "cooperation-food",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-13",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    13
+   ],
+   "hodCode": "013-01"
+  },
+  {
+   "id": "cooperation-food-013-02",
+   "name": "State Consumer Dispute Redressal Commission",
+   "kind": "hod",
+   "parent": "cooperation-food",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-13",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    13
+   ],
+   "hodCode": "013-02"
+  },
+  {
+   "id": "cooperation-food-warehousing-corporation",
+   "name": "Tamil Nadu Warehousing Corporation",
+   "kind": "psu",
+   "parent": "cooperation-food",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Warehousing Corp under Co-operation, Food & CP (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "cooperation-food-tncsc",
+   "name": "Tamil Nadu Civil Supplies Corporation",
+   "kind": "psu",
+   "parent": "cooperation-food",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "social-welfare-women",
+ "nodes": [
+  {
+   "id": "social-welfare-women",
+   "name": "Social Welfare and Women Empowerment Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-45",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    45
+   ]
+  },
+  {
+   "id": "social-welfare-women-045-01",
+   "name": "Social Welfare and Women Empowerment Department - Secretariat",
+   "kind": "office",
+   "parent": "social-welfare-women",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-45",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    45
+   ],
+   "hodCode": "045-01"
+  },
+  {
+   "id": "social-welfare-women-045-02",
+   "name": "Directorate of Social Defence",
+   "kind": "hod",
+   "parent": "social-welfare-women",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-45",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    45
+   ],
+   "hodCode": "045-02"
+  },
+  {
+   "id": "social-welfare-women-045-03",
+   "name": "Directorate of Social Welfare",
+   "kind": "hod",
+   "parent": "social-welfare-women",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-45",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    45
+   ],
+   "hodCode": "045-03"
+  },
+  {
+   "id": "social-welfare-women-045-04",
+   "name": "Commissionerate of Integrated Child Development Services Scheme",
+   "kind": "hod",
+   "parent": "social-welfare-women",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-45"
+   ],
+   "demand": [
+    45
+   ],
+   "hodCode": "045-04"
+  },
+  {
+   "id": "social-welfare-women-noon-meal-icds-employees",
+   "name": "Noon Meal Employees including Integrated Child Development Services Scheme (ICDS)",
+   "kind": "office",
+   "parent": "social-welfare-women",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Noon meal and ICDS (anganwadi) field workers of Social Welfare programmes (R1 §5); not the 045-04 HoD office itself"
+  },
+  {
+   "id": "social-welfare-women-working-women-hostels-corporation",
+   "name": "Tamilnadu Working Women Hostels Corporation",
+   "kind": "psu",
+   "parent": "social-welfare-women",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only (women welfare); not in R1/R2 department lists"
+  }
+ ]
+}

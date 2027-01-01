@@ -1,0 +1,182 @@
+{
+ "id": "industries",
+ "nodes": [
+  {
+   "id": "industries",
+   "name": "Industries, Investment Promotion and Commerce Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-27",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    27
+   ]
+  },
+  {
+   "id": "industries-027-01",
+   "name": "Industries, Investment Promotion and Commerce Department - Secretariat",
+   "kind": "office",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-27",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    27
+   ],
+   "hodCode": "027-01"
+  },
+  {
+   "id": "industries-027-02",
+   "name": "Commissionerate of Industries and Commerce",
+   "kind": "hod",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-27",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    27
+   ],
+   "hodCode": "027-02"
+  },
+  {
+   "id": "industries-027-04",
+   "name": "Directorate of Geology and Mining",
+   "kind": "hod",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-27"
+   ],
+   "demand": [
+    27
+   ],
+   "hodCode": "027-04",
+   "note": "detailed pages only; 2023-24 accounts only, 2025-26 BE blank — the active code is 055-02"
+  },
+  {
+   "id": "industries-sipcot",
+   "name": "State Industries Promotion Corporation of Tamil Nadu Limited",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): SIPCOT under Industries (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "industries-tiic",
+   "name": "Tamil Nadu Industrial Investment Corporation",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TIIC under Industries (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "industries-tidco",
+   "name": "Tamil Nadu Industrial Development Corporation",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "industries-sugar-corporation",
+   "name": "Tamil Nadu Sugar Corporation",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Sugar Corp under Industries (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "industries-salt-corporation",
+   "name": "Tamil Nadu Salt Corporation",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Salt Corp under Industries (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "industries-tancem",
+   "name": "Tamil Nadu Cements Corportation Ltd.",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "industries-tnpl",
+   "name": "Tamil Nadu News Print and Papers Ltd.",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TNPL under Industries (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "industries-industrial-explosives",
+   "name": "Tamil Nadu Industrial Explosives Ltd.",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Industrial Explosives under Industries (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "industries-tamin",
+   "name": "Tamil Nadu Minerals Ltd.",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): TAMIN under Industries per R2 §1.2a pointer (unverified); may have moved to natural-resources with Geology & Mining"
+  },
+  {
+   "id": "industries-tn-magnesite",
+   "name": "Tamil Nadu Magnesites Ltd.",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): TN Magnesite under Industries per R2 §1.2a pointer (unverified); may have moved to natural-resources with Geology & Mining"
+  },
+  {
+   "id": "industries-tnuavc",
+   "name": "Tamil Nadu Unmanned Aerial Vehicles Corporation Ltd.(TNUAVC)",
+   "kind": "psu",
+   "parent": "industries",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only; not in R1/R2 department lists; could be IT, verify"
+  }
+ ]
+}

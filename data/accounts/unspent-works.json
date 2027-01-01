@@ -1,0 +1,160 @@
+{
+ "note": "Lines picked from the notes under each grant. Amounts in ₹ lakh as printed: original, supplementary, withdrawn, spent. The reason is the one printed in the book. A line can be moved to another head, so a full withdrawal is a question to ask, not proof that the work stopped.",
+ "source": "cag-tn-appropriation-accounts-2024-25",
+ "reasonsAsOf": "July 2025",
+ "works": [
+  {
+   "id": "village-schools",
+   "grant": 43,
+   "page": 335,
+   "others": [
+    {
+     "page": 335,
+     "spent": 56184.62
+    },
+    {
+     "page": 336,
+     "spent": 26134.15
+    },
+    {
+     "page": 336,
+     "spent": 1658.7
+    }
+   ],
+   "place": "Villages",
+   "name": "Facilities for village primary and middle schools",
+   "lines": [
+    [
+     0,
+     18744.61,
+     18744.61,
+     0
+    ],
+    [
+     0,
+     8804.29,
+     8804.29,
+     0
+    ]
+   ],
+   "reasonKind": "none",
+   "quote": "Specific reasons for the withdrawal of entire provision by reappropriation in March 2025 under items (i) to (iii) have not been furnished (July 2025)."
+  },
+  {
+   "id": "village-roads",
+   "grant": 42,
+   "page": 313,
+   "reasonPage": 314,
+   "place": "Villages",
+   "name": "Village roads: PMGSY-III and NABARD works",
+   "lines": [
+    [
+     134100,
+     0,
+     71507,
+     62593
+    ],
+    [
+     88953.75,
+     0,
+     66999.92,
+     21953.83
+    ],
+    [
+     89400,
+     0,
+     45672.33,
+     43727.67
+    ],
+    [
+     26686.13,
+     0,
+     20099.98,
+     6586.15
+    ],
+    [
+     2965.12,
+     0,
+     2520.5,
+     444.62
+    ]
+   ],
+   "reasonKind": "late-centre",
+   "quote": "Withdrawal of provision by reappropriation in March 2025 under items (i) to (v) was due to fag end release by Government of India under major works towards the respective schemes."
+  },
+  {
+   "id": "ring-road",
+   "grant": 21,
+   "page": 170,
+   "reasonPage": 171,
+   "place": "Chennai",
+   "name": "Chennai peripheral ring road, first section",
+   "lines": [
+    [
+     90000,
+     0,
+     61925.04,
+     28074.96
+    ]
+   ],
+   "reasonKind": "tender-land",
+   "quote": "mainly due to delay in finalisation of tenders and commencement of work due to various reasons including litigations on land acquisition issues"
+  },
+  {
+   "id": "maduravoyal",
+   "grant": 21,
+   "page": 174,
+   "place": "Chennai",
+   "name": "Chennai Port to Maduravoyal elevated road",
+   "lines": [
+    [
+     3634.2,
+     0.01,
+     3634.21,
+     0
+    ]
+   ],
+   "context": {
+    "text": "As reported in September 2025, the Union government’s highways authority is building this road. This is only the line in the state’s own budget.",
+    "source": "DT Next, 18 September 2025",
+    "url": "https://www.dtnext.in/news/chennai/nhai-aims-to-complete-rs-5570-crore-chennai-port-maduravoyal-elevated-expressway-by-2027-846983"
+   },
+   "reasonKind": "none",
+   "quote": "Specific reasons for the withdrawal of entire provision by reappropriation in March 2025 have not been furnished (July 2025)."
+  },
+  {
+   "id": "polytechnics",
+   "grant": 20,
+   "page": 168,
+   "place": "Across the state",
+   "name": "Upgrading polytechnic colleges",
+   "lines": [
+    [
+     0,
+     15654.61,
+     15654.61,
+     0
+    ]
+   ],
+   "reasonKind": "less-needed",
+   "quote": "Withdrawal of entire provision by reappropriation in March 2025 was due to lesser requirement under major works."
+  },
+  {
+   "id": "coimbatore-airport",
+   "page": 214,
+   "grant": 27,
+   "place": "Coimbatore",
+   "name": "Land for Coimbatore airport",
+   "lines": [
+    [
+     10000,
+     0,
+     10000,
+     0
+    ]
+   ],
+   "reasonKind": "less-needed",
+   "quote": "due to lesser requirements towards land acquisition in respect of expansion of Coimbatore & Trichy Airports."
+  }
+ ]
+}

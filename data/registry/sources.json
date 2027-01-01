@@ -1,0 +1,832 @@
+{
+ "sources": [
+  {
+   "id": "tnerc-trueup-tnpdcl-2023-24",
+   "title": "TNERC: Approval of True Up of TNPDCL (formerly TANGEDCO) for FY 2023-24, order dated 30 Apr 2025 on M.P. No. 18 of 2025",
+   "publisher": "Tamil Nadu Electricity Regulatory Commission",
+   "url": "https://www.tnerc.tn.gov.in/Orders/files/TO-MP%20No%201300420251931.pdf",
+   "snapshot": "https://web.archive.org/web/20250505210653/http://www.tnerc.tn.gov.in/Orders/files/TO-MP%20No%201300420251931.pdf",
+   "period": "2023-24",
+   "confidence": "OPENED",
+   "note": "Opened via Wayback snapshot; tnerc host refused connections. Headcount is TNPDCL's own reply reproduced on p.75."
+  },
+  {
+   "id": "tn-energy-white-paper-2026",
+   "title": "Energy Department White Paper (as on 31.03.2026)",
+   "publisher": "Energy Department, Government of Tamil Nadu",
+   "url": "https://images.assettype.com/dailythanthi/2026-06-25/qnpzipah/Energy_Department_White_Paper___25_06_2026.pdf",
+   "period": "2026-03-31",
+   "confidence": "OPENED",
+   "note": "Copy hosted by a newspaper (Daily Thanthi); no tn.gov.in copy found yet. Replace with the official URL when found. Official document, but the only copy found is hosted by a newspaper.",
+   "official": false
+  },
+  {
+   "id": "tn-energy-policy-note-2024-25",
+   "title": "Energy Department Policy Note 2024-25",
+   "publisher": "Energy Department, Government of Tamil Nadu",
+   "url": "https://cms.tn.gov.in/cms_migrated/document/docfiles/energy_e_pn_2024_25.pdf",
+   "snapshot": "https://web.archive.org/web/20250408184108/https://cms.tn.gov.in/cms_migrated/document/docfiles/energy_e_pn_2024_25.pdf",
+   "period": "2024-25",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-gazette-ex-90-2024",
+   "title": "G.O. Ms. No. 32, Energy (B2), 6 Mar 2024: TN Electricity Restructuring and Transfer Scheme 2024 (Gazette Extraordinary No. 90)",
+   "publisher": "Government of Tamil Nadu",
+   "url": "https://www.stationeryprinting.tn.gov.in/extraordinary/2024/90_Ex_II_1_2024.pdf",
+   "period": "2024-03-06",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tnerc-tantransco-order-8-2022",
+   "title": "TNERC Order No. 8 of 2022: TANTRANSCO tariff",
+   "publisher": "Tamil Nadu Electricity Regulatory Commission",
+   "url": "https://www.tnerc.tn.gov.in/Circular/files/09092022-210920221228.pdf",
+   "snapshot": "https://web.archive.org/web/20250318003725/https://www.tnerc.tn.gov.in/Circular/files/09092022-210920221228.pdf",
+   "period": "2021-22",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-demand-book-2025-26-01",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 1",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_01.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "watch": "https://www.karuvoolam.tn.gov.in/web/tnta/budget-publication"
+  },
+  {
+   "id": "tn-demand-book-2025-26-02",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 2",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_02.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-demand-book-2025-26-03",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 3",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_03.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-demand-book-2025-26-04",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 4",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_04.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-demand-book-2025-26-05",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 5",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_05.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-demand-book-2025-26-06",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 6",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_06.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-07",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 7",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_07.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-08",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 8",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_08.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-09",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 9",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_09.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-10",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 10",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_10.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-11",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 11",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_11.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-12",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 12",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_12.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-13",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 13",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_13.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-14",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 14",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_14.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-15",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 15",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_15.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-16",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 16",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_16.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-17",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 17",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_17.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-18",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 18",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_18.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-19",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 19",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_19.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-20",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 20",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_20.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-21",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 21",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_21.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-22",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 22",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_22.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-23",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 23",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_23.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-24",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 24",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_24.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-25",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 25",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_25.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-26",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 26",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_26.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-27",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 27",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_27.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-28",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 28",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_28.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-29",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 29",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_29.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-30",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 30",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_30.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-31",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 31",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_31.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-32",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 32",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_32.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-33",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 33",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_33.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-34",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 34",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_34.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-35",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 35",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_35.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-36",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 36",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_36.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-37",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 37",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_37.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-38",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 38",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_38.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-39",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 39",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_39.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-40",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 40",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_40.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-41",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 41",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_41.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-42",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 42",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_42.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-43",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 43",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_43.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-demand-book-2025-26-44",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 44",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_44.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-45",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 45",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_45.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-46",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 46",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_46.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-47",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 47",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_47.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-48",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 48",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_48.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-49",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 49",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_49.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-50",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 50",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_50.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-51",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 51",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_51.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-52",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 52",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_52.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-53",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 53",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_53.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-54",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 54",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_54.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-demand-book-2025-26-55",
+   "title": "Detailed Demand for Grants 2025-26, Demand No. 55",
+   "publisher": "Finance Department, Government of Tamil Nadu (via IFHRMS / Treasuries and Accounts)",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_55.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED",
+   "note": "Short URL pattern tested on 01-05 and 43; other books are linked with a UUID suffix from the Budget Publications page."
+  },
+  {
+   "id": "tn-portal-department-list-2024",
+   "title": "Government of Tamil Nadu portal: department list",
+   "publisher": "Government of Tamil Nadu",
+   "url": "https://www.tn.gov.in/department",
+   "snapshot": "http://web.archive.org/web/20240920193829/https://www.tn.gov.in/department",
+   "period": "2024-09-20",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-assembly-list-of-business-2026",
+   "title": "TN Legislative Assembly List of Business, Demands for Grants 2026-27 (Aug-Sep 2026 sittings)",
+   "publisher": "Tamil Nadu Legislative Assembly (NeVA)",
+   "url": "https://cms.neva.gov.in/NeVA/TN/FileStructures/Notices/d82e0ec2-7043-4b90-b5c8-e41cd33eb1d5.pdf",
+   "period": "2026-08-24",
+   "confidence": "OPENED",
+   "note": "One of 12 sitting files on the same site."
+  },
+  {
+   "id": "tn-rdpr-policy-note-2026-27",
+   "title": "Rural Development and Panchayat Raj Department Policy Note 2026-27 (Demand 42)",
+   "publisher": "Rural Development and Panchayat Raj Department",
+   "url": "https://www.tnrd.tn.gov.in/policynotes/42--PN-RuralDev%20PN-2026-27--ENG--WEB.pdf",
+   "period": "2026-27",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "wikipedia-tn-revenue-dept",
+   "title": "Wikipedia: Revenue and Disaster Management Department (Tamil Nadu) - non-official, used only for counts until the Policy Note is opened",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Revenue_and_Disaster_Management_Department_(Tamil_Nadu)",
+   "period": "2026-11-23",
+   "confidence": "OPENED",
+   "official": false,
+   "note": "Wikipedia page, not an official source."
+  },
+  {
+   "id": "tn-hrce-policy-note-2023-24",
+   "title": "Hindu Religious and Charitable Endowments Department Policy Note 2023-24 (Demand 47)",
+   "publisher": "HR&CE Department, Government of Tamil Nadu",
+   "url": "https://cms.tn.gov.in/sites/default/files/documents/hrce_e_pn_2023_24.pdf",
+   "snapshot": "http://web.archive.org/web/20231225181235/https://cms.tn.gov.in/sites/default/files/documents/hrce_e_pn_2023_24.pdf",
+   "period": "2023-24",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-maws-policy-note-2025-26",
+   "title": "Municipal Administration and Water Supply Department Policy Note 2025-26",
+   "publisher": "MAWS Department, Government of Tamil Nadu",
+   "url": "https://cms.tn.gov.in/cms_migrated/document/docfiles/maws_e_pn_2025_26.pdf",
+   "snapshot": "http://web.archive.org/web/20250325205344/https://cms.tn.gov.in/cms_migrated/document/docfiles/maws_e_pn_2025_26.pdf",
+   "period": "2025-26",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-minorities-policy-note-2023-24",
+   "title": "Backward Classes, MBC and Minorities Welfare Department Policy Note 2023-24 (Minorities / Waqf Board section)",
+   "publisher": "Government of Tamil Nadu",
+   "url": "https://cms.tn.gov.in/sites/default/files/documents/mw_e_pn_2023_24.pdf",
+   "snapshot": "http://web.archive.org/web/20240104064552/https://cms.tn.gov.in/sites/default/files/documents/mw_e_pn_2023_24.pdf",
+   "period": "2023-24",
+   "confidence": "OPENED"
+  },
+  {
+   "id": "tn-budget-memorandum-appx-xv-2024-25",
+   "title": "Appendices to the Budget Memorandum 2024-25 (Publication No.64), Appendix XV: Statistics on Number of Posts in Government Departments, State PSUs and Statutory Boards (as on 31 Dec 2023)",
+   "publisher": "Finance Department, Government of Tamil Nadu",
+   "url": "https://financedept.tn.gov.in/en/my-documents/2020/07/Publication_No_64-1.pdf",
+   "snapshot": "http://web.archive.org/web/20240709183848/https://financedept.tn.gov.in/en/my-documents/2020/07/Publication_No_64-1.pdf",
+   "period": "2023-12-31",
+   "sha256": "501b165329c639cb949acdb920698416f465b19a7754369db92b7881a0bf6e4b",
+   "confidence": "OPENED",
+   "note": "Printed pp. 240-253. Transcribed 2026-11-24 from the PDF text layer (digits) and page images (names); every row and subtotal reconciles. Transcription: docs/research/appendix_xv_posts_2023-12-31.csv."
+  },
+  {
+   "id": "tn-budget-memorandum-appx-xv-2025-26",
+   "title": "Appendices to the Budget Memorandum 2025-26 (Publication No.64), Appendix XV: Statistics on Number of Posts in Government Departments, State PSUs and Statutory Boards (as on 31 Dec 2024)",
+   "publisher": "Finance Department, Government of Tamil Nadu",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/Publication_No_64.pdf/c3e60d5e-3fbc-d731-d7b1-e567150ba4e4",
+   "period": "2024-12-31",
+   "sha256": "d691c08e8e021a42351b281ccedc9dc0b61933e65652ef27feb301bb4b30a32e",
+   "confidence": "OPENED",
+   "note": "Printed pp. 235-245 (PDF pp. 240-250). Transcribed 2026-11-26: numbers from the PDF text layer, names from OCR and page images; every row, subtotal and grand total reconciles. Transcription: docs/research/appendix_xv_posts_2024-12-31.csv."
+  },
+  {
+   "id": "tn-budget-2025-26-pub60-revenue",
+   "title": "Detailed Budget Estimates of Revenue 2025-26 (Budget Publication No.60)",
+   "publisher": "Finance Department, Government of Tamil Nadu",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/Publication_No_60.pdf",
+   "period": "2025-26",
+   "sha256": "5a62590c07f83b1b52d46cd356c173d0ca907090e20693759f389d0dc37dc2c6",
+   "confidence": "OPENED",
+   "note": "Read from the PDF text layer by scripts/budget_books.py. Page numbers are PDF pages."
+  },
+  {
+   "id": "tn-budget-2025-26-pub63-memorandum-2",
+   "title": "Budget Memorandum 2025-26 Part II (Budget Publication No.63)",
+   "publisher": "Finance Department, Government of Tamil Nadu",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/Publication_No_63.pdf",
+   "period": "2025-26",
+   "sha256": "075c464d63c5e11054496c39cb9e065b6ccc7d72e75a8e9855ce87a61f0a63d2",
+   "confidence": "OPENED",
+   "note": "Read from the PDF text layer by scripts/budget_books.py. Page numbers are PDF pages."
+  },
+  {
+   "id": "tn-budget-2025-26-pub62-memorandum-1",
+   "title": "Budget Memorandum 2025-26 Part I (Budget Publication No.62)",
+   "publisher": "Finance Department, Government of Tamil Nadu",
+   "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/Publication_No_62.pdf",
+   "period": "2025-26",
+   "sha256": "9687adb841eb2cdb30aaf4ea2f2351016811604366b74e338cbb76751c46a1f4",
+   "confidence": "OPENED",
+   "note": "Read from the PDF text layer by scripts/budget_books.py. Page numbers are PDF pages."
+  },
+  {
+   "id": "cag-tn-finance-accounts-2017-18",
+   "title": "Finance Accounts 2017-18, Volume II, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/FINANCE_ACCOUNTS_2017_18.pdf",
+   "period": "2017-18",
+   "sha256": "795b8aef1b3986e136060263ff633e62c8405a337fc3f3391a9572e18028116b",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Read from the PDF text layer by scripts/finance_accounts.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-2018-19",
+   "title": "Finance Accounts 2018-19, Volume II, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FINANCE-ACCOUNTS-VOLUME-II-2018-19-060016cf3a14d34-15689171.pdf",
+   "period": "2018-19",
+   "sha256": "d43176cd579dd58ce46c0d7de77af1967c90acc41409d838e33f02cf7d99fb65",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Read from the PDF text layer by scripts/finance_accounts.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-2019-20",
+   "title": "Finance Accounts 2019-20, Volume II, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FA-Vol-II-2019-20-0619bc54366ae88-71006628.pdf",
+   "period": "2019-20",
+   "sha256": "128451c89a29e780e985dabb629e7d370432cdaa64918b5176b7445ada568d9f",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Read from the PDF text layer by scripts/finance_accounts.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-2020-21",
+   "title": "Finance Accounts 2020-21, Volume II, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FA-Volume-II-2020-21-0628b3180184354-44664655.pdf",
+   "period": "2020-21",
+   "sha256": "c08ea729d2a226a5c96dbeaee6d7b209977f5a590a574ecdbd6cc333e13842ba",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Read from the PDF text layer by scripts/finance_accounts.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-2021-22",
+   "title": "Finance Accounts 2021-22, Volume II, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FINANCE-ACCOUNTS-2021-22-VOLUME-II-063ce7b89b45f10-33952371.pdf",
+   "period": "2021-22",
+   "sha256": "cac7ae51fb54e4e1cbe06ae887d98ab3ac56fea5566105563f15ca0e543fc7bb",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Read from the PDF text layer by scripts/finance_accounts.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-2022-23",
+   "title": "Finance Accounts 2022-23, Volume II, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-Finance-Accts-Vol-II-22-23-065d8865a395be0-32026989.pdf",
+   "period": "2022-23",
+   "sha256": "d3156d5483e3bc419cc53ca0eff589f944d7bdd79b8413f603190de0cb5e11eb",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Read from the PDF text layer by scripts/finance_accounts.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-2024-25",
+   "title": "Finance Accounts 2024-25, Volume II, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-Finnace-Accounts-VOL-II-2024-25-069985791c52995-23338048.pdf",
+   "period": "2024-25",
+   "sha256": "0422082acb9a653052f157b2d0ed49595f2b4afd9e28603b09a4a6bb05172ae7",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Read from the PDF text layer by scripts/finance_accounts.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-vol1-2021-22",
+   "title": "Finance Accounts 2021-22, Volume I, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Principal Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FINANCE-ACCOUNTS-2021-22-VOLUME-I-063ce7b62c6faf6-89675658.pdf",
+   "period": "2021-22",
+   "sha256": "319866f457f774fc9ba54f998c575d8dcc8cba99d6dad57fc29e90651356b30a",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Statement 6, Statement 9 and the Notes to Accounts read from the PDF text layer by scripts/liabilities.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-vol1-2022-23",
+   "title": "Finance Accounts 2022-23, Volume I, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Principal Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-Finance-Accts-Vol-I-22-23-065d88622d755a9-42282986.pdf",
+   "period": "2022-23",
+   "sha256": "7f23bc418ed84cc6330dfa96542be1fd0f1798caf7507407337bb5dfbab9ac61",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Statement 6, Statement 9 and the Notes to Accounts read from the PDF text layer by scripts/liabilities.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-vol1-2024-25",
+   "title": "Finance Accounts 2024-25, Volume I, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Principal Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-Finance-Accounts-VOL-I-2024-25-069985766ce7b13-16162327.pdf",
+   "period": "2024-25",
+   "sha256": "58828bcd7172dd20fc7dfdd15d4faa634f859ecc88c564b522a303516bcac4a6",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Statement 6, Statement 9 and the Notes to Accounts read from the PDF text layer by scripts/liabilities.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-vol1-2018-19",
+   "title": "Finance Accounts 2018-19, Volume I, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Principal Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FINANCE-ACCOUNTS-VOLUME-I-2018-19-060016ca877bd05-47666616.pdf",
+   "period": "2018-19",
+   "sha256": "a119529d083fb1ee0ab60f5d9af139c8bfce068cda60a496ab6afade4b238a91",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Statement 6, Statement 9 and the Notes to Accounts read from the PDF text layer by scripts/liabilities.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-vol1-2019-20",
+   "title": "Finance Accounts 2019-20, Volume I, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Principal Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FA-Vol-I-2019-20-0619bc6f73691d3-04782687.pdf",
+   "period": "2019-20",
+   "sha256": "748485369335c656db8133792bd63b39c82632518b8164b4b8cc726111df0134",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Statement 6, Statement 9 and the Notes to Accounts read from the PDF text layer by scripts/liabilities.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-finance-accounts-vol1-2020-21",
+   "title": "Finance Accounts 2020-21, Volume I, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Principal Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-FA-Volume-I-2020-21-0628b315c4e63d5-60320536.pdf",
+   "period": "2020-21",
+   "sha256": "a7168d302655edbe1cdd4d2cdd231d215e29520ca7f332a1ec98546f08d69c94",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Statement 6, Statement 9 and the Notes to Accounts read from the PDF text layer by scripts/liabilities.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=359"
+  },
+  {
+   "id": "cag-tn-appropriation-accounts-2024-25",
+   "title": "Appropriation Accounts 2024-25, Government of Tamil Nadu",
+   "publisher": "Comptroller and Auditor General of India; Principal Accountant General (A&E), Tamil Nadu",
+   "url": "https://cag.gov.in/uploads/state_accounts_report/account-report-Appropriation-Accounts-2024-25-0699856fc64fc22-37231673.pdf",
+   "sha256": "093660ccd9151c8dacbc7fa3d34b6e174fa63fd8a449476976b4f19596d1fbc8",
+   "period": "2024-25",
+   "confidence": "OPENED",
+   "note": "Audited accounts. Summary of Appropriation Accounts read from the PDF text layer by scripts/appropriation.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ae/tamil-nadu/en/state-accounts-report?defuat_account_report_type=358"
+  },
+  {
+   "id": "cag-tn-sfar-2024-25",
+   "title": "State Finances Audit Report of the Comptroller and Auditor General of India for the year ended 31 March 2025, Government of Tamil Nadu (Report No. 2 of 2026)",
+   "publisher": "Comptroller and Auditor General of India",
+   "url": "https://www.digitalreports.cag.gov.in/states/tamilnadu/Tamilnadu.pdf",
+   "sha256": "b7e5dc47f7b6430b69a98ec48b5e3ff81df00db33305c8cdbcf4290a9c681249",
+   "period": "2024-25",
+   "confidence": "OPENED",
+   "note": "Audit report tabled September 2026. Tables 1.2, 1.29, 1.31 and 1.32 read from the PDF text layer by scripts/fiscal_rules.py. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ag1/tamil-nadu/en/audit-report"
+  },
+  {
+   "id": "cag-tn-sfar-2023-24",
+   "title": "State Finances Audit Report of the Comptroller and Auditor General of India for the year ended 31 March 2024, Government of Tamil Nadu (Report No. 2 of 2025)",
+   "publisher": "Comptroller and Auditor General of India",
+   "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/English-SFAR-2023-24-068f705991fcd54.32361460.pdf",
+   "sha256": "ce18ded6da6a77680d44a886773ad12d6d50b0410e9aae5bc85a50ff3d02fb81",
+   "period": "2023-24",
+   "confidence": "OPENED",
+   "note": "Read for comparison with the 2024-25 edition: Tables 1.4 and 2.30. Page numbers are PDF pages.",
+   "watch": "https://cag.gov.in/ag1/tamil-nadu/en/audit-report"
+  }
+ ],
+ "rollupSource": "tn-budget-memorandum-appx-xv-2025-26",
+ "rollupPrevious": "tn-budget-memorandum-appx-xv-2024-25"
+}

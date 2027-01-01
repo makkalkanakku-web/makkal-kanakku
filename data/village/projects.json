@@ -1,0 +1,1007 @@
+{
+ "status": "needs_review",
+ "checkedOn": "2026-12-31",
+ "speech": "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf",
+ "list": [
+  {
+   "id": "fund",
+   "kind": "ai",
+   "figure": {
+    "en": "₹50 crore",
+    "ta": "₹50 கோடி"
+   },
+   "name": {
+    "en": "Fund for deep technology start-ups, AI included",
+    "ta": "செயற்கை நுண்ணறிவு உள்ளிட்ட ஆழ்தொழில்நுட்பப் புத்தொழில்களுக்கான நிதி"
+   },
+   "money": {
+    "en": "For five years. ₹10 crore is sanctioned and released for this year.",
+    "ta": "ஐந்து ஆண்டுகளுக்கு. இந்த ஆண்டுக்கு ₹10 கோடி ஒப்புதல் அளித்து விடுவிக்கப்பட்டது."
+   },
+   "state": {
+    "is": "part",
+    "why": {
+     "en": "₹10 crore of the ₹50 crore is released.",
+     "ta": "₹50 கோடியில் ₹10 கோடி விடுவிக்கப்பட்டது."
+    },
+    "part": [
+     10,
+     50
+    ]
+   },
+   "left": {
+    "en": "Which companies got the money.",
+    "ta": "எந்த நிறுவனங்களுக்குப் பணம் கிடைத்தது."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-25",
+     "basis": "order",
+     "no": "G.O.(Ms) No.32",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-it-ms-32/"
+    },
+    "money": {
+     "date": "2026-11-24",
+     "basis": "order",
+     "no": "G.O.(Ms) No.32",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-it-ms-32/"
+    },
+    "order": {
+     "date": "2026-11-24",
+     "basis": "order",
+     "no": "G.O.(Ms) No.32",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-it-ms-32/"
+    }
+   }
+  },
+  {
+   "id": "compute",
+   "kind": "ai",
+   "figure": {
+    "en": "₹10 crore",
+    "ta": "₹10 கோடி"
+   },
+   "name": {
+    "en": "Free computing power for AI start-ups and small firms",
+    "ta": "AI புத்தொழில்களுக்கும் சிறு நிறுவனங்களுக்கும் இலவசக் கணினித் திறன்"
+   },
+   "money": {
+    "en": "For five years. ₹1 crore is sanctioned and released for this year.",
+    "ta": "ஐந்து ஆண்டுகளுக்கு. இந்த ஆண்டுக்கு ₹1 கோடி ஒப்புதல் அளித்து விடுவிக்கப்பட்டது."
+   },
+   "state": {
+    "is": "part",
+    "why": {
+     "en": "₹1 crore of the ₹10 crore is released.",
+     "ta": "₹10 கோடியில் ₹1 கோடி விடுவிக்கப்பட்டது."
+    },
+    "part": [
+     1,
+     10
+    ]
+   },
+   "left": {
+    "en": "When firms can start to use it.",
+    "ta": "நிறுவனங்கள் எப்போது பயன்படுத்தத் தொடங்கலாம்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-25",
+     "basis": "order",
+     "no": "G.O.(Ms) No.30",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-it-ms-30/"
+    },
+    "money": {
+     "date": "2026-11-23",
+     "basis": "order",
+     "no": "G.O.(Ms) No.30",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-it-ms-30/"
+    },
+    "order": {
+     "date": "2026-11-23",
+     "basis": "order",
+     "no": "G.O.(Ms) No.30",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-it-ms-30/"
+    }
+   }
+  },
+  {
+   "id": "speed",
+   "kind": "ai",
+   "figure": {
+    "en": "₹75 crore",
+    "ta": "₹75 கோடி"
+   },
+   "name": {
+    "en": "AI checks for building approvals (SPEED)",
+    "ta": "கட்டட அனுமதிக்கு AI சரிபார்ப்பு (SPEED)"
+   },
+   "money": {
+    "en": "₹40 crore is for this year and ₹35 crore for next year, a news report says.",
+    "ta": "இந்த ஆண்டுக்கு ₹40 கோடி, அடுத்த ஆண்டுக்கு ₹35 கோடி என்று ஒரு செய்தி சொல்கிறது."
+   },
+   "state": {
+    "is": "part",
+    "why": {
+     "en": "₹40 crore of the ₹75 crore is for this year.",
+     "ta": "₹75 கோடியில் ₹40 கோடி இந்த ஆண்டுக்கானது."
+    },
+    "part": [
+     40,
+     75
+    ]
+   },
+   "left": {
+    "en": "Who will build it, and when it opens.",
+    "ta": "யார் உருவாக்குவார்கள், எப்போது திறக்கும்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 53
+    },
+    "money": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 53
+    },
+    "moving": {
+     "date": "2026-12-09",
+     "basis": "news",
+     "by": "DT Next",
+     "link": "https://www.dtnext.in/news/tamilnadu/tamil-nadu-to-employ-ai-to-fulfil-21-day-building-approval-promise",
+     "say": {
+      "en": "Firms can bid from 9 December to 11 January. The report says the money is sanctioned, but we have not seen the order.",
+      "ta": "நிறுவனங்கள் டிசம்பர் 9 முதல் ஜனவரி 11 வரை ஏலம் கேட்கலாம். பணத்துக்கு ஒப்புதல் என்று செய்தி சொல்கிறது. உத்தரவை நாங்கள் பார்க்கவில்லை."
+     }
+    }
+   }
+  },
+  {
+   "id": "city",
+   "kind": "ai",
+   "figure": {
+    "en": "₹5 crore",
+    "ta": "₹5 கோடி"
+   },
+   "name": {
+    "en": "AI city, named Arivagam",
+    "ta": "“அறிவகம்” என்ற AI நகரம்"
+   },
+   "money": {
+    "en": "This is the cost of a study only, not of the city.",
+    "ta": "இது ஆய்வுக்கான செலவு மட்டுமே. நகரத்துக்கான செலவு அல்ல."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "Money for a study is announced. We found no order and no study paper.",
+     "ta": "ஆய்வுக்கான பணம் அறிவிக்கப்பட்டது. உத்தரவோ ஆய்வு அறிக்கையோ எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "Where it will be, and what it will cost.",
+    "ta": "எங்கே அமையும், எவ்வளவு செலவாகும்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 43
+    }
+   }
+  },
+  {
+   "id": "trade",
+   "kind": "ai",
+   "figure": {
+    "en": "₹10 crore",
+    "ta": "₹10 கோடி"
+   },
+   "name": {
+    "en": "AI courses in 50 government training institutes (ITIs)",
+    "ta": "50 அரசுத் தொழிற்பயிற்சி நிலையங்களில் (ITI) AI பாடம்"
+   },
+   "money": {
+    "en": "The estimate for five years, for 24,000 students.",
+    "ta": "ஐந்து ஆண்டுகளில் 24,000 மாணவர்களுக்கான மதிப்பீடு."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "The cost is announced. We found no order and no amount for this year.",
+     "ta": "செலவு அறிவிக்கப்பட்டது. உத்தரவோ இந்த ஆண்டுக்கான தொகையோ எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "Which 10 institutes come first.",
+    "ta": "முதல் 10 நிலையங்கள் எவை."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 17
+    },
+    "moving": {
+     "date": "2026-08-29",
+     "basis": "news",
+     "by": "IANS",
+     "link": "https://www.socialnews.xyz/2026/08/29/tn-to-introduce-ai-machine-learning-courses-in-50-govt-itis",
+     "say": {
+      "en": "The course was being written in August.",
+      "ta": "ஆகஸ்டில் பாடத்திட்டம் தயாராகி வந்தது."
+     }
+    }
+   }
+  },
+  {
+   "id": "spark",
+   "kind": "ai",
+   "figure": {
+    "en": "2,600",
+    "ta": "2,600"
+   },
+   "name": {
+    "en": "More government schools to teach AI (TN SPARK)",
+    "ta": "AI கற்பிக்கும் கூடுதல் அரசுப் பள்ளிகள் (TN SPARK)"
+   },
+   "money": {
+    "en": "No amount is printed. 5,000 schools already have it.",
+    "ta": "தொகை எதுவும் அச்சிடப்படவில்லை. 5,000 பள்ளிகளில் ஏற்கெனவே உள்ளது."
+   },
+   "state": {
+    "is": "unknown",
+    "why": {
+     "en": "We found no amount and no paper after the budget.",
+     "ta": "தொகையோ நிதிநிலை அறிக்கைக்குப் பிறகு எந்த ஆவணமோ எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "Which schools have been added.",
+    "ta": "எந்தப் பள்ளிகள் சேர்க்கப்பட்டன."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 20
+    }
+   },
+   "before": {
+    "en": "The first 5,000 schools came before this budget.",
+    "ta": "முதல் 5,000 பள்ளிகள் இந்த நிதிநிலை அறிக்கைக்கு முன்பே வந்தவை."
+   }
+  },
+  {
+   "id": "youth",
+   "kind": "ai",
+   "figure": {
+    "en": "5 lakh",
+    "ta": "5 லட்சம்"
+   },
+   "name": {
+    "en": "Young people to be trained in AI by 2031",
+    "ta": "2031-க்குள் AI பயிற்சி பெறவுள்ள இளைஞர்கள்"
+   },
+   "money": {
+    "en": "No amount is printed.",
+    "ta": "தொகை எதுவும் அச்சிடப்படவில்லை."
+   },
+   "state": {
+    "is": "unknown",
+    "why": {
+     "en": "We found no amount and no paper after the budget.",
+     "ta": "தொகையோ நிதிநிலை அறிக்கைக்குப் பிறகு எந்த ஆவணமோ எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "How many have been trained so far.",
+    "ta": "இதுவரை எத்தனை பேர் பயிற்சி பெற்றனர்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 19
+    }
+   }
+  },
+  {
+   "id": "esevai",
+   "kind": "ai",
+   "figure": {
+    "en": "1,000",
+    "ta": "1,000"
+   },
+   "name": {
+    "en": "Government services on one AI-assisted platform (e-Sevai 2.0)",
+    "ta": "AI உதவியுடன் ஒரே தளத்தில் அரசுச் சேவைகள் (இ-சேவை 2.0)"
+   },
+   "money": {
+    "en": "No amount is printed. The present system has 275 services, a trade magazine says.",
+    "ta": "தொகை எதுவும் அச்சிடப்படவில்லை. இப்போதைய அமைப்பில் 275 சேவைகள் என்று ஒரு துறை இதழ் சொல்கிறது."
+   },
+   "state": {
+    "is": "unknown",
+    "why": {
+     "en": "Companies were asked to show interest. We found no contract.",
+     "ta": "ஆர்வமுள்ள நிறுவனங்கள் கேட்கப்பட்டன. ஒப்பந்தம் எதுவும் எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "The cost, and the opening date.",
+    "ta": "செலவும், திறக்கும் தேதியும்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 48
+    },
+    "moving": {
+     "date": "2026-10-23",
+     "basis": "news",
+     "by": "Elets eGov",
+     "link": "https://egov.eletsonline.com/2026/10/tamil-nadu-ai-esevai-2-0-tnega-1000-services-vetri-platform/"
+    }
+   }
+  },
+  {
+   "id": "power",
+   "kind": "big",
+   "figure": {
+    "en": "200",
+    "ta": "200"
+   },
+   "name": {
+    "en": "Units of free electricity for homes, every two months",
+    "ta": "வீடுகளுக்கு இரண்டு மாதங்களுக்கு ஒருமுறை இலவச மின்சார யூனிட்டுகள்"
+   },
+   "money": {
+    "en": "For homes that use up to 500 units. ₹1,545 crore is set aside this year.",
+    "ta": "500 யூனிட் வரை பயன்படுத்தும் வீடுகளுக்கு. இந்த ஆண்டுக்கு ₹1,545 கோடி ஒதுக்கப்பட்டது."
+   },
+   "state": {
+    "is": "done",
+    "why": {
+     "en": "The order is in force. The budget speech lists it as done.",
+     "ta": "உத்தரவு நடைமுறையில் உள்ளது. செய்து முடித்ததாக நிதிநிலை உரை பட்டியலிடுகிறது."
+    }
+   },
+   "left": {
+    "en": "How many homes got it on their last bill.",
+    "ta": "கடைசி மின் கட்டணத்தில் எத்தனை வீடுகளுக்குக் கிடைத்தது."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-05-10",
+     "basis": "order",
+     "no": "G.O.(Ms) No.50",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-ed-ms-50/"
+    },
+    "money": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 51
+    },
+    "order": {
+     "date": "2026-05-10",
+     "basis": "order",
+     "no": "G.O.(Ms) No.50",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-ed-ms-50/"
+    },
+    "moving": {
+     "date": "2026-05-10",
+     "basis": "order",
+     "no": "G.O.(Ms) No.50",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-ed-ms-50/"
+    },
+    "reached": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 4
+    }
+   }
+  },
+  {
+   "id": "loans",
+   "kind": "big",
+   "figure": {
+    "en": "₹5,932 crore",
+    "ta": "₹5,932 கோடி"
+   },
+   "name": {
+    "en": "Farm loans from co-operative societies, waived",
+    "ta": "கூட்டுறவுச் சங்கப் பயிர்க் கடன் தள்ளுபடி"
+   },
+   "money": {
+    "en": "For 14.43 lakh farmers. A second order in September adds ₹953 crore for 2,38,264 of them.",
+    "ta": "14.43 லட்சம் விவசாயிகளுக்கு. அவர்களில் 2,38,264 பேருக்கு மேலும் ₹953 கோடிக்குச் செப்டம்பரில் இரண்டாவது உத்தரவு."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "Two orders are signed. We found no count of loans closed since.",
+     "ta": "இரண்டு உத்தரவுகள் கையெழுத்தாகின. அதன் பிறகு முடிக்கப்பட்ட கடன்களின் எண்ணிக்கை எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "How many farmers now owe nothing.",
+    "ta": "இப்போது கடன் இல்லாத விவசாயிகள் எத்தனை பேர்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-06-16",
+     "basis": "order",
+     "no": "G.O.(Ms) No.44",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-cfcp-ms-44/"
+    },
+    "money": {
+     "date": "2026-06-19",
+     "basis": "order",
+     "no": "G.O.(Ms) No.44",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-cfcp-ms-44/"
+    },
+    "order": {
+     "date": "2026-06-19",
+     "basis": "order",
+     "no": "G.O.(Ms) No.44",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-cfcp-ms-44/",
+     "say": {
+      "en": "A second order, G.O.(Ms) No.70, followed on 8 September.",
+      "ta": "இரண்டாவது உத்தரவு, G.O.(Ms) No.70, செப்டம்பர் 8 அன்று வந்தது."
+     }
+    },
+    "moving": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 35,
+     "say": {
+      "en": "The speech says the waiver is being credited to farmers’ accounts.",
+      "ta": "தள்ளுபடி விவசாயிகளின் கணக்கில் வரவு வைக்கப்படுவதாக உரை சொல்கிறது."
+     }
+    }
+   }
+  },
+  {
+   "id": "breakfast",
+   "kind": "big",
+   "figure": {
+    "en": "₹710 crore",
+    "ta": "₹710 கோடி"
+   },
+   "name": {
+    "en": "School breakfast for classes 6 to 8",
+    "ta": "6 முதல் 8-ஆம் வகுப்பு வரை பள்ளிக் காலை உணவு"
+   },
+   "money": {
+    "en": "Set aside this year. The plan is for 15.14 lakh more students.",
+    "ta": "இந்த ஆண்டுக்கு ஒதுக்கப்பட்டது. மேலும் 15.14 லட்சம் மாணவர்களுக்கான திட்டம்."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "It started on 22 September. We found no count of children fed.",
+     "ta": "செப்டம்பர் 22 அன்று தொடங்கியது. உணவு பெற்ற குழந்தைகளின் எண்ணிக்கை எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "How many children eat it each day.",
+    "ta": "தினமும் எத்தனை குழந்தைகள் சாப்பிடுகிறார்கள்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-07-15",
+     "basis": "order",
+     "no": "G.O.(Ms) No.20",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-swwe-ms-20/"
+    },
+    "money": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 29
+    },
+    "order": {
+     "date": "2026-07-15",
+     "basis": "order",
+     "no": "G.O.(Ms) No.20",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-swwe-ms-20/"
+    },
+    "moving": {
+     "date": "2026-09-22",
+     "basis": "news",
+     "by": "DT Next",
+     "link": "https://www.dtnext.in/news/tamilnadu/kamarajar-breakfast-scheme-expanded-to-classes-6-8-across-tamil-nadu"
+    }
+   },
+   "before": {
+    "en": "Breakfast for classes 1 to 5 came before this government.",
+    "ta": "1 முதல் 5-ஆம் வகுப்பு வரையிலான காலை உணவு இந்த அரசுக்கு முன்பே வந்தது."
+   }
+  },
+  {
+   "id": "elders",
+   "kind": "big",
+   "figure": {
+    "en": "38 lakh",
+    "ta": "38 லட்சம்"
+   },
+   "name": {
+    "en": "People aged 70 and above to get health insurance",
+    "ta": "மருத்துவக் காப்பீடு பெறவுள்ள 70 வயதுக்கு மேற்பட்டோர்"
+   },
+   "money": {
+    "en": "We found no amount in the order or the news.",
+    "ta": "உத்தரவிலோ செய்தியிலோ தொகை எதுவும் எங்களுக்குக் கிடைக்கவில்லை."
+   },
+   "state": {
+    "is": "unknown",
+    "why": {
+     "en": "Cards were given out from 1 December. We found no cost and no count of people treated.",
+     "ta": "டிசம்பர் 1 முதல் அட்டைகள் வழங்கப்பட்டன. செலவோ சிகிச்சை பெற்றோர் எண்ணிக்கையோ எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "What it costs, and how many have used it.",
+    "ta": "எவ்வளவு செலவு, எத்தனை பேர் பயன்படுத்தினர்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-11-16",
+     "basis": "order",
+     "no": "G.O.(Ms) No.426",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-hfw-ms-426/"
+    },
+    "order": {
+     "date": "2026-11-16",
+     "basis": "order",
+     "no": "G.O.(Ms) No.426",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-hfw-ms-426/"
+    },
+    "moving": {
+     "date": "2026-12-01",
+     "basis": "news",
+     "by": "Millennium Post",
+     "link": "https://www.millenniumpost.in/nation/vijay-launches-health-insurance-scheme-for-38-lakh-senior-citizens-in-tamil-nadu-no-income-ceiling-685239"
+    }
+   }
+  },
+  {
+   "id": "laptops",
+   "kind": "big",
+   "figure": {
+    "en": "₹2,000 crore",
+    "ta": "₹2,000 கோடி"
+   },
+   "name": {
+    "en": "Laptops for college students",
+    "ta": "கல்லூரி மாணவர்களுக்கு மடிக்கணினி"
+   },
+   "money": {
+    "en": "Set aside this year. The first round is for 6.5 lakh laptops.",
+    "ta": "இந்த ஆண்டுக்கு ஒதுக்கப்பட்டது. முதல் கட்டமாக 6.5 லட்சம் மடிக்கணினிகள்."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "The tender is open until 6 January. We found no report of laptops given.",
+     "ta": "ஜனவரி 6 வரை டெண்டர் திறந்திருக்கும். மடிக்கணினி வழங்கியதாக எந்தச் செய்தியும் எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "The price of each laptop, and a firm date.",
+    "ta": "ஒரு மடிக்கணினியின் விலையும், உறுதியான தேதியும்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 15
+    },
+    "money": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 15
+    },
+    "moving": {
+     "date": "2026-12-09",
+     "basis": "news",
+     "by": "IANS",
+     "link": "https://english.punjabkesari.com/india/tamil-nadu-to-distribute-free-laptops-to-65-lakh-college-students-around-pongal"
+    }
+   }
+  },
+  {
+   "id": "huts",
+   "kind": "big",
+   "figure": {
+    "en": "70,000",
+    "ta": "70,000"
+   },
+   "name": {
+    "en": "Brick houses for families who live in huts",
+    "ta": "குடிசையில் வாழும் குடும்பங்களுக்குக் கல் வீடு"
+   },
+   "money": {
+    "en": "₹3,500 crore, at ₹5 lakh for each house.",
+    "ta": "₹3,500 கோடி. ஒரு வீட்டுக்கு ₹5 லட்சம்."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "The order is signed. We found no count of houses started.",
+     "ta": "உத்தரவு கையெழுத்தானது. தொடங்கிய வீடுகளின் எண்ணிக்கை எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "How many families are chosen, and how many houses have begun.",
+    "ta": "எத்தனை குடும்பங்கள் தேர்வாகின, எத்தனை வீடுகள் தொடங்கின."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 66
+    },
+    "money": {
+     "date": "2026-11-02",
+     "basis": "order",
+     "no": "G.O.(Ms) No.172",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-rd-ms-172/"
+    },
+    "order": {
+     "date": "2026-11-02",
+     "basis": "order",
+     "no": "G.O.(Ms) No.172",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-rd-ms-172/"
+    }
+   }
+  },
+  {
+   "id": "villages",
+   "kind": "big",
+   "figure": {
+    "en": "₹6,000 crore",
+    "ta": "₹6,000 கோடி"
+   },
+   "name": {
+    "en": "Water, roads and sanitation for villages (TN-VETRI)",
+    "ta": "கிராமங்களுக்குக் குடிநீர், சாலை, சுகாதாரம் (TN-VETRI)"
+   },
+   "money": {
+    "en": "₹2,283 crore is State money, sanctioned on 23 December. The rest is to come from other funds.",
+    "ta": "₹2,283 கோடி மாநிலப் பணம். டிசம்பர் 23 அன்று ஒப்புதல். மீதி மற்ற நிதிகளில் இருந்து வர வேண்டும்."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "The money is sanctioned. We found no list of works begun.",
+     "ta": "பணத்துக்கு ஒப்புதல் கிடைத்தது. தொடங்கிய பணிகளின் பட்டியல் எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "Which villages get what work.",
+    "ta": "எந்தக் கிராமத்துக்கு எந்தப் பணி."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 67
+    },
+    "money": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 67
+    },
+    "order": {
+     "date": "2026-12-23",
+     "basis": "order",
+     "no": "G.O.(Ms) No.207",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-rd-ms-207/"
+    }
+   }
+  },
+  {
+   "id": "towns",
+   "kind": "big",
+   "figure": {
+    "en": "₹2,117 crore",
+    "ta": "₹2,117 கோடி"
+   },
+   "name": {
+    "en": "Water, drains and roads for towns and cities",
+    "ta": "நகரங்களுக்குக் குடிநீர், வடிகால், சாலை"
+   },
+   "money": {
+    "en": "Set aside this year. One order also approves 122 projects in Chennai, to be paid for over two years.",
+    "ta": "இந்த ஆண்டுக்கு ஒதுக்கப்பட்டது. சென்னையில் 122 திட்டங்களுக்கும் ஓர் உத்தரவு ஒப்புதல் அளிக்கிறது. அவற்றின் செலவு இரண்டு ஆண்டுகளுக்கானது."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "Projects are approved. We found no count of works begun.",
+     "ta": "திட்டங்களுக்கு ஒப்புதல் கிடைத்தது. தொடங்கிய பணிகளின் எண்ணிக்கை எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "Which works have begun in each town.",
+    "ta": "ஒவ்வொரு ஊரிலும் எந்தப் பணிகள் தொடங்கின."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 55
+    },
+    "money": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 55
+    },
+    "order": {
+     "date": "2026-11-27",
+     "basis": "order",
+     "no": "G.O.(4D) No.29",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-maws-4d-29/"
+    }
+   }
+  },
+  {
+   "id": "buses",
+   "kind": "big",
+   "figure": {
+    "en": "1,000",
+    "ta": "1,000"
+   },
+   "name": {
+    "en": "Air-conditioned electric buses for Chennai",
+    "ta": "சென்னைக்குக் குளிரூட்டப்பட்ட மின்சாரப் பேருந்துகள்"
+   },
+   "money": {
+    "en": "₹500 crore is for the bus depots, not for the buses.",
+    "ta": "₹500 கோடி பேருந்துப் பணிமனைகளுக்கானது. பேருந்துகளுக்கானது அல்ல."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "The lowest bid is known. We found no contract.",
+     "ta": "மிகக் குறைந்த ஏலத் தொகை தெரிந்துவிட்டது. ஒப்பந்தம் எதுவும் எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "When the first bus runs.",
+    "ta": "முதல் பேருந்து எப்போது ஓடும்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 60
+    },
+    "money": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 60
+    },
+    "order": {
+     "date": "2026-11-12",
+     "basis": "order",
+     "no": "G.O.(D) No.113",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-trans-d-113/"
+    },
+    "moving": {
+     "date": "2026-12-16",
+     "basis": "news",
+     "by": "DT Next",
+     "link": "https://www.dtnext.in/news/chennai/lesser-than-existing-contract-rate-mtc-1000-ac-e-buses-tender-traveltime-lowest-bidder-quotes-rs-6750km"
+    }
+   },
+   "before": {
+    "en": "The first tender was called in March, under the previous government, the same report says.",
+    "ta": "முதல் டெண்டர் மார்ச்சில் முந்தைய அரசின் காலத்தில் விடப்பட்டது என்று அதே செய்தி சொல்கிறது."
+   }
+  },
+  {
+   "id": "drugs",
+   "kind": "big",
+   "figure": {
+    "en": "₹264 crore",
+    "ta": "₹264 கோடி"
+   },
+   "name": {
+    "en": "Anti-drug police units in every district and city",
+    "ta": "ஒவ்வொரு மாவட்டத்திலும் மாநகரத்திலும் போதைப்பொருள் தடுப்புக் காவல் பிரிவுகள்"
+   },
+   "money": {
+    "en": "Sanctioned on 8 August for the units and a headquarters.",
+    "ta": "பிரிவுகளுக்கும் தலைமையகத்துக்கும் ஆகஸ்ட் 8 அன்று ஒப்புதல்."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "The speech lists the units as created. We found no report of results.",
+     "ta": "பிரிவுகள் உருவாக்கப்பட்டதாக உரை பட்டியலிடுகிறது. பலன் பற்றிய அறிக்கை எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "How many units work today, and what they found.",
+    "ta": "இன்று எத்தனை பிரிவுகள் இயங்குகின்றன, என்ன கண்டுபிடித்தன."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 4
+    },
+    "money": {
+     "date": "2026-08-08",
+     "basis": "order",
+     "no": "G.O.(Ms) No.49",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-home-ms-49/"
+    },
+    "order": {
+     "date": "2026-08-08",
+     "basis": "order",
+     "no": "G.O.(Ms) No.49",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-home-ms-49/"
+    },
+    "moving": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 4
+    }
+   }
+  },
+  {
+   "id": "goats",
+   "kind": "big",
+   "figure": {
+    "en": "₹109.75 crore",
+    "ta": "₹109.75 கோடி"
+   },
+   "name": {
+    "en": "Goats or sheep for widows and other rural women in need",
+    "ta": "ஆதரவற்ற கிராமப்புறப் பெண்களுக்கு ஆடுகள்"
+   },
+   "money": {
+    "en": "Five animals each for about 30,000 people. Transgender persons and persons with disabilities are included.",
+    "ta": "சுமார் 30,000 பேருக்குத் தலா ஐந்து ஆடுகள். திருநர்களும் மாற்றுத்திறனாளிகளும் இதில் அடங்குவர்."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "The order is signed. We found no count of animals given.",
+     "ta": "உத்தரவு கையெழுத்தானது. வழங்கிய ஆடுகளின் எண்ணிக்கை எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "Who has been chosen, and when they get them.",
+    "ta": "யார் தேர்வானார்கள், எப்போது கிடைக்கும்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 37
+    },
+    "money": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 37
+    },
+    "order": {
+     "date": "2026-10-28",
+     "basis": "order",
+     "no": "G.O.(Ms) No.133",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-ahf-ms-133/"
+    }
+   }
+  },
+  {
+   "id": "charging",
+   "kind": "big",
+   "figure": {
+    "en": "20,000",
+    "ta": "20,000"
+   },
+   "name": {
+    "en": "Public charging points for electric vehicles in five years",
+    "ta": "ஐந்து ஆண்டுகளில் மின்சார வாகனங்களுக்கான பொது மின்னேற்றி நிலையங்கள்"
+   },
+   "money": {
+    "en": "₹50 crore is for this year.",
+    "ta": "இந்த ஆண்டுக்கு ₹50 கோடி."
+   },
+   "state": {
+    "is": "set",
+    "why": {
+     "en": "The order is signed. We found no count of points opened.",
+     "ta": "உத்தரவு கையெழுத்தானது. திறந்த நிலையங்களின் எண்ணிக்கை எங்களுக்குக் கிடைக்கவில்லை."
+    }
+   },
+   "left": {
+    "en": "Where the first ones will be.",
+    "ta": "முதல் நிலையங்கள் எங்கே அமையும்."
+   },
+   "steps": {
+    "announced": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 51
+    },
+    "money": {
+     "date": "2026-08-05",
+     "basis": "speech",
+     "page": 51
+    },
+    "order": {
+     "date": "2026-11-24",
+     "basis": "order",
+     "no": "G.O.(Ms) No.133",
+     "link": "https://www.tamilnadudata.org/government/government-orders/2026-ed-ms-133/"
+    }
+   }
+  }
+ ],
+ "small": [
+  {
+   "name": {
+    "en": "Farmers’ AI app",
+    "ta": "விவசாயிகளுக்கான AI செயலி"
+   },
+   "money": {
+    "en": "₹2 crore",
+    "ta": "₹2 கோடி"
+   },
+   "date": "2026-10-28",
+   "basis": "order",
+   "no": "G.O.(Ms) No.194",
+   "link": "https://www.tamilnadudata.org/government/government-orders/2026-agri-ms-194/"
+  },
+  {
+   "name": {
+    "en": "AI centres in 4 government medical colleges",
+    "ta": "4 அரசு மருத்துவக் கல்லூரிகளில் AI மையங்கள்"
+   },
+   "money": {
+    "en": "₹75 lakh",
+    "ta": "₹75 லட்சம்"
+   },
+   "date": "2026-10-14",
+   "basis": "order",
+   "no": "G.O.(Ms) No.293",
+   "link": "https://www.tamilnadudata.org/government/government-orders/2026-hfw-ms-293/"
+  },
+  {
+   "name": {
+    "en": "AI lab at the government film institute",
+    "ta": "அரசுத் திரைப்படப் பயிற்சி நிறுவனத்தில் AI ஆய்வகம்"
+   },
+   "money": {
+    "en": "₹50 lakh",
+    "ta": "₹50 லட்சம்"
+   },
+   "date": "2026-11-13",
+   "basis": "order",
+   "no": "G.O.(Ms) No.212",
+   "link": "https://www.tamilnadudata.org/government/government-orders/2026-tamil-ms-212/"
+  },
+  {
+   "name": {
+    "en": "AI camps for fisheries students",
+    "ta": "மீன்வள மாணவர்களுக்கு AI முகாம்கள்"
+   },
+   "money": {
+    "en": "₹20 lakh",
+    "ta": "₹20 லட்சம்"
+   },
+   "date": "2026-10-29",
+   "basis": "order",
+   "no": "G.O.(D) No.477",
+   "link": "https://www.tamilnadudata.org/government/government-orders/2026-ahf-ms-477/"
+  }
+ ]
+}

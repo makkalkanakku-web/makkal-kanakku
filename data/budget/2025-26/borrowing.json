@@ -1,0 +1,182 @@
+{
+ "fy": "2025-26",
+ "unit": "Rs crore",
+ "columns": {
+  "accounts_2023_24": "Accounts 2023-24",
+  "be_2024_25": "Budget estimate 2024-25",
+  "re_2024_25": "Revised estimate 2024-25",
+  "be_2025_26": "Budget estimate 2025-26"
+ },
+ "note": "Budget estimates are plans, revised estimates are mid-year updates, accounts are what was actually recorded. This is the budget presented in March 2025; it is not the latest year.",
+ "source": "tn-budget-2025-26-pub62-memorandum-1",
+ "lines": [
+  {
+   "label": "Market Loans",
+   "page": 50,
+   "accounts_2023_24": 113000.8484,
+   "be_2024_25": 121865.12,
+   "re_2024_25": 124031.0,
+   "be_2025_26": 136500.0
+  },
+  {
+   "label": "Loans from Life Insurance Corporation of India",
+   "page": 50,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Loans from General Insurance Corporation of India",
+   "page": 50,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Loans from National Bank for Agriculture and Rural Development",
+   "page": 50,
+   "accounts_2023_24": 3401.4305,
+   "be_2024_25": 4000.0002,
+   "re_2024_25": 3360.0002,
+   "be_2025_26": 4000.0003
+  },
+  {
+   "label": "Compensation and Other Bonds",
+   "page": 50,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Loans from the State Bank of India and Other Banks",
+   "page": 50,
+   "accounts_2023_24": 199.9449,
+   "be_2024_25": 1100.0,
+   "re_2024_25": 240.0,
+   "be_2025_26": 700.0
+  },
+  {
+   "label": "Loans from National Co-Operative Development Corporation",
+   "page": 50,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Loans from Other Institutions",
+   "page": 50,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Ways and Means Advances from Reserve Bank of India",
+   "page": 50,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Overdraft from Reserve Bank of India",
+   "page": 50,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Special Securities issued to the National Small Savings Fund of the Central Government",
+   "page": 50,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Other Loans",
+   "page": 50,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Total - I",
+   "page": 51,
+   "accounts_2023_24": 116602.2238,
+   "be_2024_25": 126965.1202,
+   "re_2024_25": 127631.0002,
+   "be_2025_26": 141200.0003
+  },
+  {
+   "label": "House Building Advances for AIS Officers",
+   "page": 51,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Modernisation of Police Forces",
+   "page": 51,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Block Loans",
+   "page": 51,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0,
+   "re_2024_25": 0.0,
+   "be_2025_26": 0.0
+  },
+  {
+   "label": "Loans for back to back Externally Aided Projects",
+   "page": 51,
+   "accounts_2023_24": 9668.5014,
+   "be_2024_25": 13500.0,
+   "re_2024_25": 5593.7154,
+   "be_2025_26": 5053.361
+  },
+  {
+   "label": "Back to Back Loan for GST compensation shortfall",
+   "page": 51,
+   "accounts_2023_24": 0.0,
+   "be_2024_25": 0.0001,
+   "re_2024_25": 0.0001,
+   "be_2025_26": 0.0001
+  },
+  {
+   "label": "Scheme for Special Assistance to State for Capital Expenditure",
+   "page": 51,
+   "accounts_2023_24": 5326.415,
+   "be_2024_25": 5032.0,
+   "re_2024_25": 5131.0343,
+   "be_2025_26": 5786.3428
+  },
+  {
+   "label": "Total - II",
+   "page": 51,
+   "accounts_2023_24": 14994.9164,
+   "be_2024_25": 18532.0001,
+   "re_2024_25": 10724.7498,
+   "be_2025_26": 10839.7039
+  },
+  {
+   "label": "Grand Total-Receipts",
+   "page": 51,
+   "accounts_2023_24": 131597.1402,
+   "be_2024_25": 145497.1203,
+   "re_2024_25": 138355.75,
+   "be_2025_26": 152039.7042
+  }
+ ]
+}

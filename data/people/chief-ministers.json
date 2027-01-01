@@ -1,0 +1,107 @@
+{
+ "note": "Everyone who held the office since May 2011. Months only: the Assembly's list and other lists differ by a day or two in places.",
+ "source": {
+  "title": "Chief Ministers of Tamil Nadu, Tamil Nadu Legislative Assembly (archived copy of 13 November 2025)",
+  "url": "https://web.archive.org/web/20251113041906/https://www.assembly.tn.gov.in/history/cmlist.php"
+ },
+ "laterSource": {
+  "title": "Chief Minister of Tamil Nadu, Wikipedia (for the changes of 2021 and 2026, not on the archived official list)",
+  "url": "https://en.wikipedia.org/wiki/Chief_Minister_of_Tamil_Nadu"
+ },
+ "terms": [
+  {
+   "id": "2011",
+   "start": 2011,
+   "end": 2015,
+   "holders": [
+    {
+     "key": "jj",
+     "name": "J. Jayalalithaa",
+     "from": "2011-05",
+     "to": "2014-09"
+    },
+    {
+     "key": "ops",
+     "name": "O. Panneerselvam",
+     "from": "2014-09",
+     "to": "2015-05"
+    },
+    {
+     "key": "jj",
+     "name": "J. Jayalalithaa",
+     "from": "2015-05",
+     "to": "2016-05"
+    }
+   ]
+  },
+  {
+   "id": "2016",
+   "start": 2016,
+   "end": 2020,
+   "holders": [
+    {
+     "key": "jj",
+     "name": "J. Jayalalithaa",
+     "from": "2016-05",
+     "to": "2016-12"
+    },
+    {
+     "key": "ops",
+     "name": "O. Panneerselvam",
+     "from": "2016-12",
+     "to": "2017-02"
+    },
+    {
+     "key": "eps",
+     "name": "Edappadi K. Palaniswami",
+     "from": "2017-02",
+     "to": "2021-05"
+    }
+   ]
+  },
+  {
+   "id": "2021",
+   "start": 2021,
+   "end": 2025,
+   "holders": [
+    {
+     "key": "mks",
+     "name": "M. K. Stalin",
+     "from": "2021-05",
+     "to": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "2026",
+   "start": 2026,
+   "end": 2030,
+   "holders": [
+    {
+     "key": "cjv",
+     "name": "C. Joseph Vijay",
+     "seat": 12,
+     "from": "2026-05",
+     "to": null
+    }
+   ]
+  }
+ ],
+ "photos": {},
+ "events": [
+  {
+   "lateInYear": true, "fy": 2016,
+   "text": "In February and March 2017 the state borrowed ₹22,815 crore to take over the debt of the state electricity company. It raises the gap for 2016–17.",
+   "source": "Auditor’s report",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2021/State-Finances-English-Report_webhosting-0635289b1e818a4.30600857.pdf",
+   "page": 66
+  },
+  {
+   "fy": 2020,
+   "text": "2020–21 was the first year of Covid. The state spent ₹9,968 crore on Covid relief and preparedness, and income fell.",
+   "source": "Auditor’s report",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2021/State-Finances-English-Report_webhosting-0635289b1e818a4.30600857.pdf",
+   "page": 72
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "labour-skill",
+ "nodes": [
+  {
+   "id": "labour-skill",
+   "name": "Labour Welfare and Skill Development Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-32",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    32
+   ]
+  },
+  {
+   "id": "labour-skill-032-01",
+   "name": "Labour Welfare and Skill Development Department - Secretariat",
+   "kind": "office",
+   "parent": "labour-skill",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-32",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    32
+   ],
+   "hodCode": "032-01"
+  },
+  {
+   "id": "labour-skill-032-02",
+   "name": "Commissionerate of Labour",
+   "kind": "hod",
+   "parent": "labour-skill",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-32",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    32
+   ],
+   "hodCode": "032-02"
+  },
+  {
+   "id": "labour-skill-032-03",
+   "name": "Directorate of Employment and Training - Training",
+   "kind": "hod",
+   "parent": "labour-skill",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-32",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    32
+   ],
+   "hodCode": "032-03",
+   "note": "one Directorate with 032-06"
+  },
+  {
+   "id": "labour-skill-032-04",
+   "name": "Directorate of Industrial Safety and Health",
+   "kind": "hod",
+   "parent": "labour-skill",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-32",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    32
+   ],
+   "hodCode": "032-04"
+  },
+  {
+   "id": "labour-skill-032-05",
+   "name": "Directorate of Medical and Rural Health Services (ESIS)",
+   "kind": "hod",
+   "parent": "labour-skill",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-32",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    32
+   ],
+   "hodCode": "032-05"
+  },
+  {
+   "id": "labour-skill-032-06",
+   "name": "Directorate of Employment and Training - Employment",
+   "kind": "hod",
+   "parent": "labour-skill",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-32"
+   ],
+   "demand": [
+    32
+   ],
+   "hodCode": "032-06",
+   "note": "one Directorate with 032-03"
+  },
+  {
+   "id": "labour-skill-special-industrial-tribunal",
+   "name": "Labour-Special Industrial Tribunal",
+   "kind": "office",
+   "parent": "labour-skill",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Name only: industrial tribunal under Labour; no 2025-26 node"
+  },
+  {
+   "id": "labour-skill-skill-development-corporation",
+   "name": "Tamil Nadu Skill Development Corporation",
+   "kind": "psu",
+   "parent": "labour-skill",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Skill Development Corp under Labour (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "labour-skill-overseas-manpower-corporation",
+   "name": "Overseas Manpower Corporation",
+   "kind": "psu",
+   "parent": "labour-skill",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): OMCL under Labour (R2 §1.2a pointer (unverified))"
+  }
+ ]
+}

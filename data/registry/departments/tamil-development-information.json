@@ -1,0 +1,97 @@
+{
+ "id": "tamil-development-information",
+ "nodes": [
+  {
+   "id": "tamil-development-information",
+   "name": "Tamil Development and Information Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-28",
+    "tn-demand-book-2025-26-30",
+    "tn-demand-book-2025-26-46",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    28,
+    30,
+    46
+   ]
+  },
+  {
+   "id": "tamil-development-information-028-02",
+   "name": "Directorate of Information and Public Relations",
+   "kind": "hod",
+   "parent": "tamil-development-information",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-28",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    28
+   ],
+   "hodCode": "028-02"
+  },
+  {
+   "id": "tamil-development-information-030-01",
+   "name": "Directorate of Stationery and Printing",
+   "kind": "hod",
+   "parent": "tamil-development-information",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-30",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    30
+   ],
+   "hodCode": "030-01"
+  },
+  {
+   "id": "tamil-development-information-046-01",
+   "name": "Tamil Development and Information Department - Secretariat",
+   "kind": "office",
+   "parent": "tamil-development-information",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-46",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    46
+   ],
+   "hodCode": "046-01"
+  },
+  {
+   "id": "tamil-development-information-046-02",
+   "name": "Directorate of Tamil Development",
+   "kind": "hod",
+   "parent": "tamil-development-information",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-46",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    46
+   ],
+   "hodCode": "046-02"
+  },
+  {
+   "id": "tamil-development-information-046-03",
+   "name": "Directorate of Tamil Etymological Dictionary Project",
+   "kind": "hod",
+   "parent": "tamil-development-information",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-46",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    46
+   ],
+   "hodCode": "046-03"
+  }
+ ]
+}

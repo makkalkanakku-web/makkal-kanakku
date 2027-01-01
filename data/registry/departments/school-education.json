@@ -1,0 +1,189 @@
+{
+ "id": "school-education",
+ "nodes": [
+  {
+   "id": "school-education",
+   "name": "School Education Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    43
+   ]
+  },
+  {
+   "id": "school-education-043-01",
+   "name": "School Education Department - Secretariat",
+   "kind": "office",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-01"
+  },
+  {
+   "id": "school-education-043-02",
+   "name": "Directorate of Elementary Education",
+   "kind": "hod",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-02"
+  },
+  {
+   "id": "school-education-043-03",
+   "name": "Directorate of School Education",
+   "kind": "hod",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-03"
+  },
+  {
+   "id": "school-education-043-04",
+   "name": "Directorate of Government Examination",
+   "kind": "hod",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-04"
+  },
+  {
+   "id": "school-education-043-05",
+   "name": "Directorate of Public Libraries",
+   "kind": "hod",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-05"
+  },
+  {
+   "id": "school-education-043-06",
+   "name": "Directorate of Non-Formal and Adult Education",
+   "kind": "hod",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-06"
+  },
+  {
+   "id": "school-education-043-07",
+   "name": "State Council of Educational, Research and Training",
+   "kind": "hod",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-07"
+  },
+  {
+   "id": "school-education-043-08",
+   "name": "Samagra Shiksha Abhiyan",
+   "kind": "hod",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-08"
+  },
+  {
+   "id": "school-education-043-09",
+   "name": "Teachers Recruitment Board",
+   "kind": "hod",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-09"
+  },
+  {
+   "id": "school-education-043-10",
+   "name": "Directorate of Private Schools",
+   "kind": "hod",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-43",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    43
+   ],
+   "hodCode": "043-10"
+  },
+  {
+   "id": "school-education-namma-school-foundation",
+   "name": "Namma School Foundaton",
+   "kind": "psu",
+   "parent": "school-education",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only (school foundation); not in R1/R2 department lists"
+  },
+  {
+   "id": "school-education-tn-textbook-educational-services-corporation",
+   "name": "Tamil Nadu Textbook and Educational Services Corporation",
+   "kind": "board",
+   "parent": "school-education",
+   "status": "unverified",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2025-26"
+   ],
+   "note": "Listed under Statutory Boards in Appendix XV (2025-26 edition), row 73. Placed under this department with medium confidence: TN Textbook and Educational Services Corporation: School Education subject; new row in Statutory Boards"
+  }
+ ]
+}

@@ -1,0 +1,521 @@
+{
+  "reviewed": "2026-11-20",
+  "scope": "State-level problem-detection layer for Tamil Nadu (Phase 2, P0 items 1, 2, 4, 5: exception inbox, grant health cards, CSS/SNA money chain, obligations inbox). Built only from CAG SFAR executive summaries read in the Phase 2 research (SFAR 2023-24, Report No. 2 of 2025; SFAR 2022-23) and the PFMS/JJM public-evidence inventory of 2026-11-20. Every figure is as reported by its cited source. Where the executive summary does not name a grant, head or officer, the flag records that as a gap instead of guessing. Press-reported figures are excluded. Epistemic labels are conservative: an anomaly is a risk signal, never upgraded to a breach.",
+  "flags": [
+    {
+      "id": "fiscal-deficit-tnfr-target",
+      "title": "Fiscal deficit above the TNFR Act target",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "Fiscal deficit must not exceed 3% of GSDP under the Tamil Nadu Fiscal Responsibility (TNFR) Act target as reported by CAG.",
+      "thresholdSource": "TNFR Act fiscal-deficit target of 3% of GSDP, as reported in CAG SFAR 2023-24",
+      "epistemicLabel": "rule_not_kept_as_read",
+      "responsibleUnit": "Finance Department, Government of Tamil Nadu — state-level aggregate; the executive summary does not attribute the deficit to individual grants",
+      "amountAtRiskCr": null,
+      "amountNote": "Measured as a ratio: the fiscal deficit was 3.32% of GSDP in 2023-24 against the 3% target. No single crore amount at risk is stated in the executive summary.",
+      "period": "2023-24",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read one year only (2023-24); an earlier-year comparison has not been extracted from the executive summaries used.",
+      "series": [
+        {"period": "2023-24", "value": 3.32, "unit": "% of GSDP", "note": "Fiscal deficit; TNFR target 3% of GSDP"}
+      ],
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — fiscal deficit 3.32% of GSDP against the 3% TNFR target, 2023-24"}
+      ]
+    },
+    {
+      "id": "unnecessary-supplementary-grants",
+      "title": "Supplementary grants that proved unnecessary",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "A supplementary provision is unnecessary where expenditure under the grant fell below the original provision even though a supplementary provision of ₹50 lakh or more was obtained (CAG test).",
+      "thresholdSource": "CAG test in the SFARs: supplementary provision of ₹50 lakh or more obtained where expenditure fell below the original provision",
+      "epistemicLabel": "risk_signal",
+      "responsibleUnit": "26 grants in 2023-24 (81 cases); the executive summary does not name the grants — see gap",
+      "amountAtRiskCr": 1078,
+      "amountNote": "₹1,078 crore of supplementary provisions proved unnecessary in 2023-24 (81 cases across 26 grants), up from ₹441 crore (59 cases) in 2022-23.",
+      "period": "2023-24 (series from 2022-23)",
+      "firstFlagged": "SFAR 2022-23 (59 cases, ₹441 crore)",
+      "persistence": "We read two years: cases 59 → 81; amount ₹441 crore → ₹1,078 crore.",
+      "series": [
+        {"period": "2022-23", "value": 441, "unit": "₹ crore", "note": "59 cases of unnecessary supplementary provision"},
+        {"period": "2023-24", "value": 1078, "unit": "₹ crore", "note": "81 cases across 26 grants"}
+      ],
+      "gap": "Grant names are not published in the executive summary; grant-by-grant extraction from the Appropriation Accounts is the named next step.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — unnecessary supplementary grants ₹1,078 crore, 81 cases, 26 grants, 2023-24"},
+        {"title": "State Finances Audit Report 2022-23, Executive Summary (Overview)", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/uploads/download_audit_report/2023/5-OVERVIEW-0675955f2375e92.75193755.pdf", "locator": "Executive summary — unnecessary supplementary grants ₹441 crore, 59 cases, 2022-23"}
+      ]
+    },
+    {
+      "id": "expenditure-without-provision",
+      "title": "Expenditure incurred without any budget provision",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "No expenditure may be incurred under a head with neither an original nor a supplementary provision.",
+      "thresholdSource": "Budgetary-control requirement as reported in CAG SFAR 2023-24 (expenditure without provision)",
+      "epistemicLabel": "rule_not_kept_as_read",
+      "responsibleUnit": "9 heads of account in 2023-24; the executive summary does not name the heads — see gap",
+      "amountAtRiskCr": 42.42,
+      "amountNote": "₹42.42 crore was spent in 2023-24 under 9 heads with no provision.",
+      "period": "2023-24",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read one year only (2023-24).",
+      "gap": "Head names are not published in the executive summary; Appropriation Accounts extraction is the named next step.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — expenditure without provision ₹42.42 crore in 9 heads, 2023-24"}
+      ]
+    },
+    {
+      "id": "unregularised-excess-expenditure",
+      "title": "Excess expenditure still awaiting legislative regularisation",
+      "kind": "exception",
+      "surfaces": ["exceptions", "obligations"],
+      "rule": "Expenditure in excess of a voted grant must be regularised by the Legislature — excess grant under Article 205, on Public Accounts Committee examination/recommendation, and covered by an Appropriation Act under Article 204; excess left unregularised is spending whose legislative authority is incomplete, and the obligation ages until it is regularised.",
+      "thresholdSource": "Article 205 regularisation requirement, as tracked in CAG SFAR 2023-24",
+      "epistemicLabel": "rule_not_kept_as_read",
+      "responsibleUnit": "Grants with excess expenditure in 2019-23; grant names are not published in the executive summary — see gap",
+      "amountAtRiskCr": 968.12,
+      "amountNote": "₹968.12 crore of excess expenditure for 2019-23 remained unregularised at August 2024; the earlier stock for 2014-22 was ₹2,854.07 crore.",
+      "period": "2019-23 (outstanding at August 2024)",
+      "firstFlagged": "SFAR reporting on the 2014-22 stock (₹2,854.07 crore)",
+      "persistence": "Multi-year stock spanning 2014-23; regularisation still outstanding at August 2024.",
+      "series": [
+        {"period": "2014-22", "value": 2854.07, "unit": "₹ crore", "note": "Earlier stock of unregularised excess expenditure"},
+        {"period": "2019-23", "value": 968.12, "unit": "₹ crore", "note": "Outstanding at August 2024"}
+      ],
+      "gap": "Grant names are not published in the executive summary; Appropriation Accounts and PAC/legislature records are the named next step.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — unregularised excess expenditure ₹968.12 crore (2019-23) at August 2024; earlier stock ₹2,854.07 crore (2014-22)"}
+      ]
+    },
+    {
+      "id": "guarantees-surge",
+      "title": "Outstanding guarantees up about 35% in one year",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "Outstanding guarantees are tracked against GSDP and prior-year revenue receipts; a sharp one-year rise is a fiscal-risk signal. No breach of a stated ceiling is asserted by this flag.",
+      "thresholdSource": "CAG SFAR 2023-24 reporting of guarantees as a share of GSDP and of prior-year revenue receipts",
+      "epistemicLabel": "risk_signal",
+      "responsibleUnit": "Government of Tamil Nadu as guarantee-issuing authority; beneficiary entities are not named in the executive summary — see gap",
+      "amountAtRiskCr": 122269.91,
+      "amountNote": "Outstanding guarantees were ₹1,22,269.91 crore at March 2024 = 4.49% of GSDP = 50.16% of prior-year revenue receipts, up from ₹90,709 crore a year earlier (about +35%). This stock is contingent — crystallises only if invoked — and is not cash at risk.",
+      "period": "At 31 March 2024",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "One-year rise of about 35% between March 2023 and March 2024; a longer series has not been extracted.",
+      "series": [
+        {"period": "2022-23", "value": 90709, "unit": "₹ crore", "note": "Outstanding guarantees at March 2023"},
+        {"period": "2023-24", "value": 122269.91, "unit": "₹ crore", "note": "Outstanding guarantees at March 2024; 4.49% of GSDP; 50.16% of prior-year revenue receipts"}
+      ],
+      "gap": "Guarantee beneficiaries, guarantee fees and any invocations are not itemised in the executive summary; Finance Accounts Statements 9/20 are the named next step.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — guarantees ₹1,22,269.91 crore at March 2024 (4.49% of GSDP; 50.16% of prior-year revenue receipts), up from ₹90,709 crore"}
+      ]
+    },
+    {
+      "id": "off-budget-borrowings",
+      "title": "Off-budget borrowings raised through PSUs",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "Borrowings raised through public sector undertakings that are serviced from the budget are counted by CAG in the State's adjusted liabilities; the adjusted total is tracked against the TNFR liability ceiling. Disclosed off-budget borrowing is a risk signal, not by itself a ceiling breach.",
+      "thresholdSource": "TNFR liability ceiling as reported by CAG (29.10% of GSDP); CAG-adjusted total liabilities including off-budget borrowings were 28.00% of GSDP in 2023-24",
+      "epistemicLabel": "risk_signal",
+      "responsibleUnit": "Government of Tamil Nadu and its PSUs raising off-budget borrowings; individual PSUs are not named in the executive summary — see gap",
+      "amountAtRiskCr": 1672.01,
+      "amountNote": "₹1,672.01 crore was raised as off-budget borrowings through PSUs in 2023-24. CAG-adjusted total liabilities including off-budget borrowings were 28.00% of GSDP against the 29.10% TNFR ceiling; CAG's Domar gap was +5.80 (debt converging on CAG's measure).",
+      "period": "2023-24",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read one year only (2023-24).",
+      "series": [
+        {"period": "2023-24", "value": 1672.01, "unit": "₹ crore", "note": "Off-budget borrowings raised through PSUs in the year"},
+        {"period": "2023-24", "value": 28.0, "unit": "% of GSDP", "note": "CAG-adjusted total liabilities including off-budget borrowings; TNFR ceiling 29.10%"},
+        {"period": "2023-24", "value": 5.8, "unit": "Domar gap", "note": "Positive gap as computed by CAG (debt converging)"}
+      ],
+      "gap": "Individual PSU borrowings are not itemised in the executive summary; undisclosed SPV debt cannot be evidenced from public sources.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — off-budget borrowings ₹1,672.01 crore raised in 2023-24; adjusted liabilities 28.00% of GSDP vs 29.10% ceiling; Domar gap +5.80"}
+      ]
+    },
+    {
+      "id": "committed-expenditure-squeeze",
+      "title": "Fixed costs took a large share of running costs",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "Committed and inflexible expenditure is tracked as a share of revenue expenditure; a high share leaves less room for other spending. This is a risk signal, not a breach of a stated ceiling.",
+      "thresholdSource": "CAG SFAR 2023-24 committed-expenditure analysis (wide definition: committed + inflexible expenditure as a share of revenue expenditure)",
+      "epistemicLabel": "risk_signal",
+      "responsibleUnit": "Government of Tamil Nadu — state-level aggregate across all grants",
+      "amountAtRiskCr": null,
+      "amountNote": "Committed + inflexible expenditure was 68.68% of revenue expenditure in 2023-24 (CAG wide definition). Capital expenditure was 11.28% of total expenditure and only 31% of borrowings.",
+      "period": "2023-24",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read one year only (2023-24); the narrower PRS definition (salaries, pensions, interest only) gives a different share and is not mixed into this flag.",
+      "series": [
+        {"period": "2023-24", "value": 68.68, "unit": "% of revenue expenditure", "note": "Committed + inflexible expenditure (CAG wide definition)"},
+        {"period": "2023-24", "value": 11.28, "unit": "% of total expenditure", "note": "Capital expenditure share"},
+        {"period": "2023-24", "value": 31, "unit": "% of borrowings", "note": "Capital expenditure as a share of borrowings"}
+      ],
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — committed + inflexible expenditure 68.68% of revenue expenditure; capex 11.28% of total expenditure and 31% of borrowings, 2023-24"}
+      ]
+    },
+    {
+      "id": "tangedco-unremitted-electricity-tax",
+      "title": "Electricity tax collected by TANGEDCO but not remitted",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "Tax collected by an agency on behalf of Government is to be paid into the Consolidated Fund. The audit report lists an amount collected and not yet paid in at March 2024.",
+      "thresholdSource": "Remittance duty as reported in CAG SFAR 2023-24 (money collected but not remitted to Government)",
+      "epistemicLabel": "rule_not_kept_as_read",
+      "responsibleUnit": "TANGEDCO (Tamil Nadu Generation and Distribution Corporation Limited), under the Energy Department, Government of Tamil Nadu",
+      "amountAtRiskCr": 507.43,
+      "amountNote": "As reported by CAG: TANGEDCO collected ₹1,985.03 crore of electricity tax, remitted ₹1,457.75 crore, and ₹507.43 crore remained retained at March 2024. We could not make these three figures add up: collected less remitted is ₹527.28 crore. There is a gap of ₹19.85 crore. There may be a reason we have not seen.",
+      "period": "2023-24 (position at March 2024)",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read one year only (2023-24).",
+      "series": [
+        {"period": "2023-24", "value": 507.43, "unit": "₹ crore", "note": "Retained at March 2024; collected ₹1,985.03 crore, remitted ₹1,457.75 crore (all as reported by CAG)"}
+      ],
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — TANGEDCO electricity tax: collected ₹1,985.03 crore, remitted ₹1,457.75 crore, ₹507.43 crore retained at March 2024"}
+      ]
+    },
+    {
+      "id": "reconciliation-gaps",
+      "title": "Receipts and expenditure not reconciled with the Accountant General's books",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "Departmental figures must be reconciled with the Accountant General's books; unreconciled shares of receipts and expenditure, and Controlling Officers in default, mean the two public records do not agree.",
+      "thresholdSource": "CAG SFAR 2023-24 reconciliation reporting (quality of accounts)",
+      "epistemicLabel": "inconsistency",
+      "responsibleUnit": "Chief Controlling Officers — about 41% were in default in 2023-24; individual officers are not named in the executive summary — see gap",
+      "amountAtRiskCr": null,
+      "amountNote": "In 2023-24, 2.89% of revenue expenditure and 6.14% of revenue receipts remained unreconciled, and about 41% of Chief Controlling Officers were in default on reconciliation.",
+      "period": "2023-24",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read one year only (2023-24); monthly reconciliation status by Controlling Officer is not public.",
+      "series": [
+        {"period": "2023-24", "value": 2.89, "unit": "% of revenue expenditure", "note": "Unreconciled"},
+        {"period": "2023-24", "value": 6.14, "unit": "% of revenue receipts", "note": "Unreconciled"}
+      ],
+      "gap": "Controlling-Officer-level detail is not published in the executive summary; the full SFAR quality-of-accounts chapter is the named next step.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — 2.89% of revenue expenditure and 6.14% of revenue receipts unreconciled; about 41% of Chief Controlling Officers in default, 2023-24"}
+      ]
+    },
+    {
+      "id": "grant-level-budget-credibility",
+      "title": "Aggregate budget looks credible; grant-level deviations exceed 25%",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "An aggregate outturn within the PEFA PI-1 band (±5% of budget estimates) can still conceal large grant-level deviations; budget credibility is assessed at both levels, and a wide gap between them is an inconsistency in the budget as executed.",
+      "thresholdSource": "PEFA PI-1 aggregate outturn band (±5%); CAG SFAR 2023-24 grant-level deviation reporting",
+      "epistemicLabel": "risk_signal",
+      "responsibleUnit": "Individual grants with deviations above 25%; the executive summary reports dozens of such grants without naming them — see gap",
+      "amountAtRiskCr": null,
+      "amountNote": "The 2023-24 aggregate outturn looked credible (revenue +1.96% vs budget estimates; capital −4.21% vs budget estimates), but grant-level deviations exceeded 25% in dozens of grants.",
+      "period": "2023-24",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read one year only (2023-24).",
+      "series": [
+        {"period": "2023-24", "value": 1.96, "unit": "% vs budget estimates", "note": "Revenue outturn deviation"},
+        {"period": "2023-24", "value": -4.21, "unit": "% vs budget estimates", "note": "Capital outturn deviation"}
+      ],
+      "gap": "Grant-by-grant budget-estimate / revised-estimate / actual figures are not yet extracted; Appropriation Accounts and Demands for Grants are the named next step.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — revenue outturn +1.96% and capital outturn −4.21% vs budget estimates, with grant-level deviations above 25% in dozens of grants, 2023-24"}
+      ]
+    },
+    {
+      "id": "audit-report-timeliness",
+      "title": "Audit report for 2023-24 tabled about 18 months after year-end",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "An outside survey (IBP) uses 18 months as its outer limit for audit reports. We compared the date with that. It is not a Tamil Nadu law.",
+      "thresholdSource": "International Budget Partnership Open Budget Survey — audit report timeliness outer limit of 18 months",
+      "epistemicLabel": "missing_evidence",
+      "responsibleUnit": "Comptroller and Auditor General of India (report production) and the Governor / Government of Tamil Nadu (causing the report to be laid before the State Legislature) — SFAR 2023-24",
+      "amountAtRiskCr": null,
+      "amountNote": "The SFAR for 2023-24 was tabled on 17 October 2025, ≈18.5 months after the year ended on 31 March 2024 — just beyond the IBP 18-month outer limit (17 days past the 30 September 2025 date). Every other flag in this dataset inherits that detection lag.",
+      "period": "2023-24 report, tabled 17 October 2025",
+      "firstFlagged": "Tabling of SFAR 2023-24 on 17 October 2025",
+      "persistence": "Structural to the annual SFAR cycle; each year's report is tracked as it is tabled.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Report No. 2 of 2025 for the year 2023-24, tabled 17 October 2025 (about 18 months after year-end)"}
+      ]
+    },
+    {
+      "id": "sna-unspent-balances",
+      "title": "₹10,083.87 crore unspent in Single Nodal Agency accounts",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "A large balance means the money was still in the account at year end. It does not show whether services were delayed.",
+      "thresholdSource": "SNA model rules of the Department of Expenditure (including the 75% utilisation condition for the next instalment), with the balance as disclosed in CAG SFAR 2023-24",
+      "epistemicLabel": "risk_signal",
+      "responsibleUnit": "Single Nodal Agencies for Centrally Sponsored Schemes in Tamil Nadu (all schemes combined); scheme-wise balances are not published in the executive summary — see gap",
+      "amountAtRiskCr": 10083.87,
+      "amountNote": "₹10,083.87 crore lay unspent in SNA bank accounts at 31 March 2024 (all Centrally Sponsored Schemes combined). This flag is also the state anchor for the money-chain view in this dataset.",
+      "period": "At 31 March 2024",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read one year only; no public monthly SNA balance series exists for Tamil Nadu.",
+      "series": [
+        {"period": "2023-24", "value": 10083.87, "unit": "₹ crore", "note": "Unspent in SNA bank accounts at 31 March 2024, all schemes combined"}
+      ],
+      "gap": "Scheme-wise SNA balances for Tamil Nadu are not published as a series; the chain view in this dataset shows dated evidence points only.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — unspent balances of ₹10,083.87 crore in SNA accounts at 31 March 2024"}
+      ]
+    },
+    {
+      "id": "sna-transfer-delays",
+      "title": "Delays in transferring funds from the treasury to SNA accounts",
+      "kind": "exception",
+      "surfaces": ["exceptions"],
+      "rule": "Under the SNA rules — Centre's share: State treasury → SNA within 21 days of its receipt in the treasury; State share within 40 days of release of the Centre's share; further instalment only after ≥75% utilisation of earlier funds. The audit report lists transfers made after those limits.",
+      "thresholdSource": "Department of Expenditure SNA rules: Centre share to SNA within 21 days of its receipt in the State treasury; State share within 40 days of release of the Centre's share; further instalment only after 75% utilisation of earlier funds",
+      "epistemicLabel": "rule_not_kept_as_read",
+      "responsibleUnit": "State treasury / Finance Department transfers to SNAs for the schemes CAG sampled; scheme names are in the SFAR appendix, not the executive summary — see gap",
+      "amountAtRiskCr": null,
+      "amountNote": "CAG found transfer delays — days beyond the due dates — of 1–106 days in 7 centrally shared schemes in 2023-24. Separately, delays of 1–24 days beyond the due dates were found in 3 central-sector schemes; those schemes are 100% centrally funded, so the State-share / 40-day leg does not apply to them. These are the sampled schemes CAG reported, not the full population of schemes.",
+      "period": "2023-24 (sampled schemes)",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read one year only (2023-24), sampled schemes only.",
+      "gap": "Per-scheme delay days are in SFAR Appendix 2.2 (Delay in release of funds to Single Nodal Agency), not the executive summary; no recurring public source publishes transfer dates.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — delays of 1–106 days in 7 shared schemes and 1–24 days in 3 central-sector schemes, 2023-24; detail in Appendix 2.2"}
+      ]
+    },
+    {
+      "id": "pending-utilisation-certificates",
+      "title": "Certificates for how grants were used: not received by March 2024",
+      "kind": "obligation",
+      "surfaces": ["obligations"],
+      "rule": "A utilisation certificate (UC) is the paper that says a grant-in-aid was spent for its sanctioned purpose; UCs are due from grantee institutions and departments to the Accountant General for grants-in-aid paid; 111 UCs / ₹2,805.94 crore were outstanding to the AG at March 2024. A late certificate does not mean the money was misused.",
+      "thresholdSource": "CAG SFAR quality-of-accounts reporting on utilisation-certificate pendency for grants-in-aid",
+      "epistemicLabel": "missing_evidence",
+      "responsibleUnit": "Departments and grantee institutions owing UCs to the Accountant General; the full report names the largest holders",
+      "amountAtRiskCr": 2805.94,
+      "amountNote": "111 certificates worth ₹2,805.94 crore had not come by March 2024. The way of counting changed that year, so we do not compare it with the year before.",
+      "period": "At 31 March 2024",
+      "firstFlagged": "SFAR position at March 2023 (48 UCs, ₹1,435.43 crore)",
+      "persistence": "No trend shown: the way of counting changed.",
+      "series": [
+        {"period": "2022-23", "value": 1435.43, "unit": "₹ crore", "note": "48 UCs outstanding at March 2023"},
+        {"period": "2023-24", "value": 2805.94, "unit": "₹ crore", "note": "111 UCs outstanding at March 2024"}
+      ],
+      "gap": "A live UC register by department and year of grant is not public; the executive summary gives the state aggregate only.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — 111 UCs / ₹2,805.94 crore pending at March 2024; 48 UCs / ₹1,435.43 crore at March 2023"}
+      ]
+    },
+    {
+      "id": "unadjusted-temporary-advances",
+      "title": "Temporary advances not adjusted by March 2024",
+      "kind": "obligation",
+      "surfaces": ["obligations"],
+      "rule": "Temporary advances drawn from the Consolidated Fund must be adjusted with accounts and vouchers; advances left unadjusted are money drawn whose final accounts had not come by the count date.",
+      "thresholdSource": "CAG SFAR 2023-24 reporting on unadjusted temporary advances (quality of accounts)",
+      "epistemicLabel": "missing_evidence",
+      "responsibleUnit": "Drawing officers and departments holding unadjusted advances; they are not named in the executive summary — see gap",
+      "amountAtRiskCr": 216.46,
+      "amountNote": "383 temporary advances worth ₹216.46 crore were unadjusted at March 2024; ₹181.58 crore of that total predates 2023-24, so most of the stock is aged rather than current-year.",
+      "period": "At 31 March 2024",
+      "firstFlagged": "SFAR 2023-24 (Report No. 2 of 2025), tabled 17 October 2025",
+      "persistence": "We read the age at one date: ₹181.58 crore of ₹216.46 crore (about 84%) predates 2023-24.",
+      "series": [
+        {"period": "2023-24", "value": 216.46, "unit": "₹ crore", "note": "383 advances unadjusted at March 2024, of which ₹181.58 crore predates 2023-24"}
+      ],
+      "gap": "Advance-level detail by officer, department and year of drawal is not published in the executive summary.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — 383 temporary advances / ₹216.46 crore unadjusted at March 2024, of which ₹181.58 crore predates 2023-24"}
+      ]
+    },
+    {
+      "id": "pac-follow-through",
+      "title": "Audit paragraphs awaiting Public Accounts Committee discussion",
+      "kind": "obligation",
+      "surfaces": ["obligations"],
+      "rule": "Audit paragraphs selected for Public Accounts Committee (PAC) discussion should be discussed and acted on; the auditor listed these as not yet discussed. We found no public paper that says what was done.",
+      "thresholdSource": "CAG SFAR follow-up reporting on PAC discussion of selected audit paragraphs",
+      "epistemicLabel": "missing_evidence",
+      "responsibleUnit": "Public Accounts Committee, Tamil Nadu Legislative Assembly, and the departments owning the selected paragraphs",
+      "amountAtRiskCr": null,
+      "amountNote": "Of 207 SFAR paragraphs selected from 2008-22, only 22 had been discussed by the PAC by September 2023; 185 remained pending.",
+      "period": "Paragraphs selected 2008-22; position at September 2023",
+      "firstFlagged": "SFAR follow-up reporting (position at September 2023)",
+      "persistence": "185 of 207 selected paragraphs pending at September 2023; we have not read a later count.",
+      "series": [
+        {"period": "2008-22", "value": 22, "unit": "paragraphs discussed", "note": "Of 207 paragraphs selected, discussed by September 2023; 185 pending"}
+      ],
+      "gap": "Paragraph-level discussion and action-taken status is not published as a series; legislature/PAC records are the named next step.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Follow-up of audit findings — 207 SFAR paragraphs selected (2008-22), 22 discussed by September 2023, 185 pending"}
+      ]
+    }
+  ],
+  "grantHealth": [
+    {
+      "id": "grant-health-unnecessary-supplementaries",
+      "title": "Grant health — supplementary provisions that proved unnecessary (persistence)",
+      "rule": "A supplementary provision is unnecessary where expenditure under the grant fell below the original provision even though a supplementary provision of ₹50 lakh or more was obtained (CAG test), tracked across years per the grant-health view.",
+      "thresholdSource": "CAG test in the SFARs: supplementary provision of ₹50 lakh or more obtained where expenditure fell below the original provision",
+      "status": "flagged",
+      "series": [
+        {"period": "2022-23", "value": 441, "unit": "₹ crore", "note": "59 cases"},
+        {"period": "2023-24", "value": 1078, "unit": "₹ crore", "note": "81 cases across 26 grants"}
+      ],
+      "summary": "The count and the amount were higher in the second year. Two years are too few to show a pattern. This is the grant-health persistence view of the exception flag 'unnecessary-supplementary-grants'.",
+      "gap": "Grant names are not published in the executive summary, so per-grant cards cannot yet be issued. Full Appropriation Accounts extraction, grant by grant, is the named next step.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — unnecessary supplementary grants ₹1,078 crore, 81 cases, 26 grants, 2023-24"},
+        {"title": "State Finances Audit Report 2022-23, Executive Summary (Overview)", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/uploads/download_audit_report/2023/5-OVERVIEW-0675955f2375e92.75193755.pdf", "locator": "Executive summary — unnecessary supplementary grants ₹441 crore, 59 cases, 2022-23"}
+      ]
+    },
+    {
+      "id": "grant-health-persistent-savings",
+      "title": "Grant health — persistent savings above the CAG 5% test (evidence gap)",
+      "rule": "Savings above 5% of provision in the same grant for three or more consecutive years indicate chronic over-estimation (CAG persistent-savings test).",
+      "thresholdSource": "CAG test: savings above 5% of provision persisting over 3+ years in the same grant",
+      "status": "gap",
+      "series": [
+        {"period": "2013-18", "value": null, "unit": "grants and appropriations", "note": "Historical benchmark only: persistent savings above 5% in 26 grants and 4 appropriations over 2013-18 (SFAR 2017-18). Verification: index-only, historical benchmark — the figure comes from search-index text of the SFAR 2017-18 executive summary, not a page opened and read for this dataset.", "verification": "index-only, historical benchmark"}
+      ],
+      "summary": "No current per-grant persistent-savings result can be stated: grant-by-grant Appropriation Accounts have not yet been extracted into this dataset, so the card is published as an evidence gap rather than a finding. The only published benchmark is historical (2013-18, SFAR 2017-18) and is labelled index-only.",
+      "gap": "Grant-by-grant Appropriation Accounts (provision vs actual, by year) are not yet extracted; until they are, persistent savings cannot be computed for any current grant and no grant is named on this card.",
+      "evidence": [
+        {"title": "State Finance Report 2017-18, Executive Summary (Report No. 1 of 2019)", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2019/Executive_Summary_of_Report_No_1_of_2019_State_Finance_Government_of_Tamil_Nadu.pdf", "locator": "Executive summary — persistent savings above 5% in 26 grants and 4 appropriations over 2013-18. Verification status: index-only, historical benchmark (not re-opened for this dataset)"}
+      ]
+    },
+    {
+      "id": "grant-health-excess-expenditure",
+      "title": "Grant health — excess expenditure awaiting regularisation (persistence)",
+      "rule": "Expenditure in excess of a voted grant must be regularised by the Legislature — excess grant under Article 205, on Public Accounts Committee examination/recommendation, and covered by an Appropriation Act under Article 204; the outstanding stock and its age are tracked across SFAR years.",
+      "thresholdSource": "Article 205 regularisation requirement, as tracked in CAG SFAR 2023-24",
+      "status": "flagged",
+      "series": [
+        {"period": "2014-22", "value": 2854.07, "unit": "₹ crore", "note": "Earlier stock of unregularised excess expenditure"},
+        {"period": "2019-23", "value": 968.12, "unit": "₹ crore", "note": "Outstanding at August 2024"}
+      ],
+      "summary": "The auditor listed amounts waiting for approval in two periods that overlap (2014-22 and 2019-23). We have not checked what has been approved since. This is the grant-health persistence view of the flag 'unregularised-excess-expenditure'.",
+      "gap": "Grant names are not published in the executive summary; Appropriation Accounts extraction is the named next step before per-grant cards can be issued.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — unregularised excess ₹968.12 crore (2019-23) at August 2024; earlier stock ₹2,854.07 crore (2014-22)"}
+      ]
+    },
+    {
+      "id": "grant-health-expenditure-without-provision",
+      "title": "Grant health — expenditure without any provision",
+      "rule": "No expenditure may be incurred under a head with neither an original nor a supplementary provision.",
+      "thresholdSource": "Budgetary-control requirement as reported in CAG SFAR 2023-24 (expenditure without provision)",
+      "status": "flagged",
+      "series": [
+        {"period": "2023-24", "value": 42.42, "unit": "₹ crore", "note": "Spent under 9 heads with no provision"}
+      ],
+      "summary": "₹42.42 crore was spent in 2023-24 under 9 heads that had no budget provision. This is the grant-health view of the exception flag 'expenditure-without-provision'.",
+      "gap": "Head names are not published in the executive summary; Appropriation Accounts extraction is the named next step before per-head cards can be issued.",
+      "evidence": [
+        {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — expenditure without provision ₹42.42 crore in 9 heads, 2023-24"}
+      ]
+    }
+  ],
+  "chain": {
+    "title": "Where did the money stop? — Centrally Sponsored Schemes, Tamil Nadu",
+    "scope": "An evidence-point chain, not a live feed. Each hop carries a dated, sourced point or an explicit not_published marker. The two middle hops (received by the State; transferred to the SNA) are where public visibility stops: the PFMS SNA Dashboard holds them for stakeholders, but we could not confirm public access (PFMS inventory, 2026-11-20). We found no public, no-login PFMS report at scheme × state × year level; PFMS scheme reporting is a registered-user system.",
+    "caution": "Union Budget Expenditure Profile Statement 4AA publishes SNA balances scheme-wise for all-India only (as on 31-12-2024). Those all-India figures must never be shown as Tamil Nadu data, and they are not used as Tamil Nadu values anywhere in this chain.",
+    "stateAnchors": {
+      "snaUnspent": {
+        "valueCr": 10083.87,
+        "asOn": "2024-03-31",
+        "note": "Unspent balances lying in SNA bank accounts, all Centrally Sponsored Schemes combined, Tamil Nadu (CAG SFAR 2023-24).",
+        "evidence": [
+          {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — unspent balances of ₹10,083.87 crore in SNA accounts at 31 March 2024"}
+        ]
+      },
+      "transferDelays": {
+        "period": "2023-24",
+        "sharedSchemes": "Delays of 1–106 days in 7 centrally shared schemes",
+        "centralSectorSchemes": "Delays of 1–24 days in 3 central-sector schemes",
+        "note": "Sampled schemes reported by CAG (SFAR Appendix 2.2). Limits in the rules: Centre share to SNA within 21 days; State share within 40 days (Department of Expenditure SNA rules).",
+        "evidence": [
+          {"title": "State Finances Audit Report 2023-24 (Report No. 2 of 2025), Executive Summary", "publisher": "Comptroller and Auditor General of India", "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/5_Executive-Summary-068f705993d63b5.26103778.pdf", "locator": "Executive summary — SNA transfer delays, 2023-24; detail in Appendix 2.2"}
+        ]
+      },
+      "cssReleasesToState": {
+        "note": "Total releases by the Government of India to Tamil Nadu under all Centrally Sponsored Schemes combined (state × year aggregate, not scheme-wise), as answered in Parliament with PFMS stated as the source. Seen only in search results. We have not opened the paper.",
+        "series": [
+          {"period": "2023-24", "valueCr": 28018.59},
+          {"period": "2024-25", "valueCr": 17674.73}
+        ],
+        "evidence": [
+          {"title": "Lok Sabha Unstarred Question 142 — state-wise releases under Centrally Sponsored Schemes", "publisher": "Parliament of India (Lok Sabha)", "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU142_6FgksB.pdf?source=pqals", "locator": "Annexure-I, Tamil Nadu row: ₹28,018.59 crore (2023-24) and ₹17,674.73 crore (2024-25); footnote: Source: Public Financial Management System (PFMS). Answered 01-12-2025; seen in search-result text in the PFMS inventory of 2026-11-20, not opened as a PFMS report."}
+        ]
+      },
+      "transferredToSna": {
+        "status": "point_evidence_gap",
+        "valueCr": null,
+        "note": "We show no total for transfers to SNAs. Figures of ₹13,487.29 crore (Centre share) and ₹12,198.81 crore (State share) transferred to SNAs to 31 March 2024 were seen only in search results, in a World Bank-hosted copy of the Finance Accounts (20 November 2026). We have not opened the paper, so the transfer hop is recorded as a point-evidence gap rather than a value.",
+        "evidence": []
+      }
+    },
+    "schemes": [
+      {
+        "id": "jal-jeevan-mission",
+        "name": "Jal Jeevan Mission (JJM)",
+        "basis": "JJM-IMIS public reporting (Format C16) opened and read, plus PIB / Rajya Sabha answers sourced to JJM-IMIS — not PFMS. JJM is the only scheme with a public allocated → released → spent table for Tamil Nadu. JJM is a Centrally Sponsored Scheme shared 50:50 between the Centre and Tamil Nadu; allocated/released hops in this chain are the Centre's share only.",
+        "yearLabellingCaution": "These JJM figures are for 2023-24, the latest year published in this form.",
+        "hops": [
+          {
+            "hop": "allocated",
+            "status": "evidenced",
+            "valueCr": 3615.56,
+            "period": "2023-24",
+            "note": "Central-share allocation for Tamil Nadu (JJM-IMIS Format C16; matches the PIB 2023-24 table). PIB series: 2022-23 allocation ₹4,015.00 crore; 2024-25 allocation ₹2,438.89 crore.",
+            "evidence": [
+              {"title": "JJM Reports — Format C16, State Progress Review (Physical and Financial)", "publisher": "Jal Jeevan Mission / JJM-IMIS, ejalshakti.gov.in", "url": "https://ejalshakti.gov.in/JJM/JJMReports/Physical/JJMRep_StateProgressReview_PhyFin.aspx", "locator": "Tamil Nadu row: central-share allocation ₹3,615.56 crore. Opened and read for the PFMS inventory of 2026-11-20; year-labelling caution applies."},
+              {"title": "PIB release sourced to JJM-IMIS (PRID 2196971)", "publisher": "Press Information Bureau", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2196971&reg=3&lang=1", "locator": "Tamil Nadu JJM series by year: allocation, funds drawn, utilisation · Seen only in search results. We have not opened the paper."}
+            ]
+          },
+          {
+            "hop": "released_centre",
+            "status": "evidenced",
+            "valueCr": 2617.1,
+            "period": "2023-24",
+            "note": "Central release / funds drawn for Tamil Nadu. PIB series: 2022-23 drawn ₹872.96 crore; 2024-25 drawn ₹731.67 crore.",
+            "evidence": [
+              {"title": "JJM Reports — Format C16, State Progress Review (Physical and Financial)", "publisher": "Jal Jeevan Mission / JJM-IMIS, ejalshakti.gov.in", "url": "https://ejalshakti.gov.in/JJM/JJMReports/Physical/JJMRep_StateProgressReview_PhyFin.aspx", "locator": "Tamil Nadu row: central release ₹2,617.10 crore; opening balance ₹813.55 crore; total availability ₹3,430.65 crore. Year-labelling caution applies."},
+              {"title": "PIB release sourced to JJM-IMIS (PRID 2196971)", "publisher": "Press Information Bureau", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2196971&reg=3&lang=1", "locator": "Tamil Nadu JJM series by year: allocation, funds drawn, utilisation · Seen only in search results. We have not opened the paper."}
+            ]
+          },
+          {
+            "hop": "received_state",
+            "status": "not_published",
+            "valueCr": null,
+            "period": "2023-24",
+            "note": "No routine public series records treasury receipt by the State for Tamil Nadu × JJM. The PFMS SNA Dashboard holds this hop for stakeholders, but we could not confirm public access. We found no public figure for this step (looked on 20 November 2026).",
+            "evidence": []
+          },
+          {
+            "hop": "transferred_sna",
+            "status": "not_published",
+            "valueCr": null,
+            "period": "2023-24",
+            "note": "No public Tamil Nadu × JJM series exists for the treasury-to-SNA transfer amount or date. CAG reports delay ranges for sampled schemes generally (see state anchors), not a JJM transfer series. We found no public figure for this step (looked on 20 November 2026).",
+            "evidence": []
+          },
+          {
+            "hop": "spent",
+            "status": "evidenced",
+            "valueCr": 2617.49,
+            "period": "2023-24",
+            "note": "Central-share expenditure ₹2,617.49 crore — expenditure is drawn from total availability including the opening balance, not from the current-year release alone (76.30% of total availability of ₹3,430.65 crore, which includes the opening balance of ₹813.55 crore); State-share expenditure reported ₹2,612.30 crore (99.82%). PIB series: 2022-23 central utilisation ₹593.71 crore and State expenditure ₹664.36 crore; 2024-25 central utilisation ₹1,333.23 crore and State expenditure ₹3,343.47 crore.",
+            "evidence": [
+              {"title": "JJM Reports — Format C16, State Progress Review (Physical and Financial)", "publisher": "Jal Jeevan Mission / JJM-IMIS, ejalshakti.gov.in", "url": "https://ejalshakti.gov.in/JJM/JJMReports/Physical/JJMRep_StateProgressReview_PhyFin.aspx", "locator": "Tamil Nadu row: central expenditure ₹2,617.49 crore (76.30%); State-share expenditure reported ₹2,612.30 crore (99.82%). Year-labelling caution applies."},
+              {"title": "PIB release sourced to JJM-IMIS (PRID 2111864)", "publisher": "Press Information Bureau", "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2111864&reg=3&lang=2", "locator": "Tamil Nadu JJM series by year: allocation, funds drawn, utilisation · Seen only in search results. We have not opened the paper."}
+            ]
+          }
+        ]
+      }
+    ],
+    "notCovered": "Samagra Shiksha Abhiyan, the National Health Mission and Pradhan Mantri Awaas Yojana-Gramin (PMAY-Gramin) have Parliament/OGD evidence points only and are not yet chained. OGD SNA-balance datasets are February 2026 single-date snapshots for MGNREGS, PMGSY, NSAP, NRLM, DDU-GKY, RSETI, WDC-PMKSY and DILRMP; only their titles were read in the inventory check and no Tamil Nadu row was opened, so no Tamil Nadu value is taken from them."
+  }
+}

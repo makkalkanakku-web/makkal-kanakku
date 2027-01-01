@@ -1,0 +1,140 @@
+{
+ "id": "public",
+ "nodes": [
+  {
+   "id": "public",
+   "name": "Public Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-38",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    38
+   ]
+  },
+  {
+   "id": "public-038-01",
+   "name": "Public Department - Secretariat",
+   "kind": "office",
+   "parent": "public",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-38",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    38
+   ],
+   "hodCode": "038-01"
+  },
+  {
+   "id": "public-038-02",
+   "name": "Chief Electoral Officer & Secretary to Government",
+   "kind": "hod",
+   "parent": "public",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-38"
+   ],
+   "demand": [
+    38
+   ],
+   "hodCode": "038-02"
+  },
+  {
+   "id": "public-038-03",
+   "name": "Directorate of Ex-Servicemen",
+   "kind": "hod",
+   "parent": "public",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-38",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    38
+   ],
+   "hodCode": "038-03"
+  },
+  {
+   "id": "public-038-04",
+   "name": "Commissionerate of Rehabilitation and Welfare of Non-Resident Tamils",
+   "kind": "hod",
+   "parent": "public",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-38",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    38
+   ],
+   "hodCode": "038-04"
+  },
+  {
+   "id": "public-038-05",
+   "name": "Tamilnadu House at New Delhi",
+   "kind": "hod",
+   "parent": "public",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-38",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    38
+   ],
+   "hodCode": "038-05"
+  },
+  {
+   "id": "public-038-06",
+   "name": "State Human Rights Commission",
+   "kind": "hod",
+   "parent": "public",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-38",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    38
+   ],
+   "hodCode": "038-06"
+  },
+  {
+   "id": "public-district-election-officer-chennai",
+   "name": "District Election Officer, Corporation of Chennai",
+   "kind": "office",
+   "parent": "public",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): District Election Officer, Corporation of Chennai: electoral machinery sits under Public (CEO is 038-02 in Demand 38, R1 §2); not State Election Commission; distinct office from CEO"
+  },
+  {
+   "id": "public-state-guest-houses",
+   "name": "State Guest Houses, Chennai & Udagamandalam",
+   "kind": "office",
+   "parent": "public",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Name only: State Guest Houses (Chennai, Udhagamandalam), protocol function of Public Dept"
+  },
+  {
+   "id": "public-texco",
+   "name": "Tamil Nadu Ex-Servicemen's Corporation",
+   "kind": "psu",
+   "parent": "public",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TEXCO under Public (R2 §1.2a pointer (unverified)); Ex-Servicemen directorate also under Public"
+  }
+ ]
+}

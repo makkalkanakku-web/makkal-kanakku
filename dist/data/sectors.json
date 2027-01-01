@@ -1,0 +1,584 @@
+[
+  {
+    "id": "jobs",
+    "name": "Jobs and labour",
+    "agency": "National Statistical Office",
+    "metric": "Unemployment rate, age 15+",
+    "value": "5.0%",
+    "period": "Jul–Sep 2026",
+    "interpretation": "Survey estimate for rural and urban residents combined. Current Weekly Status uses a seven-day reference period.",
+    "target": null,
+    "next": "Check the next quarterly bulletin and relative standard errors.",
+    "frequency": "Quarterly",
+    "sources": [
+      {
+        "title": "PLFS quarterly bulletin",
+        "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1794297172776_05eae330-7f2d-45ec-84c5-07031201ecf1_PLFS_QB_July-Sept_2026_m.pdf",
+        "locator": "Table 5, p. A-20, Tamil Nadu, age 15+, rural + urban persons"
+      }
+    ]
+  },
+  {
+    "id": "education",
+    "name": "School education",
+    "agency": "Ministry of Education",
+    "metric": "Secondary school dropout rate",
+    "value": "8.5%",
+    "period": "2024–25 school year",
+    "interpretation": "UDISE+ administrative series reports 7.7% for Tamil Nadu in 2023–24 and 11.5% for India in 2024–25.",
+    "target": null,
+    "next": "Check the next comparable UDISE+ school-year table.",
+    "frequency": "Annual",
+    "sources": [
+      {
+        "title": "Rajya Sabha Q2133 and UDISE+ tables",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/RSUQ_2133_en.pdf",
+        "locator": "State/UT and level-wise dropout rates, 2024–25 Secondary column"
+      }
+    ]
+  },
+  {
+    "id": "energy",
+    "name": "Electricity and renewables",
+    "agency": "Ministry of New and Renewable Energy",
+    "metric": "Installed renewable power capacity",
+    "value": "30,401.01 MW",
+    "period": "31 Oct 2026",
+    "interpretation": "Location-based nameplate capacity includes large hydro. Solar accounts for 14,680.62 MW and wind for 12,339.02 MW.",
+    "target": null,
+    "next": "Check next month’s capacity statement and compare with generation separately.",
+    "frequency": "Monthly",
+    "sources": [
+      {
+        "title": "State-wise renewable power capacity",
+        "url": "https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf",
+        "locator": "Tamil Nadu row, Total RE Capacity"
+      }
+    ]
+  },
+  {
+    "id": "water",
+    "name": "Rural drinking water",
+    "agency": "Ministry of Jal Shakti",
+    "metric": "Rural households reported with tap water",
+    "value": "89.93%",
+    "period": "18 Jul 2026",
+    "interpretation": "112.64 lakh of 125.26 lakh households were reported with tap water. Connection coverage alone does not establish water quality or continuity.",
+    "target": "Universal rural household coverage under JJM",
+    "next": "Refresh from JJM-IMIS, with functionality where available.",
+    "frequency": "Live portal and dated releases",
+    "sources": [
+      {
+        "title": "Jal Jeevan Mission parliamentary reply",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290048",
+        "locator": "Annex, Tamil Nadu row"
+      }
+    ]
+  },
+  {
+    "id": "housing",
+    "name": "Rural housing",
+    "agency": "Ministry of Rural Development",
+    "metric": "PMAY-G houses completed",
+    "value": "6,71,783",
+    "period": "16 Jul 2026",
+    "interpretation": "Cumulative scheme progress. The same table records 7,34,049 sanctioned homes and a shortfall of 2,86,042 against the ministry allocation. District figures on this card cover the PM-JANMAN subset of PMAY-G.",
+    "target": "9,57,825 allocated houses",
+    "next": "Check the next dated PMAY-G physical progress table.",
+    "frequency": "Live portal and dated releases",
+    "sources": [
+      {
+        "title": "Achievement of target under PMAY-G",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287309",
+        "locator": "Annexure II, Tamil Nadu"
+      }
+    ],
+    "districtRows": [
+      {
+        "district": "Dharmapuri",
+        "metric": "PM-JANMAN rural houses completed / sanctioned",
+        "value": "730 of 786",
+        "period": "30 Jun 2026",
+        "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298814",
+        "locator": "District-wise PM-JANMAN progress annex, row 161, MoRD (PMAY-G) columns"
+      },
+      {
+        "district": "Krishnagiri",
+        "metric": "PM-JANMAN rural houses completed / sanctioned",
+        "value": "459 of 586",
+        "period": "30 Jun 2026",
+        "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298814",
+        "locator": "District-wise PM-JANMAN progress annex, row 164, MoRD (PMAY-G) columns"
+      },
+      {
+        "district": "The Nilgiris",
+        "metric": "PM-JANMAN rural houses completed / sanctioned",
+        "value": "713 of 1,857",
+        "period": "30 Jun 2026",
+        "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298814",
+        "locator": "District-wise PM-JANMAN progress annex, row 169, MoRD (PMAY-G) columns"
+      }
+    ]
+  },
+  {
+    "id": "justice",
+    "name": "Justice",
+    "agency": "Department of Justice and Ministry of Women & Child Development",
+    "metric": "Cases pending in scheme-supported exclusive POCSO courts",
+    "value": "9,065 cases",
+    "period": "Reported 29 Jul 2026",
+    "interpretation": "The parliamentary reply covers 20 functional exclusive POCSO courts under the centrally supported scheme. It does not cover all courts.",
+    "target": null,
+    "next": "Check updated court-level pending, disposal and case-age data.",
+    "frequency": "Irregular dated releases",
+    "sources": [
+      {
+        "title": "Rajya Sabha reply on safety of children",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291036",
+        "locator": "Fast Track Special Courts paragraph, Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "id": "livestock",
+    "name": "Livestock and dairy",
+    "agency": "Department of Animal Husbandry and Dairying",
+    "metric": "Tamil Nadu share of India’s estimated egg production",
+    "value": "15.63%",
+    "period": "FY 2024–25",
+    "interpretation": "Based on the Integrated Sample Survey and expressed as a share of national production.",
+    "target": null,
+    "next": "Check the next Basic Animal Husbandry Statistics release for volumes and shares.",
+    "frequency": "Annual",
+    "sources": [
+      {
+        "title": "Basic Animal Husbandry Statistics 2025 release",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2195049",
+        "locator": "Egg production subsection"
+      }
+    ]
+  },
+  {
+    "id": "agriculture",
+    "name": "Agriculture and irrigation",
+    "agency": "Ministry of Agriculture and Farmers Welfare",
+    "metric": "Rice production",
+    "value": "7.09 million tonnes",
+    "period": "2024–25 crop year",
+    "interpretation": "The same statistical table reports 6.80 million tonnes in 2023–24 and 3,288 kg per hectare in 2024–25.",
+    "target": null,
+    "next": "Check state and union crop tables for the next comparable crop-year estimate.",
+    "frequency": "Annual",
+    "sources": [
+      {
+        "title": "Agricultural Statistics at a Glance 2024–25",
+        "url": "https://desagri.gov.in/wp-content/uploads/2024/11/Agricultural-Statisitcs-at-a-Glance-2024-25_%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF-%E0%A4%B8%E0%A4%BE%E0%A4%82%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BF%E0%A4%95%E0%A5%80-%E0%A4%8F%E0%A4%95-%E0%A4%9D%E0%A4%B2%E0%A4%95-2024%E2%80%9325-1.pdf",
+        "locator": "Table 2.4(b), p. 50, Tamil Nadu, production"
+      }
+    ]
+  },
+  {
+    "id": "health",
+    "name": "Health",
+    "agency": "Registrar General of India",
+    "metric": "Maternal mortality ratio",
+    "value": "35 per lakh live births",
+    "period": "2021–23",
+    "interpretation": "Three-year SRS sample estimate. A 2022–24 bulletin is available, and its Tamil Nadu figure has not been verified for this dashboard.",
+    "target": null,
+    "next": "Extract the 2022–24 Tamil Nadu estimate and confidence interval.",
+    "frequency": "Annual rolling estimates",
+    "sources": [
+      {
+        "title": "Lok Sabha Q3474 reply using SRS data",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239637",
+        "locator": "Annexure I, Tamil Nadu row, 2021–23 column"
+      },
+      {
+        "title": "SRS maternal mortality 2022–24",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/47151/study-description",
+        "locator": "Newer bulletin for follow-up"
+      }
+    ]
+  },
+  {
+    "id": "urban",
+    "name": "Urban development",
+    "agency": "Ministry of Housing and Urban Affairs",
+    "metric": "PMAY-U homes completed or delivered",
+    "value": "6.32 lakh",
+    "period": "Reported Jul 2026",
+    "interpretation": "The ministry includes PMAY-U and PMAY-U 2.0 in its stated combined sanctions of 6.86 lakh. Completion is rounded.",
+    "target": null,
+    "next": "Refresh with scheme-specific totals and matching reporting dates.",
+    "frequency": "Live portal and dated releases",
+    "sources": [
+      {
+        "title": "PMAY-U parliamentary reply for Tamil Nadu",
+        "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2286773&lang=2&reg=48",
+        "locator": "Tamil Nadu cumulative progress paragraph"
+      }
+    ]
+  },
+  {
+    "id": "industry",
+    "name": "Industry and manufacturing",
+    "agency": "National Statistical Office",
+    "metric": "Registered factory employment",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Confirm the state’s annual persons-engaged count and factory coverage.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Annual Survey of Industries",
+        "url": "https://www.mospi.gov.in/annual-survey-industries",
+        "locator": "Candidate source series"
+      }
+    ]
+  },
+  {
+    "id": "transport",
+    "name": "Transport and road safety",
+    "agency": "Ministry of Road Transport and Highways",
+    "metric": "Road-crash fatalities",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Confirm the latest state fatality count and separate it from the number of crashes.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Road Accidents in India",
+        "url": "https://morth.nic.in/road-accident-in-india",
+        "locator": "Candidate source series"
+      }
+    ]
+  },
+  {
+    "id": "environment",
+    "name": "Environment and forests",
+    "agency": "Forest Survey of India",
+    "metric": "Forest cover in square kilometres",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Confirm the most recent Tamil Nadu forest-cover table and compare like-for-like boundaries.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "India State of Forest Report",
+        "url": "https://fsi.nic.in/forest-report-2023",
+        "locator": "Candidate source series"
+      }
+    ]
+  },
+  {
+    "id": "social",
+    "name": "Social protection",
+    "agency": "Department of Rural Development",
+    "metric": "National Social Assistance Programme beneficiaries",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Capture active beneficiaries by pension type and timestamp.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "NSAP portal",
+        "url": "https://nsap.nic.in/",
+        "locator": "Candidate source series"
+      }
+    ]
+  },
+  {
+    "id": "nutrition",
+    "name": "Women, children and nutrition",
+    "agency": "Ministry of Health and Family Welfare",
+    "metric": "Under-five stunting prevalence",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Confirm the latest Tamil Nadu factsheet with a comparable survey definition.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "National Family Health Survey",
+        "url": "https://rchiips.org/nfhs/",
+        "locator": "Candidate source series"
+      }
+    ]
+  },
+  {
+    "id": "fisheries",
+    "name": "Fisheries",
+    "agency": "Department of Fisheries",
+    "metric": "Annual inland and marine fish production",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Confirm both annual state figures with explicit production units.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Department of Fisheries statistics",
+        "url": "https://dof.gov.in/",
+        "locator": "Candidate source series"
+      }
+    ]
+  },
+  {
+    "id": "tourism",
+    "name": "Tourism",
+    "agency": "Ministry of Tourism",
+    "metric": "Domestic tourist visits",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Use Tamil Nadu’s visit count and distinguish visits from unique visitors.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Tourism statistics publications",
+        "url": "https://tourism.gov.in/market-research-and-statistics",
+        "locator": "Candidate source series"
+      }
+    ]
+  },
+  {
+    "id": "digital",
+    "name": "Digital connectivity",
+    "agency": "Department of Telecommunications",
+    "metric": "Broadband subscribers",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Identify a Tamil Nadu geography and handle Chennai separately if the series requires it.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Telecom Statistics India",
+        "url": "https://dot.gov.in/reports-statistics",
+        "locator": "Candidate source series"
+      }
+    ]
+  },
+  {
+    "id": "public-finance",
+    "name": "Public finance",
+    "agency": "Principal Accountant General (A&E), Tamil Nadu",
+    "metric": "Revenue receipts",
+    "value": "₹1,96,284.63 crore",
+    "period": "Apr–Nov 2026",
+    "interpretation": "Unaudited cumulative statewide actuals. The budget amount covers the full fiscal year.",
+    "target": "₹3,50,026.44 crore full-year budget",
+    "next": "Check the next Monthly Key Indicator and eventual audited accounts.",
+    "frequency": "Monthly",
+    "sources": [
+      {
+        "title": "Accounts at a Glance, November 2026",
+        "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/state_accounts_report/account-report-MKI-Nov-2026-06b2516ac8f98c1-55365590.pdf",
+        "locator": "PDF pp. 1–2, item 1"
+      }
+    ]
+  },
+  {
+    "id": "rural-employment",
+    "name": "Local governance and rural employment",
+    "agency": "Ministry of Rural Development",
+    "metric": "MGNREGS person-days generated",
+    "value": "1,753.3 lakh person-days",
+    "period": "FY 2025–26",
+    "interpretation": "NREGA Soft administrative count of days of employment. The July 2026 reply also records the launch of VB-G RAM-G, creating a series break for subsequent scheme totals.",
+    "target": null,
+    "next": "Track work demand, provision and delays under the successor scheme separately.",
+    "frequency": "Annual comparables",
+    "sources": [
+      {
+        "title": "Rajya Sabha Q782 reply on rural employment",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288990",
+        "locator": "Annexure IV, Tamil Nadu row, FY 2025–26"
+      }
+    ]
+  },
+  {
+    "id": "sanitation",
+    "name": "Rural sanitation and waste",
+    "agency": "Department of Drinking Water and Sanitation",
+    "metric": "Villages declared ODF Plus (Model)",
+    "value": "11,604 of 11,739 villages",
+    "period": "10 Feb 2026",
+    "interpretation": "These are programme declarations recorded in SBM(G) IMIS. Check third-party verification and continuity of waste services separately.",
+    "target": null,
+    "next": "Check the next dated declarations and independent verification where available.",
+    "frequency": "Live portal and dated releases",
+    "sources": [
+      {
+        "title": "Swachh Bharat Mission–Grameen parliamentary reply",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226999",
+        "locator": "Annexure 1, Tamil Nadu row"
+      }
+    ]
+  },
+  {
+    "id": "pollution",
+    "name": "Pollution control",
+    "agency": "Tamil Nadu Pollution Control Board",
+    "metric": "Annual PM2.5 concentration by monitoring station",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Extract station values with data completeness, and identify unmonitored areas.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Central Pollution Control Board monitoring portal",
+        "url": "https://airquality.cpcb.gov.in/",
+        "locator": "National air quality monitoring data"
+      }
+    ]
+  },
+  {
+    "id": "police-fire",
+    "name": "Policing, fire and rescue",
+    "agency": "Tamil Nadu Home Department and Fire & Rescue Services",
+    "metric": "Emergency response time by service",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Verify time-to-arrival distributions and incident volumes for police and fire separately.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Tamil Nadu Statistical Handbook, Police and Prison",
+        "url": "https://des.tn.gov.in/sites/default/files/2025-07/32.%20POLICE%20AND%20PRISON.pdf",
+        "locator": "Table 32.6 includes older fire and rescue activity"
+      }
+    ]
+  },
+  {
+    "id": "disability",
+    "name": "Disability access and social justice",
+    "agency": "Tamil Nadu Welfare of Differently Abled Persons Department",
+    "metric": "Public facilities audited and meeting accessibility standards",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Verify facilities assessed, compliance results and the total eligible building stock.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Welfare of Differently Abled Persons policy note 2025–26",
+        "url": "https://www.scd.tn.gov.in/pdf/wdap_e_pn_2025_26.pdf",
+        "locator": "Programme and service descriptions"
+      }
+    ]
+  },
+  {
+    "id": "disaster",
+    "name": "Disaster management",
+    "agency": "Tamil Nadu State Disaster Management Authority",
+    "metric": "District emergency preparedness drills completed",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Confirm district drill logs, exercise dates and testing scope.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Revenue Administration and Disaster Management Commissionerate",
+        "url": "https://www.cra.tn.gov.in/disaster_t.php",
+        "locator": "State and district disaster management responsibilities"
+      }
+    ]
+  },
+  {
+    "id": "pds",
+    "name": "Food and public distribution",
+    "agency": "Tamil Nadu Civil Supplies and Consumer Protection Department",
+    "metric": "Active ration cards and monthly foodgrain lift",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Verify the state card universe separately from the NFSA subset, then check monthly transactions.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Tamil Nadu Public Distribution System",
+        "url": "https://www.tnpds.gov.in/",
+        "locator": "State civil supplies portal"
+      }
+    ]
+  },
+  {
+    "id": "culture",
+    "name": "Arts, culture and heritage",
+    "agency": "Tamil Nadu Department of Art and Culture",
+    "metric": "Attendance at state-supported cultural programmes",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Verify a dated attendance series and define whether repeat visits are counted.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Tamil Nadu Department of Art and Culture",
+        "url": "https://www.artandculture.tn.gov.in/",
+        "locator": "Department programmes"
+      }
+    ]
+  },
+  {
+    "id": "sports",
+    "name": "Sports and youth development",
+    "agency": "Sports Development Authority of Tamil Nadu",
+    "metric": "Participants in state-supported sports programmes",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Verify the reporting period and distinguish unique athletes from event entries.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Sports Development Authority of Tamil Nadu",
+        "url": "https://www.sdat.tn.gov.in/",
+        "locator": "State sports programmes"
+      }
+    ]
+  },
+  {
+    "id": "grievance",
+    "name": "Digital government and grievance resolution",
+    "agency": "Tamil Nadu e-Governance Agency",
+    "metric": "Grievances resolved within the service standard",
+    "value": null,
+    "period": "Observation unverified",
+    "interpretation": "A comparable Tamil Nadu value is pending source verification.",
+    "target": null,
+    "next": "Verify received, resolved, time-compliant and reopened cases for the same period.",
+    "frequency": "Review with next source release",
+    "sources": [
+      {
+        "title": "Tamil Nadu CM Helpline overview",
+        "url": "https://cmhelpline.tnega.org/portal/en/kb/articles/about-us",
+        "locator": "Integrated grievance management system"
+      }
+    ]
+  }
+]

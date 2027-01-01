@@ -1,0 +1,15 @@
+{
+ "id": "public-elections",
+ "nodes": [
+  {
+   "id": "public-elections",
+   "name": "Public (Elections) Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-portal-department-list-2024"
+   ],
+   "note": "No own demand; Chief Electoral Officer is HoD 038-02 under Demand 38."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "makkal-ledger-vendor-build",
+ "private": true,
+ "description": "Rebuilds src/vendor/*.js from pinned npm packages. Only needed when upgrading a library; the built files are committed.",
+ "scripts": {
+  "build": "esbuild charts-entry.js --bundle --format=esm --minify --legal-comments=eof --outfile=../src/vendor/charts-lite.js"
+ },
+ "devDependencies": {
+  "echarts": "6.1.0",
+  "esbuild": "0.25.12"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "social-reforms",
+ "nodes": [
+  {
+   "id": "social-reforms",
+   "name": "Social Reforms Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-portal-department-list-2024"
+   ],
+   "note": "No own demand found; funding demand unknown."
+  }
+ ]
+}

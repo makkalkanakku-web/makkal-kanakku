@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ias",
+    "name": "Indian Administrative Service",
+    "publisher": "Department of Personnel and Training",
+    "url": "https://iascivillist.dopt.gov.in/",
+    "asOf": "2026-01-01",
+    "scope": "Union IAS Civil List. Select Tamil Nadu for the cadre roster, including members on deputation. A district collector listing identifies a specific posting."
+  },
+  {
+    "id": "ips",
+    "name": "Indian Police Service",
+    "publisher": "Ministry of Home Affairs",
+    "url": "https://www.ips.gov.in/ips_civillist.aspx",
+    "asOf": "2026-01-01",
+    "scope": "Union IPS Civil List with a Tamil Nadu cadre section. District police appointments can include State Police Service officers, and later transfers may post listed IPS officers elsewhere."
+  },
+  {
+    "id": "iis",
+    "name": "Indian Information Service",
+    "publisher": "Ministry of Information and Broadcasting",
+    "url": "https://www.mib.gov.in/en/connect/indian-information-service-page",
+    "asOf": null,
+    "scope": "Union service with public seniority lists by grade. The complete directory requires officer login; there is no Tamil Nadu state cadre.",
+    "accessUrl": "https://iis.mib.gov.in/"
+  }
+]

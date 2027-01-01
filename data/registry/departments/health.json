@@ -1,0 +1,189 @@
+{
+ "id": "health",
+ "nodes": [
+  {
+   "id": "health",
+   "name": "Health and Family Welfare Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    19
+   ]
+  },
+  {
+   "id": "health-019-01",
+   "name": "Health and Family Welfare Department - Secretariat",
+   "kind": "office",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-01"
+  },
+  {
+   "id": "health-019-02",
+   "name": "Directorate of Medical and Rural Health Services",
+   "kind": "hod",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-02"
+  },
+  {
+   "id": "health-019-03",
+   "name": "Directorate of Medical Education",
+   "kind": "hod",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-03"
+  },
+  {
+   "id": "health-019-04",
+   "name": "Directorate of Public Health and Preventive Medicine",
+   "kind": "hod",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-04"
+  },
+  {
+   "id": "health-019-05",
+   "name": "Directorate of Family Welfare",
+   "kind": "hod",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-05"
+  },
+  {
+   "id": "health-019-06",
+   "name": "Tamil Nadu Food Safety and Drug Administration Department",
+   "kind": "hod",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-06"
+  },
+  {
+   "id": "health-019-07",
+   "name": "Directorate of Indian Medicine and Homoeopathy",
+   "kind": "hod",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-07"
+  },
+  {
+   "id": "health-019-08",
+   "name": "Directorate of Tamilnadu State Health Transport",
+   "kind": "hod",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-08"
+  },
+  {
+   "id": "health-019-09",
+   "name": "Project Director, Reproductive Child Health Project",
+   "kind": "hod",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-09"
+  },
+  {
+   "id": "health-019-10",
+   "name": "Tamil Nadu Health Systems Project",
+   "kind": "hod",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-19",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    19
+   ],
+   "hodCode": "019-10"
+  },
+  {
+   "id": "health-tampcol",
+   "name": "Tamil Nadu Medicinal Plant Farms & Herbal Medicine Corporation",
+   "kind": "psu",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TAMPCOL under Health (R2 §1.2a pointer (unverified); R1 §5 Wikipedia list)"
+  },
+  {
+   "id": "health-tnmsc",
+   "name": "Tamil Nadu Medical Services Corporation",
+   "kind": "psu",
+   "parent": "health",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  }
+ ]
+}

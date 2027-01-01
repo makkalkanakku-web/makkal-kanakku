@@ -1,0 +1,285 @@
+{
+ "note": "Seniority is printed in the Gazette. Budget lines were matched by hand from the subjects it lists; no official list of budget lines by minister was found.",
+ "source": {
+  "title": "Tamil Nadu Government Gazette, G.O. Ms. No. 366, 30 May 2026",
+  "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/264_Ex_I_2026.pdf",
+  "pages": [
+   2,
+   3,
+   4
+  ]
+ },
+ "unmatched": {
+  "02": "Governor and Council of Ministers",
+  "DC": "Interest on debt",
+  "PD": "Debt repayment"
+ },
+ "ministers": [
+  {
+   "constituencyNo": 12,
+   "seniority": 1,
+   "demands": [
+    "22",
+    "23",
+    "34",
+    "36",
+    "38",
+    "49",
+    "52",
+    "53"
+   ]
+  },
+  {
+   "constituencyNo": 24,
+   "seniority": 2,
+   "demands": [
+    "40",
+    "42"
+   ]
+  },
+  {
+   "constituencyNo": 14,
+   "seniority": 3,
+   "demands": [
+    "21",
+    "39",
+    "49"
+   ]
+  },
+  {
+   "constituencyNo": 96,
+   "seniority": 4,
+   "demands": [
+    "19"
+   ]
+  },
+  {
+   "constituencyNo": 106,
+   "seniority": 5,
+   "demands": [
+    "01",
+    "41",
+    "51"
+   ]
+  },
+  {
+   "constituencyNo": 25,
+   "seniority": 6,
+   "demands": [
+    "13"
+   ]
+  },
+  {
+   "constituencyNo": 195,
+   "seniority": 7,
+   "demands": [
+    "03",
+    "14",
+    "24",
+    "33"
+   ]
+  },
+  {
+   "constituencyNo": 16,
+   "seniority": 8,
+   "demands": [
+    "28",
+    "30",
+    "43",
+    "46"
+   ]
+  },
+  {
+   "constituencyNo": 184,
+   "seniority": 9,
+   "demands": [
+    "55"
+   ]
+  },
+  {
+   "constituencyNo": 205,
+   "seniority": 10,
+   "demands": [
+    "27"
+   ]
+  },
+  {
+   "constituencyNo": 188,
+   "seniority": 11,
+   "demands": [
+    "20"
+   ]
+  },
+  {
+   "constituencyNo": 234,
+   "seniority": 12,
+   "demands": [
+    "29"
+   ]
+  },
+  {
+   "constituencyNo": 172,
+   "seniority": 13,
+   "demands": [
+    "09"
+   ]
+  },
+  {
+   "constituencyNo": 72,
+   "seniority": 14,
+   "demands": [
+    "04"
+   ]
+  },
+  {
+   "constituencyNo": 90,
+   "seniority": 15,
+   "demands": [
+    "25",
+    "48"
+   ]
+  },
+  {
+   "constituencyNo": 155,
+   "seniority": 16,
+   "demands": [
+    "26"
+   ]
+  },
+  {
+   "constituencyNo": 118,
+   "seniority": 17,
+   "demands": [
+    "09"
+   ]
+  },
+  {
+   "constituencyNo": 98,
+   "seniority": 18,
+   "demands": [
+    "17",
+    "18"
+   ]
+  },
+  {
+   "constituencyNo": 122,
+   "seniority": 19,
+   "demands": [
+    "37"
+   ]
+  },
+  {
+   "constituencyNo": 29,
+   "seniority": 20,
+   "demands": []
+  },
+  {
+   "constituencyNo": 183,
+   "seniority": 21,
+   "demands": [
+    "32"
+   ]
+  },
+  {
+   "constituencyNo": 38,
+   "seniority": 22,
+   "demands": [
+    "12"
+   ]
+  },
+  {
+   "constituencyNo": 202,
+   "seniority": 23,
+   "demands": [
+    "45"
+   ]
+  },
+  {
+   "constituencyNo": 171,
+   "seniority": 24,
+   "demands": [
+    "05"
+   ]
+  },
+  {
+   "constituencyNo": 97,
+   "seniority": 25,
+   "demands": [
+    "08"
+   ]
+  },
+  {
+   "constituencyNo": 31,
+   "seniority": 26,
+   "demands": [
+    "35"
+   ]
+  },
+  {
+   "constituencyNo": 139,
+   "seniority": 27,
+   "demands": [
+    "47"
+   ]
+  },
+  {
+   "constituencyNo": 217,
+   "seniority": 28,
+   "demands": [
+    "44"
+   ]
+  },
+  {
+   "constituencyNo": 11,
+   "seniority": 29,
+   "demands": [
+    "16",
+    "36",
+    "50"
+   ]
+  },
+  {
+   "constituencyNo": 214,
+   "seniority": 30,
+   "demands": [
+    "07"
+   ]
+  },
+  {
+   "constituencyNo": 112,
+   "seniority": 31,
+   "demands": [
+    "06"
+   ]
+  },
+  {
+   "constituencyNo": 26,
+   "seniority": 32,
+   "demands": [
+    "31"
+   ]
+  },
+  {
+   "constituencyNo": 37,
+   "seniority": 33,
+   "demands": [
+    "54"
+   ]
+  },
+  {
+   "constituencyNo": 92,
+   "seniority": 34,
+   "demands": [
+    "10",
+    "11"
+   ]
+  },
+  {
+   "constituencyNo": 210,
+   "seniority": 35,
+   "demands": [
+    "15"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "water-resources",
+ "nodes": [
+  {
+   "id": "water-resources",
+   "name": "Water Resources Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-40",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    40
+   ]
+  },
+  {
+   "id": "water-resources-040-01",
+   "name": "Water Resources Department",
+   "kind": "hod",
+   "parent": "water-resources",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-40",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    40
+   ],
+   "hodCode": "040-01"
+  },
+  {
+   "id": "water-resources-040-02",
+   "name": "Water Resources Department - Ground Water",
+   "kind": "hod",
+   "parent": "water-resources",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-40",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    40
+   ],
+   "hodCode": "040-02"
+  },
+  {
+   "id": "water-resources-040-03",
+   "name": "Project Director, IAMWARM",
+   "kind": "hod",
+   "parent": "water-resources",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-40"
+   ],
+   "demand": [
+    40
+   ],
+   "hodCode": "040-03"
+  },
+  {
+   "id": "water-resources-040-05",
+   "name": "Institute of Water Studies",
+   "kind": "hod",
+   "parent": "water-resources",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-40",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    40
+   ],
+   "hodCode": "040-05"
+  },
+  {
+   "id": "water-resources-040-06",
+   "name": "Water Resources Department - Secretariat",
+   "kind": "office",
+   "parent": "water-resources",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-40",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    40
+   ],
+   "hodCode": "040-06"
+  },
+  {
+   "id": "water-resources-krishna-water-supply-project",
+   "name": "Krishna Water Supply Project",
+   "kind": "office",
+   "parent": "water-resources",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): Krishna Water Supply Project, irrigation-side project moved to WRD in 2021 split; no node; not IAMWARM"
+  },
+  {
+   "id": "water-resources-rivers-restoration-corporation",
+   "name": "Tamil Nadu Water Resources Conservation and Rivers restoration Corp. Ltd.",
+   "kind": "psu",
+   "parent": "water-resources",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only (water resources conservation); not in R1/R2 department lists"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "youth-sports",
+ "nodes": [
+  {
+   "id": "youth-sports",
+   "name": "Youth Welfare and Sports Development Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-49",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    49
+   ]
+  },
+  {
+   "id": "youth-sports-049-01",
+   "name": "Youth Welfare and Sports Development Department - Secretariat",
+   "kind": "office",
+   "parent": "youth-sports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-49",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    49
+   ],
+   "hodCode": "049-01"
+  },
+  {
+   "id": "youth-sports-049-02",
+   "name": "Sports Development Authority of Tamilnadu",
+   "kind": "hod",
+   "parent": "youth-sports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-49",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    49
+   ],
+   "hodCode": "049-02"
+  },
+  {
+   "id": "youth-sports-049-03",
+   "name": "Directorate of National Cadet Corps",
+   "kind": "hod",
+   "parent": "youth-sports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-49",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    49
+   ],
+   "hodCode": "049-03"
+  },
+  {
+   "id": "youth-sports-049-04",
+   "name": "Tamil Nadu Physical Education and Sports University",
+   "kind": "hod",
+   "parent": "youth-sports",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-49",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    49
+   ],
+   "hodCode": "049-04"
+  },
+  {
+   "id": "youth-sports-tamilnadu-champions-foundation",
+   "name": "Tamilnadu Champions Foundation",
+   "kind": "board",
+   "parent": "youth-sports",
+   "status": "unverified",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2025-26"
+   ],
+   "note": "Listed under Statutory Boards in Appendix XV (2025-26 edition), row 74. Placed under this department with medium confidence: Tamilnadu Champions Foundation: sports trust under Youth Welfare and Sports Development; new row"
+  }
+ ]
+}

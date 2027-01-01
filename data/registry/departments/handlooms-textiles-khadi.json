@@ -1,0 +1,137 @@
+{
+ "id": "handlooms-textiles-khadi",
+ "nodes": [
+  {
+   "id": "handlooms-textiles-khadi",
+   "name": "Handlooms, Handicrafts, Textiles and Khadi Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-17",
+    "tn-demand-book-2025-26-18",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    17,
+    18
+   ]
+  },
+  {
+   "id": "handlooms-textiles-khadi-017-01",
+   "name": "Handlooms, Handicrafts, Textiles and Khadi Department - Secretariat",
+   "kind": "office",
+   "parent": "handlooms-textiles-khadi",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-17",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    17
+   ],
+   "hodCode": "017-01"
+  },
+  {
+   "id": "handlooms-textiles-khadi-017-02",
+   "name": "Commissionerate of Handlooms",
+   "kind": "hod",
+   "parent": "handlooms-textiles-khadi",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-17",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    17
+   ],
+   "hodCode": "017-02"
+  },
+  {
+   "id": "handlooms-textiles-khadi-017-03",
+   "name": "Commissionerate of Textiles",
+   "kind": "hod",
+   "parent": "handlooms-textiles-khadi",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-17"
+   ],
+   "demand": [
+    17
+   ],
+   "hodCode": "017-03"
+  },
+  {
+   "id": "handlooms-textiles-khadi-018-01",
+   "name": "Khadi and Village Industries Board",
+   "kind": "hod",
+   "parent": "handlooms-textiles-khadi",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-18",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    18
+   ],
+   "hodCode": "018-01"
+  },
+  {
+   "id": "handlooms-textiles-khadi-018-02",
+   "name": "Directorate of Sericulture",
+   "kind": "hod",
+   "parent": "handlooms-textiles-khadi",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-18",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    18
+   ],
+   "hodCode": "018-02"
+  },
+  {
+   "id": "handlooms-textiles-khadi-textiles-corporation",
+   "name": "Tamil Nadu Textiles Corporation (TNTC)",
+   "kind": "psu",
+   "parent": "handlooms-textiles-khadi",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Textiles Corp under Handlooms & Textiles (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "handlooms-textiles-khadi-handloom-development-corporation",
+   "name": "Tamil Nadu Handloom Development Corporation",
+   "kind": "psu",
+   "parent": "handlooms-textiles-khadi",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Handloom Dev Corp under Handlooms & Textiles (R2 §1.2a pointer (unverified))"
+  },
+  {
+   "id": "handlooms-textiles-khadi-poompuhar-handicrafts",
+   "name": "Tamil Nadu Handicrafts Development Corporation",
+   "kind": "psu",
+   "parent": "handlooms-textiles-khadi",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ]
+  },
+  {
+   "id": "handlooms-textiles-khadi-tn-zari",
+   "name": "Tamilnadu Zari Ltd.",
+   "kind": "psu",
+   "parent": "handlooms-textiles-khadi",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TN Zari under Handlooms & Textiles (R2 §1.2a pointer (unverified))"
+  }
+ ]
+}

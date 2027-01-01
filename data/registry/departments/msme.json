@@ -1,0 +1,103 @@
+{
+ "id": "msme",
+ "nodes": [
+  {
+   "id": "msme",
+   "name": "Micro, Small and Medium Enterprises Department",
+   "kind": "department",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-44",
+    "tn-portal-department-list-2024"
+   ],
+   "demand": [
+    44
+   ]
+  },
+  {
+   "id": "msme-044-01",
+   "name": "Micro, Small and Medium Enterprises Department - Secretariat",
+   "kind": "office",
+   "parent": "msme",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-44",
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "demand": [
+    44
+   ],
+   "hodCode": "044-01"
+  },
+  {
+   "id": "msme-044-02",
+   "name": "Commissionerate of Industries and Commerce",
+   "kind": "hod",
+   "parent": "msme",
+   "status": "needs_review",
+   "sources": [
+    "tn-demand-book-2025-26-44"
+   ],
+   "demand": [
+    44
+   ],
+   "hodCode": "044-02",
+   "note": "same Commissionerate as 027-02 (budgeted under two demands)"
+  },
+  {
+   "id": "msme-sidco",
+   "name": "Tamil Nadu Small Industries Development Corporation",
+   "kind": "psu",
+   "parent": "msme",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): SIDCO under MSME (R2 §1.2a pointer (unverified)); distinct from TANSI"
+  },
+  {
+   "id": "msme-tansi",
+   "name": "Tamil Nadu Small Industries Corporation",
+   "kind": "psu",
+   "parent": "msme",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (medium confidence): TANSI under MSME (R2 §1.2a pointer (unverified)); distinct from SIDCO"
+  },
+  {
+   "id": "msme-startuptn",
+   "name": "Tamil Nadu Startup and Innovation Mission",
+   "kind": "psu",
+   "parent": "msme",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only; StartupTN believed under MSME, not in R1/R2 department lists"
+  },
+  {
+   "id": "msme-coir-business-development-corporation",
+   "name": "Tamil Nadu Coir Business Development Corporation",
+   "kind": "psu",
+   "parent": "msme",
+   "status": "needs_review",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2024-25"
+   ],
+   "note": "Placed under its parent by name (low confidence): Name only; coir believed under MSME, not in R1/R2 department lists"
+  },
+  {
+   "id": "msme-facilitating-msme-of-tamilnadu",
+   "name": "Facilitating MSME of Tamilnadu (FaMe TN)",
+   "kind": "board",
+   "parent": "msme",
+   "status": "unverified",
+   "sources": [
+    "tn-budget-memorandum-appx-xv-2025-26"
+   ],
+   "note": "Listed under Statutory Boards in Appendix XV (2025-26 edition), row 75'. Placed under this department with high confidence: FaMe TN: MSME Department body; new row"
+  }
+ ]
+}

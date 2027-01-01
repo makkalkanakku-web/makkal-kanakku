@@ -1,0 +1,142 @@
+{
+ "note": "What the present government announced in the budget speech of 5 August 2026, the latest report found on each, and what the 2025-26 budget (previous government) gave the village school heads. A promise and a report are kept apart. No report found is not proof that nothing was done.",
+ "checkedOn": "2026-12-27",
+ "speech": {
+  "title": "Budget speech, Revised Budget Estimates 2026-27, 5 August 2026",
+  "publisher": "Government of Tamil Nadu; copy published by the newspaper DT Next",
+  "url": "https://images.assettype.com/dt-next/2026-08-05/q5sjjxhu/TamilNadu_Budget_2026_2027_____English___Date_05_08_2026.pdf",
+  "sha256": "8628ec042f57736c7e0f24977ee85b8d8335a12fc2028b1c456bea64aca1b422",
+  "officialUrl": "https://financedept.tn.gov.in/en/my-documents/2020/07/RBE-English_Speech_2026-27_Final-1.pdf",
+  "note": "The official address did not answer on 26 and 27 December 2026, so this is the newspaper's copy. Page numbers are PDF pages."
+ },
+ "schoolBook": {
+  "title": "Detailed Demand for Grant No. 43, School Education, 2025-26",
+  "publisher": "Finance Department, Government of Tamil Nadu",
+  "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/DemandBook_43.pdf",
+  "sha256": "4c184b37e9c2875df948315151cbcff47a85c413307547aeafc63d10ef482714",
+  "note": "Budget estimate 2025-26, in thousands of rupees. Page numbers are PDF pages.",
+  "villageSchools": [
+   {
+    "code": "4202 01 201 JJ 41600",
+    "page": 46,
+    "thousand": 1
+   },
+   {
+    "code": "4202 01 789 JC 41600",
+    "page": 46,
+    "thousand": 1
+   }
+  ],
+  "otherSchoolBuildings": [
+   {
+    "code": "4202 01 202 JG 41600",
+    "page": 91,
+    "thousand": 4453351
+   },
+   {
+    "code": "4202 01 789 JA 41600",
+    "page": 92,
+    "thousand": 2091726
+   },
+   {
+    "code": "4202 01 796 JA 41600",
+    "page": 92,
+    "thousand": 202425
+   }
+  ]
+ },
+ "promises": [
+  {
+   "id": "schools",
+   "grant": 43,
+   "name": "Facilities for government schools",
+   "crore": 300,
+   "totalCrore": 2132,
+   "counts": {
+    "schools": 3734,
+    "primary": 2514,
+    "middle": 365,
+    "high": 855
+   },
+   "quotes": [
+    {
+     "page": 11,
+     "text": "With the objective of modernising Government schools across Tamil Nadu and providing the necessary infrastructure facilities based on recommended norms, ‘Palli Niraivu Thittam’ will be introduced."
+    },
+    {
+     "page": 11,
+     "text": "This scheme will cover a total of 3,734 schools, including 2,514 primary schools, 365 middle schools, and 855 high and higher secondary schools, at an estimated cost of Rs.2,132 crore."
+    },
+    {
+     "page": 12,
+     "text": "of Rs.300 crore is allocated for this scheme in the Revised Budget Estimates."
+    }
+   ],
+   "report": null
+  },
+  {
+   "id": "buses",
+   "grant": 48,
+   "name": "Electric buses for Chennai",
+   "crore": 500,
+   "counts": {
+    "buses": 1000
+   },
+   "quotes": [
+    {
+     "page": 60,
+     "text": "1,000 new air-conditioned electric buses will be procured for the Chennai Metropolitan Transport Corporation. A sum of Rs.500 crore has been allocated in the Revised Budget Estimates to provide electrical and mechanical fixtures for these buses at the bus depots."
+    }
+   ],
+   "report": {
+    "kind": "bids",
+    "date": "2026-12-16",
+    "source": "DT Next",
+    "url": "https://www.dtnext.in/news/chennai/lesser-than-existing-contract-rate-mtc-1000-ac-e-buses-tender-traveltime-lowest-bidder-quotes-rs-6750km"
+   }
+  },
+  {
+   "id": "homes",
+   "grant": null,
+   "name": "Homes in multi-storey blocks for the urban poor",
+   "crore": 1253,
+   "counts": {
+    "finish": 24131,
+    "start": 14194
+   },
+   "quotes": [
+    {
+     "page": 53,
+     "text": "24,131 multi-storied tenements currently at various stages of progress will be completed this year, and construction of a further 14,194 multi-storied tenements will commence during the year. An amount of Rs.1,253 crore has been allocated for this scheme."
+    }
+   ],
+   "report": null
+  },
+  {
+   "id": "breakfast",
+   "grant": null,
+   "name": "School breakfast for classes 6 to 8",
+   "crore": 710,
+   "counts": {
+    "lakhStudents": 15.14,
+    "schools": 15414
+   },
+   "quotes": [
+    {
+     "page": 29,
+     "text": "benefitting an additional 15.14 lakh students across 15,414 schools."
+    },
+    {
+     "page": 30,
+     "text": "An amount of Rs.710 crore is being allocated for this scheme in the Revised Budget Estimates."
+    }
+   ],
+   "report": {
+    "kind": "started",
+    "date": "2026-09-22",
+    "source": "DT Next",
+    "url": "https://www.dtnext.in/news/tamilnadu/kamarajar-breakfast-scheme-expanded-to-classes-6-8-across-tamil-nadu"
+   }
+  }
+ ]
+}
